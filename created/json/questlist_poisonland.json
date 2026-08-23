@@ -387,6 +387,18 @@
             {
                 "progress":62,
                 "logText":"bakery inventory checked"
+            },
+            {
+                "progress":63,
+                "logText":"goblin trap 1"
+            },
+            {
+                "progress":64,
+                "logText":"goblin trap 2"
+            },
+            {
+                "progress":65,
+                "logText":"goblin trap 3"
             }
         ]
     },

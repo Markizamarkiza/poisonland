@@ -178,32 +178,40 @@
     {
         "id":"poisonland_oublig",
         "name":"Oublig",
-        "iconID":"monsters_rltiles4:16"
+        "iconID":"monsters_rltiles4:16",
+        "unique":1
     },
     {
         "id":"poisonland_dak",
         "name":"Dak",
         "iconID":"monsters_rltiles4:22",
+        "unique":1,
         "horizontalFlipChance":100
     },
     {
         "id":"poisonland_retep",
         "name":"Retep",
-        "iconID":"monsters_rltiles4:18"
+        "iconID":"monsters_rltiles4:18",
+        "unique":1,
+        "horizontalFlipChance":100
     },
     {
         "id":"poisonland_goblin",
         "name":"Goblin warrior",
-        "iconID":"monsters_rltiles4:21"
-    },
-    {
-        "id":"poisonland_goblin1",
-        "name":"Puny goblin",
-        "iconID":"monsters_rltiles4:17"
+        "iconID":"monsters_rltiles4:21",
+        "unique":1
     },
     {
         "id":"poisonland_goblin2",
         "name":"Charwood goblin",
-        "iconID":"monsters_rltiles4:18"
+        "iconID":"monsters_rltiles4:18",
+        "unique":1,
+        "horizontalFlipChance":50
+    },
+    {
+        "id":"poisoland_goblinguard",
+        "name":"Goblin guard",
+        "iconID":"monsters_rltiles4:23",
+        "unique":1
     }
 ]
