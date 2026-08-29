@@ -81,11 +81,12 @@
         "id":"poisonland_shaman",
         "name":"Charwood goblin shaman",
         "iconID":"monsters_newb_1:93",
-        "unique":1
+        "unique":1,
+        "movementAggressionType":"protectSpawn"
     },
     {
         "id":"poisonland_hobgoblin",
-        "name":"Charwood hobgoblin bodyguard",
+        "name":"Charwood hobgoblin warrior",
         "iconID":"monsters_newb_1:91",
         "movementAggressionType":"helpOthers",
         "horizontalFlipChance":50
@@ -93,7 +94,8 @@
     {
         "id":"poisonland_goblintrainer",
         "name":"Charwood goblin tamer",
-        "iconID":"monsters_rltiles4:22"
+        "iconID":"monsters_rltiles4:22",
+        "movementAggressionType":"protectSpawn"
     },
     {
         "id":"poisonland_mazarth",
@@ -179,13 +181,15 @@
         "id":"poisonland_oublig",
         "name":"Oublig",
         "iconID":"monsters_rltiles4:16",
-        "unique":1
+        "unique":1,
+        "phraseID":"poisonland_oublig_selector"
     },
     {
         "id":"poisonland_dak",
         "name":"Dak",
         "iconID":"monsters_rltiles4:22",
         "unique":1,
+        "faction":"poisonland_goblins",
         "horizontalFlipChance":100
     },
     {
@@ -193,25 +197,73 @@
         "name":"Retep",
         "iconID":"monsters_rltiles4:18",
         "unique":1,
+        "faction":"poisonland_goblins",
         "horizontalFlipChance":100
     },
     {
         "id":"poisonland_goblin",
         "name":"Goblin warrior",
         "iconID":"monsters_rltiles4:21",
-        "unique":1
+        "unique":1,
+        "faction":"poisonland_goblins",
+        "horizontalFlipChance":40
     },
     {
         "id":"poisonland_goblin2",
         "name":"Charwood goblin",
         "iconID":"monsters_rltiles4:18",
         "unique":1,
+        "faction":"poisonland_goblins",
         "horizontalFlipChance":50
     },
     {
         "id":"poisoland_goblinguard",
         "name":"Goblin guard",
         "iconID":"monsters_rltiles4:23",
-        "unique":1
+        "unique":1,
+        "faction":"poisonland_goblins",
+        "phraseID":"poisonland_goblinguard"
+    },
+    {
+        "id":"poisonland_tabeth",
+        "name":"Tabeth",
+        "iconID":"monsters_ld_edit:34",
+        "phraseID":"poisonland_tabeth_selector"
+    },
+    {
+        "id":"poisonland_beltran",
+        "name":"Beltran",
+        "iconID":"monsters_ld_edit:60",
+        "horizontalFlipChance":100,
+        "phraseID":"poisonland_beltran_selector"
+    },
+    {
+        "id":"poisonland_frenziedmazarth",
+        "name":"Frenzied mazarth beast",
+        "iconID":"monsters_tometik9:29",
+        "monsterClass":"animal",
+        "movementAggressionType":"wholeMap"
+    },
+    {
+        "id":"poisonland_goblinking_display",
+        "name":"Dartax",
+        "iconID":"monsters_fatboy73:22"
+    },
+    {
+        "id":"poisonland_punygoblin",
+        "name":"Puny Charwood goblin",
+        "iconID":"monsters_rltiles4:17",
+        "maxHP":53,
+        "moveCost":5,
+        "attackDamage":{
+            "min":5,
+            "max":9
+        },
+        "attackCost":5,
+        "attackChance":95,
+        "criticalSkill":15,
+        "criticalMultiplier":2.0,
+        "blockChance":75,
+        "damageResistance":4
     }
 ]

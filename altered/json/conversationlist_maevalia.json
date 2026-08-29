@@ -1,0 +1,63 @@
+[
+    {
+        "id":"maevalia2",
+        "message":"For your sake, I urge you to leave. While we need all the help we can get, we can't take responsibility for the dangers that has befell our hometown of Charwood.",
+        "replies":[
+            {
+                "text":"What has happened here?",
+                "nextPhraseID":"maevalia3"
+            }
+        ]
+    },
+    {
+        "id":"maevalia6",
+        "message":"They ransacked our whole settlement. Even burnt down the wooden carving that Morenavia had created last year.",
+        "replies":[
+            {
+                "text":"What did you do?",
+                "nextPhraseID":"maevalia7"
+            }
+        ]
+    },
+    {
+        "id":"maevalia10",
+        "message":"Our settlement up in the Charwood hills is completely overrun, however. All our belongings are back there.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"maevalia11"
+            }
+        ]
+    },
+    {
+        "id":"maevalia11",
+        "message":"There are also several of us that haven't made it down the hill. Many of our friends and relatives from the settlement have not been accounted for yet.",
+        "replies":[
+            {
+                "text":"What do you think has happened to them?",
+                "nextPhraseID":"maevalia12"
+            }
+        ]
+    },
+    {
+        "id":"maevalia8",
+        "message":"We ran down the hills, leaving behind our hometown of Charwood. Some of us made it here to our former cabin.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"maevalia9"
+            }
+        ]
+    },
+    {
+        "id":"maevalia28",
+        "message":"Thank you. The path up to Charwood is just east of here.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"charwood1",
+                "value":30
+            }
+        ]
+    }
+]

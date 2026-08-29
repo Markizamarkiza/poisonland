@@ -399,6 +399,78 @@
             {
                 "progress":65,
                 "logText":"goblin trap 3"
+            },
+            {
+                "progress":66,
+                "logText":"Met beltran"
+            },
+            {
+                "progress":67,
+                "logText":"Beltran killed goblins"
+            },
+            {
+                "progress":68,
+                "logText":"just hopped gap1"
+            },
+            {
+                "progress":69,
+                "logText":"just hopped gap2"
+            },
+            {
+                "progress":70,
+                "logText":"gap in the bridge made."
+            },
+            {
+                "progress":71,
+                "logText":"learnt to prode the bridge"
+            },
+            {
+                "progress":72,
+                "logText":"leader spawn"
+            },
+            {
+                "progress":73,
+                "logText":"Ate a dum dum."
+            },
+            {
+                "progress":74,
+                "logText":"Ate a dingus."
+            },
+            {
+                "progress":75,
+                "logText":"Ate a shinypus"
+            },
+            {
+                "progress":76,
+                "logText":"ate a momo"
+            },
+            {
+                "progress":77,
+                "logText":"Ate a lumpus"
+            },
+            {
+                "progress":78,
+                "logText":"Ate a yumyum"
+            },
+            {
+                "progress":79,
+                "logText":"ate a mongus"
+            },
+            {
+                "progress":80,
+                "logText":"ate a dingdong"
+            },
+            {
+                "progress":81,
+                "logText":"ate a goofus"
+            },
+            {
+                "progress":82,
+                "logText":"ate a munchus"
+            },
+            {
+                "progress":83,
+                "logText":"ate a chonker"
             }
         ]
     },
@@ -521,15 +593,15 @@
         "stages":[
             {
                 "progress":5,
-                "logText":"While exploring the Charwood Hills I discovered a cave. Further inside I encountered a group of goblins."
+                "logText":"While exploring the Charwood Hills I discovered a cave. Further inside I encountered a goblin standing guard."
             },
             {
                 "progress":10,
-                "logText":"Before the goblins could spew their vile words I moved to slay them."
+                "logText":"Before the goblin could spew its vile words I moved to slay it.."
             },
             {
                 "progress":15,
-                "logText":"The goblins offered little resistance. I made quick work of them."
+                "logText":"The goblins inside offered little resistance. I made quick work of them."
             },
             {
                 "progress":20,
@@ -537,7 +609,7 @@
             },
             {
                 "progress":25,
-                "logText":"Deeper within the cave I encountered a group of goblins."
+                "logText":"Deeper within the cave I encountered a goblin."
             },
             {
                 "progress":30,
@@ -549,19 +621,23 @@
             },
             {
                 "progress":40,
-                "logText":"The goblin king Dartax draws his power from these shamans. If I find and slay the shamans before confronting Dartax I should have a much easier battle against him."
+                "logText":"The chief of the goblin clan which pillaged Charwood, Dartax. Draws his power from these shamans. If I find and slay the shamans before confronting Dartax I should have a much easier battle against him."
             },
             {
                 "progress":45,
                 "logText":"A goblin named Oublig in the friendly goblin camp gave me some advice. The bridge leading toward Charwood is unstable. I should proceed carefully and avoid stepping on the cracks."
             },
             {
+                "progress":46,
+                "logText":"I found the room where Dartax stands in."
+            },
+            {
                 "progress":50,
-                "logText":"I defeated the goblin king and his shamans. Once I stepped outside a horn rang and the goblins of Charwood hastily scattered in every direction. I should tell Maevalia what happened."
+                "logText":"I defeated the goblin chief and his shamans. Once I stepped outside a horn rang and the goblins of Charwood hastily scattered in every direction. I should tell Maevalia what happened."
             },
             {
                 "progress":100,
-                "logText":"I ended the goblin terrorization of the Charwood Hills forever. Maevalia and the rest of the former inhabitants were overjoyed and will move to reclaim the settlement.",
+                "logText":"I ended the goblin terrorization of the Charwood Hills forever. Maevalia and the rest of the former inhabitants were overjoyed.",
                 "finishesQuest":1
             }
         ]

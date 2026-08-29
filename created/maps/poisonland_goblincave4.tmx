@@ -195,32 +195,32 @@
  </tileset>
  <layer name="Base" width="16" height="24">
   <data encoding="base64" compression="zlib">
-   eJydlDEOwjAMRaPAwtU4AmfN3jI0DO0EQ2GHIXABbBEL6xMnpZWe1EZ+tiNb7b1zfeZIjDvnJqJT50w06MGfss9P13C1fyYu4M+Gc83oszvxUD6T6HuAuBvxzMxwrl1hVvU45kVsNx9Sdk/5vOQnVY9j9hAnfskVpB6/H1b4NWp3bxEad6950a/rHecZGz7WKPlWjlKPlo95BuOO1k7jHlq7mfx3J9HVs5C4m/+dj+wk9oJ7kCqz1fsfjTpL90/65n/P2IgPlf0fAWueek44HytHaVahkA9zWK6Vr9bzP3nCwtg3ick+UQ==
+   eJydlLEOwjAMRKPCwq/xCXxr9rZDypBOMJTuMBR+gFhNJHOynRakJ6H0zop113aNc12mT8STc2OiZefEwJibVRNA0+dzgn6t4L0mPoL/lriDfwJv8RdNYOfPxIs9I5bmV8PvTkzKOYc0j8zM7l7m404Iad4Z0pxBhztJHA8r9P/yh9/C2r2Gr+xu+aQ8t4B5DhW/1ZnajFrnrDlB2VHqtNRPrZvUp9JJ6d0oWRQddpZ3Eu+CPViMbKmPC3j39oDnQ1769sSK3hv9j4CWJ88J89FmSFl5YR7O0LzaPOvOe+b4jdovN+ZAFg==
   </data>
  </layer>
  <layer name="Ground" width="16" height="24">
   <data encoding="base64" compression="zlib">
-   eJzVkzEOwjAMRd2iSNCpLElzTOAEwEIlbsDYhRswABMzp2ABNlY6gKMmkus2SsrGk6yojf392zgAXd4S4JECPDEOCmCvepI8mFpt82NrTS+HHtDLsMH8EuOcso1RXH1J+n2IRmIkIjU4VQ4w9ewJokn1hadXTI4hsesuj3HYxefXx5H9760AeMmun1CdwX1XRbw7P6e052wZN9l+vohmvQbqKKcBuf/IxM55aKbdWdA8eqdDGmPV7lUo/53mOjMNMMfIVFsnhho9LrF2hbHWzbuMaPC54zMlVaNBfSww7my2fJgZdBrUR2w99VHYqAfW/sIXdzIpDA==
+   eJzVUzsOwjAMdVtFgk5lSZpjAicAFipxA8Yu3IABmJg5BQuwsdIBHLURrtsoKRtPstLPe8+vjQPQxUsC3GOAB9ZeAexUD8kBo9UNP1RrelnoAL5Ivtdr5BdYp5iREghCQfq9iUdkLAI9OMoMYOJ4R7NTf+HoFcIxiJp1m4Uk7MKV14UD+98bAfCU3Tw+nYH9rpJkt3mOcc/eMlxl+/4s6vXi0VEcB3D/EeNmzn0zbfeC8uiZ9nmMVLtXrtxnmvtMNcAMK1VtnxBUmHGB2iXWStfPUuLB547PlFS1B80xx7qx2XLBzKD1oDlC9TRH3lQ1UPsLPqGPKRQ=
   </data>
  </layer>
  <layer name="Objects" width="16" height="24">
   <data encoding="base64" compression="zlib">
-   eJxjYEAFPwRR+eHiDAyd4gwkgztMDAw7ydQLAu+YiFNXSYb5ZkSaTaoZHEKE9RVLQmj0cMYGYGq0KHSvJQX6kym0u5hI/djCYzeRevdSIT6RzWEXwm43MXFGLbdQG3wjwu3o4AlUDyszA0MAWtrWJNKfIL0wwEUgf8DsAeWR70ju9Yfqg8UJtjAG6QXFzy9BiBm/kPSjux0XQFcH4oPMJCYdgtz0HcnuADQ3EwtgfvtGpL2UAgAOliQM
+   eJxjYEAFPwRR+eHiDAyd4gwYgFEYUwwZ3GFiYNiJQy8x4B0TceoqyTCfiYDbyQUcQoTVFEtCaPRwxgZgarSIDAtcwJIC/ckU2l1MpH5s4bGbSL17KXQjujnsQtjtJibOqOUWaoNvRLgdHTyB6mFlZmAIQEvbmkT6E6QXBrgI5A+YPaA88h3Jvf5QfbA4wRbGIL2g+PklCDHjF5J+dLfjAujqQHyQmcSkQ5CbviPZHYDmZmIBzG/fiLSXUgAAxZIjxQ==
   </data>
  </layer>
  <layer name="Above" width="16" height="24">
   <data encoding="base64" compression="zlib">
-   eJyllEsOgzAMRCMOUSnHKpwAuu0Guu0msO0pOUmDFEuJ689AR/ICJW/sJCNCsDXHEKZc+02uf1iPT5ntGX/P32upY436vKLsMcSW3WLrv5QZHwqfqn6bsId8UfE5D17rjag3ZkeUlHOh0u7d0lzufbkwO8/UaLy9JClTY5kF8bEyjZxF6n+GJ4+V+fBsoz5XWVI997Nr1z7d736LfwP7Ld6T9J9AeXp3ygqVl0HKuvcf1DwGh5NyXJfX9wvMmG38
+   eJydlEsOgzAMRCMOUSnHajgBdNsNsO0GsuWUPUkT1VaNG39gJEtI8XMmyYgQdE0xhLHU+/atoXwv8bd2hsXKwI0Gv5b1xPg7YRLxsQiz+nhkM+mr82fw+BD42rNB5UYP92SJ+6y8tLdHSfHu0Sqcyyvp3jVNcO/zBe9aHj1qZWoAL545Uqa979ja/wyPMzY2h2fbO+cqi6K+n91xbe/++zX+5ejXeEut/4SXx3fHrGBZGcSsS5mxctwbXCvHtKx9P/WdaKU=
   </data>
  </layer>
  <layer name="Top" width="16" height="24">
   <data encoding="base64" compression="zlib">
-   eJydVIsNhCAMZQoSxtKbgHMCdQJ0U2+DuwWESJNefUDlJU1M6aO/J8b842fNDbMz5h3tsHeT+Ng6d4jfW7TR6fgvwd3d5Q/5jhY/5Hwb41JMEPzU+xfUJGNkjpof1YdylPwSpRhN7lZdvdD2jrA6fe8cSVdLtAloAEHqmnTl3VVDC0hX44M70HwC0zbvA/2DpfkOQttoF7X97KJutAvtfkp5atxV1P1UBzT7Hm4Czb5Xv3J3GpB2F4V+ZnZGPPQW+3zG76G311d4J1AbYhs=
+   eJydVIENwyAM4wqknNXtgm4XUC5g/bT7YH1goBApywKkWIpUhZgY4uLcL07v/hDAuUeONUcEzL2VOi1P3MNjPAF7lLoAY/6dcZf8vQPWfDyujfgp17xq7EJ7Evyz7tsDabfmNX1aj1ZeolVj6T3SNQvr2TVEsJ+do3hnA/STBdLX5Cvu6R40X90u7KHdTxL/RUtri1+wCG9rs+jNZxe6tVlY59Pq0+NGofuqD+juZ7gFdPez/pWzs4C8uxn8E9ga8fh7SrHWNb4Pf7dbvC+6J2FK
   </data>
  </layer>
- <layer name="Walkable" width="16" height="24" visible="0">
+ <layer name="Walkable" width="16" height="24">
   <data encoding="base64" compression="zlib">
-   eJzdkrsNACAIBZnC/VdiIysTCj4HdryESg4egh4RNfGkZxZb+EkNy2U1ojdP1KPXmyjrTbjKP+Eem/0/4W1Ol6e7oXewla9qeHmRujdUzUNZb84uS71Tdrqr37i5CucB
+   eJzVkkEKACEMA32F//9Sf+RJCKLtRE8GelkypG4avbWQmYqez8nzA595VC6v30lGlu3uuMsmyrIJV+1POO3z5CW8elze6fbmNn/k1U86rG5zlXtD1Xsou/tPLkt3p+xtV68zAE1A38k=
   </data>
  </layer>
  <objectgroup name="Mapevents">
@@ -247,6 +247,13 @@
     <property name="spawngroup" value="poisonland_goblin2"/>
    </properties>
   </object>
+  <object name="north" type="mapchange" x="448" y="0" width="32" height="32">
+   <properties>
+    <property name="map" value="poisonland_goblincave7"/>
+    <property name="place" value="south1"/>
+   </properties>
+  </object>
+  <object name="fungus" type="mapchange" x="192" y="576" width="96" height="64"/>
  </objectgroup>
  <objectgroup name="Spawn">
   <object name="poisonland_oublig" type="spawn" x="160" y="576" width="128" height="96">
@@ -254,7 +261,67 @@
     <property name="spawngroup" value="poisonland_oublig"/>
    </properties>
   </object>
+  <object name="poisonland_fungus_dumdum" type="script" x="224" y="640" width="32" height="32">
+   <properties>
+    <property name="when" value="enter"/>
+   </properties>
+  </object>
+  <object name="poisonland_fungus_dingus" type="script" x="320" y="512" width="32" height="32">
+   <properties>
+    <property name="when" value="enter"/>
+   </properties>
+  </object>
+  <object name="poisonland_fungus_lumpus" type="script" x="288" y="576" width="32" height="32">
+   <properties>
+    <property name="when" value="enter"/>
+   </properties>
+  </object>
+  <object name="poisonland_fungus_goofus" type="script" x="288" y="608" width="32" height="32">
+   <properties>
+    <property name="when" value="enter"/>
+   </properties>
+  </object>
+  <object name="poisonland_fungus_yumyum" type="script" x="192" y="672" width="32" height="32">
+   <properties>
+    <property name="when" value="enter"/>
+   </properties>
+  </object>
+  <object name="poisonland_fungus_munchus" type="script" x="192" y="704" width="32" height="32">
+   <properties>
+    <property name="when" value="enter"/>
+   </properties>
+  </object>
+  <object name="poisonland_fungus_chonker" type="script" x="96" y="640" width="32" height="32">
+   <properties>
+    <property name="when" value="enter"/>
+   </properties>
+  </object>
+  <object name="poisonland_fungus_mongus" type="script" x="160" y="608" width="32" height="32">
+   <properties>
+    <property name="when" value="enter"/>
+   </properties>
+  </object>
+  <object name="poisonland_fungus_momo" type="script" x="128" y="672" width="32" height="32">
+   <properties>
+    <property name="when" value="enter"/>
+   </properties>
+  </object>
+  <object name="poisonland_fungus_dingdong" type="script" x="128" y="576" width="32" height="32">
+   <properties>
+    <property name="when" value="enter"/>
+   </properties>
+  </object>
  </objectgroup>
- <objectgroup name="Keys"/>
+ <objectgroup name="Keys">
+  <object name="shinypus" type="key" x="224" y="512" width="32" height="32">
+   <properties>
+    <property name="phrase" value="poisonland_fungus_shinypus"/>
+    <property name="requireId" value="andor"/>
+    <property name="requireNegation" value="true"/>
+    <property name="requireType" value="questProgress"/>
+    <property name="requireValue" value="1"/>
+   </properties>
+  </object>
+ </objectgroup>
  <objectgroup name="Replace"/>
 </map>

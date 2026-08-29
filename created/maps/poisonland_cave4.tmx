@@ -203,7 +203,7 @@
  </layer>
  <layer id="4" name="Above" width="22" height="14">
   <data encoding="base64" compression="zlib">
-   eJxjYMAEn8WwCFIBPB5C5oLCgBxz0fUYS2Ca+YlEc7G5RRnJXFLNhMUvNn3o5mID14UYGG4IYYrD1GNzi6IEIixIDVdCflMmYG4nP2n2IZu7lwm3f8kBTkAznaHuBZlNK4Cc7qgNjCRoaz4lAACo6x8O
+   eJxjYMAEn8WwCFIBPB5C5oLCgBxz0fUYS2Ca+YlEc7G5RRnJXFLNhJmFTR+6udjAdSEGhhtCuM3F5hZFCURYkBquhPymTMDcTn7S7EM2dy8Tbv+SA5yAZjpD3Qsym1YAOd1RGxhJ0NZ8SgAAeyse/g==
   </data>
  </layer>
  <layer id="5" name="Above1" width="22" height="14">
@@ -216,7 +216,7 @@
    eJxjYBgFo2AU4AOPxQbaBaOAWAAApRUA+g==
   </data>
  </layer>
- <layer id="7" name="Walkable" width="22" height="14">
+ <layer id="7" name="Walkable" width="22" height="14" visible="0">
   <data encoding="base64" compression="zlib">
    eJy7KMbAcBENYwPoasjBtDATZi6y+dQyF93NtDBzoMMWnz70cCXWfGz6CKUvZDXEugOXX7DZTQiQEkbkmkOO+dTMF5Sah8v8wYQBAXvJOg==
   </data>

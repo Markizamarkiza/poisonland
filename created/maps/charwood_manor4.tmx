@@ -234,7 +234,24 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn"/>
+ <objectgroup name="Spawn">
+  <object name="poisonland_hobgoblin" type="spawn" x="96" y="128" width="96" height="32">
+   <properties>
+    <property name="spawngroup" value="poisonland_hobgoblin"/>
+   </properties>
+  </object>
+  <object name="brightport_goblin1" type="spawn" x="64" y="192" width="96" height="160">
+   <properties>
+    <property name="quantity" value="2"/>
+    <property name="spawngroup" value="brightport_goblin2"/>
+   </properties>
+  </object>
+  <object name="brightport_goblin2" type="spawn" x="96" y="192" width="128" height="64">
+   <properties>
+    <property name="spawngroup" value="brightport_goblin2"/>
+   </properties>
+  </object>
+ </objectgroup>
  <objectgroup name="Keys"/>
  <objectgroup name="Replace"/>
 </map>

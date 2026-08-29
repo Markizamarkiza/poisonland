@@ -234,6 +234,11 @@
     <property name="place" value="north"/>
    </properties>
   </object>
+  <object name="poisonland_bridgebreak_selector" type="script" x="416" y="128" width="128" height="128">
+   <properties>
+    <property name="when" value="step"/>
+   </properties>
+  </object>
  </objectgroup>
  <objectgroup name="Spawn"/>
  <objectgroup name="Keys"/>

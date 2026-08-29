@@ -248,7 +248,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn" visible="0">
+ <objectgroup name="Spawn">
   <object name="poisonland_wildmazarth" type="spawn" x="192" y="96" width="64" height="64">
    <properties>
     <property name="spawngroup" value="poisonland_wildmazarth"/>

@@ -91,6 +91,11 @@
                 "progress":225,
                 "logText":"New Doughe in town: I baked all of the recipes possible at the Brightport academy.",
                 "rewardExperience":1000
+            },
+            {
+                "progress":230,
+                "logText":"Gourmet: Taste all of Oublig's fungus.",
+                "rewardExperience":1000
             }
         ]
     },
