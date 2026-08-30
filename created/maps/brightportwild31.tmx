@@ -211,12 +211,12 @@
    eJxjYKAueCxGZQPJBP8lB9oFQxcAABNWAhI=
   </data>
  </layer>
- <layer id="5" name="Walkable" width="19" height="7">
+ <layer id="5" name="Walkable" width="19" height="7" visible="0">
   <data encoding="base64" compression="zlib">
    eJy7KMbAcBELxgZwqcGmH5856PrwiRNjDiF3kmIGIb/gkyekh5B9uOSJdTchPxFrBgBSKjRX
   </data>
  </layer>
- <objectgroup id="6" name="Mapevents">
+ <objectgroup id="6" name="Mapevents" visible="0">
   <object id="1" name="poisoned_ground" type="script" x="32" y="32" width="544" height="96">
    <properties>
     <property name="when" value="step"/>

@@ -17904,7 +17904,7 @@
     },
     {
         "id":"poisonland_fungus_yumyum1",
-        "message":"That fungus is a yum-yum. Very nice, that's what we all eat here. Have a bite.",
+        "message":"That fungus is a yam-yam. Very nice, that's what we all eat here. Have a bite.",
         "switchToNPC":"poisonland_oublig",
         "replies":[
             {
@@ -17992,20 +17992,77 @@
     },
     {
         "id":"poisonland_fungus_momo1",
+        "message":"That fungus is a momo. The evil creatures appear when I eat it. They roar at me and follow me around. Have a bite if you're not scared.",
+        "switchToNPC":"poisonland_oublig",
         "replies":[
             {
+                "text":"Kittycats here I come!",
+                "nextPhraseID":"poisonland_fungus_momo2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":76
+                    }
+                ]
+            },
+            {
                 "text":"Sure, I'll have a bite.",
-                "nextPhraseID":"poisonland_fungus_momo2"
+                "nextPhraseID":"poisonland_fungus_momo2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":76,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I'll pass.",
+                "nextPhraseID":"X"
             }
         ]
     },
     {
         "id":"poisonland_fungus_momo2",
+        "message":"You take a small sprout and chew it. Immediately you find yourself in a strange room.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"It's kitty!",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":76
+                    }
+                ]
+            },
+            {
+                "text":"Wait what?",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":76,
+                        "negate":true
+                    }
+                ]
+            }
+        ],
         "rewards":[
             {
                 "rewardType":"questProgress",
                 "rewardID":"poisonland_nondisplay",
                 "value":76
+            },
+            {
+                "rewardType":"mapchange",
+                "rewardID":"kitty",
+                "mapName":"poisonland_kittycave"
             }
         ]
     },
@@ -18043,11 +18100,11 @@
     },
     {
         "id":"poisonland_fungus_dingdong2",
-        "message":"You take a small sprout and chew it. Immediately. You. Feel. Rested. But. Strange. They. Are. Watching. They. Are. Speaking. For. You. Can't. Run. Can't. Hide. $playername. DON'T. SLEEP. THEY. DON'T. SLEEP.",
+        "message":"You take a small sprout and chew it. Immediately. You. Feel. Awakened. But. Strange. They. Are. Watching. They. Are. Speaking. For. You. Can't. Run. Can't. Hide. $playername. DON'T. SLEEP. THEY. DON'T. SLEEP. WAKE. UP.",
         "switchToNPC":"none",
         "replies":[
             {
-                "text":"AHH, NOO. NOO. MY HEAD.",
+                "text":"AHH. NOO, NOO. MY HEAD!",
                 "nextPhraseID":"X"
             }
         ],
@@ -18098,7 +18155,7 @@
     },
     {
         "id":"poisonland_fungus_mongus1",
-        "message":"That fungus is a mongus. Have a bite then try and speak. I feed Dak it when he nags. He can't tell it apart from his favorite.",
+        "message":"That fungus is a mongus. Have a bite then try and speak. I feed Dak it when he nags. He can't tell it apart from his favorites.",
         "switchToNPC":"poisonland_oublig",
         "replies":[
             {
@@ -18282,6 +18339,175 @@
             {
                 "text":"N",
                 "nextPhraseID":"poisonland_oublig"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_kitty",
+        "message":"Meow.",
+        "replies":[
+            {
+                "text":"It's kitty! [Pet the cat.]",
+                "nextPhraseID":"poisonland_kitty1"
+            },
+            {
+                "text":"Bye bye.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_kittyleave",
+        "message":"Leave this place and return to the cave?",
+        "replies":[
+            {
+                "text":"Time to leave.",
+                "nextPhraseID":"poisonland_kittyleave1"
+            },
+            {
+                "text":"No! I haven't had enough!",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_kittyleave1",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_kittyleave2",
+                "requires":[
+                    {
+                        "requireType":"factionScore",
+                        "requireID":"poisonland_cat",
+                        "value":3,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_kittyleave3",
+                "requires":[
+                    {
+                        "requireType":"factionScore",
+                        "requireID":"poisonland_cat",
+                        "value":3
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_kittyleave2",
+        "message":"You don't want to leave this place.",
+        "replies":[
+            {
+                "text":"I want to pet the kitties more.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_kittyleave3",
+        "message":"You jump into the dark hole. Freaked out, you spin around on the floor of the cave.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_kittyleave4"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"mapchange",
+                "rewardID":"fungus",
+                "mapName":"poisonland_goblincave3"
+            },
+            {
+                "rewardType":"alignmentSet",
+                "rewardID":"poisonland_cat",
+                "value":0
+            }
+        ]
+    },
+    {
+        "id":"poisonland_kittyleave4",
+        "message":"I warned you about the monsters, did they hurt you?",
+        "switchToNPC":"poisonland_oublig",
+        "replies":[
+            {
+                "text":"Geez, they were just some kitties. The fall was scarier.",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"I want to go back...",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_kitty1",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_kitty3",
+                "requires":[
+                    {
+                        "requireType":"factionScore",
+                        "requireID":"poisonland_cat",
+                        "value":3
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_kitty2",
+                "requires":[
+                    {
+                        "requireType":"factionScore",
+                        "requireID":"poisonland_cat",
+                        "value":3,
+                        "negate":true
+                    }
+                ]
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"alignmentChange",
+                "rewardID":"poisonland_cat",
+                "value":1
+            }
+        ]
+    },
+    {
+        "id":"poisonland_kitty2",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_kitty3"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"actorCondition",
+                "rewardID":"poisonland_happy",
+                "value":5
+            }
+        ]
+    },
+    {
+        "id":"poisonland_kitty3",
+        "message":"Purr.",
+        "replies":[
+            {
+                "text":"Whose a cute little kwitty! [Pet the cat.]",
+                "nextPhraseID":"poisonland_kitty1"
+            },
+            {
+                "text":"Bye bye kitty.",
+                "nextPhraseID":"X"
             }
         ]
     }
