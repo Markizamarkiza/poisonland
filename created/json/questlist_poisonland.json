@@ -471,6 +471,10 @@
             {
                 "progress":83,
                 "logText":"ate a chonker"
+            },
+            {
+                "progress":84,
+                "logText":"dingus recieved"
             }
         ]
     },
@@ -614,6 +618,14 @@
             {
                 "progress":30,
                 "logText":"Deeper within the cave I encountered Dak and his group. One of them had pulled me from the water while I was unconscious."
+            },
+            {
+                "progress":32,
+                "logText":"A goblin named Dak ordered me to get something called a \"dingus\" from another goblin called Oublig. Quite insolent of him."
+            },
+            {
+                "progress":31,
+                "logText":"I brought Dak a dingus shroom from Oublig, he seems to speak fine now."
             },
             {
                 "progress":35,

@@ -16828,7 +16828,7 @@
         "message":"Eh, really? Boss Dak might find you interesting, head inside.",
         "replies":[
             {
-                "nextPhraseID":"X"
+                "nextPhraseID":"R"
             }
         ],
         "rewards":[
@@ -16973,7 +16973,21 @@
     },
     {
         "id":"poisonland_oublig",
-        "message":"Watch your step! You were about to step on my fungus... Yummy fungus, fungus mongus."
+        "message":"Watch your step! You were about to step on my fungus... Yummy fungus, fungus mongus.",
+        "replies":[
+            {
+                "text":"I don't know what a \"dingus\" is, but Dak asked for one.",
+                "nextPhraseID":"poisonland_oublig1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":84,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
     },
     {
         "id":"poisonland_beltran0",
@@ -17610,8 +17624,8 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_goblinquest",
-                        "value":10,
-                        "negate":true
+                        "value":31,
+                        "negate":false
                     }
                 ]
             }
@@ -17660,8 +17674,8 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_goblinquest",
-                        "value":10,
-                        "negate":true
+                        "value":31,
+                        "negate":false
                     }
                 ]
             }
@@ -17734,8 +17748,8 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_goblinquest",
-                        "value":10,
-                        "negate":true
+                        "value":31,
+                        "negate":false
                     }
                 ]
             }
@@ -17751,8 +17765,8 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_goblinquest",
-                        "value":10,
-                        "negate":true
+                        "value":31,
+                        "negate":false
                     }
                 ]
             }
@@ -17768,8 +17782,8 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_goblinquest",
-                        "value":10,
-                        "negate":true
+                        "value":31,
+                        "negate":false
                     }
                 ]
             }
@@ -17785,8 +17799,8 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_goblinquest",
-                        "value":10,
-                        "negate":true
+                        "value":31,
+                        "negate":false
                     }
                 ]
             }
@@ -17813,8 +17827,8 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_goblinquest",
-                        "value":10,
-                        "negate":true
+                        "value":31,
+                        "negate":false
                     }
                 ]
             }
@@ -17983,8 +17997,8 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_goblinquest",
-                        "value":10,
-                        "negate":true
+                        "value":31,
+                        "negate":false
                     }
                 ]
             }
@@ -18076,8 +18090,8 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_goblinquest",
-                        "value":10,
-                        "negate":true
+                        "value":31,
+                        "negate":false
                     }
                 ]
             }
@@ -18146,8 +18160,8 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_goblinquest",
-                        "value":10,
-                        "negate":true
+                        "value":31,
+                        "negate":false
                     }
                 ]
             }
@@ -18238,8 +18252,8 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_goblinquest",
-                        "value":10,
-                        "negate":true
+                        "value":31,
+                        "negate":false
                     }
                 ]
             }
@@ -18403,7 +18417,7 @@
         "message":"You don't want to leave this place.",
         "replies":[
             {
-                "text":"I want to pet the kitties more.",
+                "text":"I want to pet the kitties!",
                 "nextPhraseID":"X"
             }
         ]
@@ -18437,7 +18451,7 @@
         "switchToNPC":"poisonland_oublig",
         "replies":[
             {
-                "text":"Geez, they were just some kitties. The fall was scarier.",
+                "text":"Geez, those were just some kitties. The fall was scarier.",
                 "nextPhraseID":"X"
             },
             {
@@ -18502,7 +18516,7 @@
         "message":"Purr.",
         "replies":[
             {
-                "text":"Whose a cute little kwitty! [Pet the cat.]",
+                "text":"Whose a kyute ltwittle kwitty! [Pet the cat.]",
                 "nextPhraseID":"poisonland_kitty1"
             },
             {
@@ -18510,5 +18524,115 @@
                 "nextPhraseID":"X"
             }
         ]
+    },
+    {
+        "id":"poisonland_goblin_vary",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_goblin1",
+                "requires":[
+                    {
+                        "requireType":"random",
+                        "requireID":"70/100"
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_goblin2",
+                "requires":[
+                    {
+                        "requireType":"random",
+                        "requireID":"30/100"
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_goblin3"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_goblin1",
+        "message":"Heh, you look funny."
+    },
+    {
+        "id":"poisonland_goblin2",
+        "message":"A human, I've seen plenty of you on the surface. Hehe, damn Dartax. I haven't ventured around because of those stinkers.",
+        "replies":[
+            {
+                "text":"Dartax?",
+                "nextPhraseID":"poisonland_goblin4"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_goblin3",
+        "message":"Nice visitor. You're pretty clean, as opposed to Markart, big stinkers.",
+        "replies":[
+            {
+                "text":"What's a Markart.",
+                "nextPhraseID":"poisonland_goblin5"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_goblin4",
+        "message":"Speak with Dak if you wanna hear our grudges, hehe 'Grudges' Heh."
+    },
+    {
+        "id":"poisonland_dak_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dak0"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak0",
+        "message":"A human! You've got to address me with RESPECT. Respect!",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dak1"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak1",
+        "message":"Argh, it's back! Someone fetch me a dingus! YOU, human. Fetch me a dingus from Oublig.",
+        "replies":[
+            {
+                "text":"I have your dingus here.",
+                "nextPhraseID":"poisonland_dak2",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"poisonland_dingus",
+                        "value":1
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak2"
+    },
+    {
+        "id":"poisonland_oublig1",
+        "message":"Uh-huh-huh, a dingus. Here's one. Mmm, dingus bingus.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_goblin5",
+        "message":"You know, a Margarth. Pff, a Markharth. AAA, a Mazarth!"
     }
 ]
