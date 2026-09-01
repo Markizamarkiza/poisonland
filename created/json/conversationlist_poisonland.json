@@ -3889,7 +3889,7 @@
             {
                 "rewardType":"questProgress",
                 "rewardID":"poisonland_nondisplay",
-                "value":27
+                "value":85
             }
         ]
     },
@@ -4124,7 +4124,7 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_nondisplay",
-                        "value":27
+                        "value":85
                     }
                 ]
             },
@@ -4135,7 +4135,7 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_nondisplay",
-                        "value":27,
+                        "value":85,
                         "negate":true
                     },
                     {
@@ -7279,6 +7279,11 @@
                         "requireID":"achievements",
                         "value":225,
                         "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"achievements",
+                        "value":1
                     }
                 ]
             },
@@ -16973,7 +16978,7 @@
     },
     {
         "id":"poisonland_oublig",
-        "message":"Watch your step! You were about to step on my fungus... Yummy fungus, fungus mongus.",
+        "message":"Watch your step! You were about to step on my fungus... Yummy fungus, fungus for mongus!",
         "replies":[
             {
                 "text":"I don't know what a \"dingus\" is, but Dak asked for one.",
@@ -17317,6 +17322,11 @@
                 "rewardType":"questProgress",
                 "rewardID":"poisonland_nondisplay",
                 "value":70
+            },
+            {
+                "rewardType":"mapchange",
+                "rewardID":"gap2",
+                "mapName":"charwood_east4"
             }
         ]
     },
@@ -18261,7 +18271,7 @@
     },
     {
         "id":"poisonland_fungus_chonker1",
-        "message":"That fungus is a chonker. A really nice donker. A really good splonker. Let's go, have a bite!",
+        "message":"That fungus is a chonker. A really nice donker. A really good splonker. Let's go $playername, have a bite!",
         "switchToNPC":"poisonland_oublig",
         "replies":[
             {
@@ -18276,7 +18286,7 @@
     },
     {
         "id":"poisonland_fungus_chonker2",
-        "message":"You take a small sprout and chew it. Your muscles tense and you feel a sudden burst of strength.",
+        "message":"You take a small sprout and chew it. Your muscles tense and you feel a sudden burst of strength and motivation.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -18312,7 +18322,7 @@
     },
     {
         "id":"poisonland_fungus_lumpus3",
-        "message":"No, your stinker your business. Leave it here though, see how nicely it makes the lumpus grow.",
+        "message":"No, your stinker is your business. Leave it here though, see how nicely it makes the lumpus grow.",
         "switchToNPC":"poisonland_oublig",
         "replies":[
             {
@@ -18350,6 +18360,40 @@
     {
         "id":"poisonland_oublig_selector",
         "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_oublig2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":40
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":45,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":20,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_oublig3",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"achievements",
+                        "value":230
+                    }
+                ]
+            },
             {
                 "text":"N",
                 "nextPhraseID":"poisonland_oublig"
@@ -18516,7 +18560,7 @@
         "message":"Purr.",
         "replies":[
             {
-                "text":"Whose a kyute ltwittle kwitty! [Pet the cat.]",
+                "text":"Whose a kyute lwittle kwitty! [Pet the cat.]",
                 "nextPhraseID":"poisonland_kitty1"
             },
             {
@@ -18534,7 +18578,7 @@
                 "requires":[
                     {
                         "requireType":"random",
-                        "requireID":"70/100"
+                        "requireID":"50/100"
                     }
                 ]
             },
@@ -18560,7 +18604,7 @@
     },
     {
         "id":"poisonland_goblin2",
-        "message":"A human, I've seen plenty of you on the surface. Hehe, damn Dartax. I haven't ventured around because of those stinkers.",
+        "message":"I've seen plenty of you humans on the surface. Damn Dartax. Haven't ventured out in while because of those stinkers.",
         "replies":[
             {
                 "text":"Dartax?",
@@ -18570,21 +18614,65 @@
     },
     {
         "id":"poisonland_goblin3",
-        "message":"Nice visitor. You're pretty clean, as opposed to Markart, big stinkers.",
+        "message":"Nice visitor. You're pretty clean, unlike those big Markart stinkers.",
         "replies":[
             {
-                "text":"What's a Markart.",
+                "text":"What's a Markart?",
                 "nextPhraseID":"poisonland_goblin5"
             }
         ]
     },
     {
         "id":"poisonland_goblin4",
-        "message":"Speak with Dak if you wanna hear our grudges, hehe 'Grudges' Heh."
+        "message":"Speak with Dak if you wanna hear our grudges, hehe 'Grudges' funny word."
     },
     {
         "id":"poisonland_dak_selector",
         "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dak5",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":51
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dak5",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":50
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dak4",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":40
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dak3",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":31
+                    }
+                ]
+            },
             {
                 "text":"N",
                 "nextPhraseID":"poisonland_dak0"
@@ -18619,20 +18707,251 @@
         ]
     },
     {
-        "id":"poisonland_dak2"
+        "id":"poisonland_dak2",
+        "message":"Mmm, that's the stuff, I'm feeling all better. Now, what brings you before the great Dak, he who grasped the chains and broke the shackles!",
+        "replies":[
+            {
+                "text":"I think that's obvious. You seem quite friendly, which is unusual.",
+                "nextPhraseID":"poisonland_dak8"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_goblinquest",
+                "value":31
+            }
+        ]
     },
     {
         "id":"poisonland_oublig1",
         "message":"Uh-huh-huh, a dingus. Here's one. Mmm, dingus bingus.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_oublig4"
+            }
+        ],
         "rewards":[
             {
                 "rewardType":"questProgress",
                 "rewardID":"poisonland_nondisplay"
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"poisonland_dingus",
+                "value":1
             }
         ]
     },
     {
         "id":"poisonland_goblin5",
         "message":"You know, a Margarth. Pff, a Markharth. AAA, a Mazarth!"
+    },
+    {
+        "id":"poisonland_oublig2",
+        "message":"I heard Dak's shouts all the way here. If you're going to face Dartax you have to know they have traps set on the way there. Watch out for the cracks on the bridge.",
+        "replies":[
+            {
+                "text":"Thanks, good to know.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_goblinquest",
+                "value":45
+            }
+        ]
+    },
+    {
+        "id":"poisonland_oublig3",
+        "message":"You are a real fungus lover. Love those who love the fungus, you know?",
+        "replies":[
+            {
+                "text":"That was quite the unusual experience.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_oublig4",
+        "message":"Dak, pain in my behind. I eat shrooms, he eats shrooms. I make jokes, he makes jokes. I grow shrooms, he does not know how. Great success!"
+    },
+    {
+        "id":"poisonland_fungusachievement",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_fungusachievement1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"achievements",
+                        "value":1
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"achievements",
+                        "value":230,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":73
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":74
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":75
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":76
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":77
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":78
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":79
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":80
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":81
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":82
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":83
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_fungusachievement1",
+        "message":"You have a stomach-churning realization. You sampled a fungus from every one of Oublig's patches.",
+        "replies":[
+            {
+                "text":"I'm still alive!",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"I need to rinse my mouth somewhere.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"achievements",
+                "value":230
+            }
+        ]
+    },
+    {
+        "id":"poisonland_retep_selector"
+    },
+    {
+        "id":"poisonland_dak3",
+        "message":"What brings you before the great Dak, he who grasped the chains and broke the shackles!",
+        "replies":[
+            {
+                "text":"I think that's obvious. You seem quite friendly, which is unusual.",
+                "nextPhraseID":"poisonland_dak8"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_swordwipe",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_swordwipe1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":15,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"killedMonster",
+                        "requireID":"poisoland_goblinguard",
+                        "value":1
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_swordwipe1",
+        "message":"You swing to the side to wipe the blood off. The monster proved to be no challenge. There are certainly more inside.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_goblinquest",
+                "value":15
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak4",
+        "message":"It's you again, $playername.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dak7"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak5",
+        "message":"You made that fool Dartax pay the price for the lives of our brethren.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dak6"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak6",
+        "message":"As you can see, our numbers around here have increased. Plenty wished to join us after the spell broke."
+    },
+    {
+        "id":"poisonland_dak7",
+        "message":"What do you want learn this time?"
+    },
+    {
+        "id":"poisonland_dak8"
     }
 ]

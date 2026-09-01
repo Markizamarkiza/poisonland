@@ -302,6 +302,11 @@
     <property name="requireValue" value="1"/>
    </properties>
   </object>
+  <object name="poisonland_fungusachievement" type="script" x="0" y="448" width="384" height="320">
+   <properties>
+    <property name="when" value="step"/>
+   </properties>
+  </object>
  </objectgroup>
  <objectgroup name="Spawn">
   <object name="poisonland_oublig" type="spawn" x="160" y="576" width="128" height="96">

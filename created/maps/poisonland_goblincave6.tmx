@@ -239,6 +239,11 @@
     <property name="place" value="rope"/>
    </properties>
   </object>
+  <object name="poisonland_swordwipe" type="script" x="128" y="128" width="64" height="32">
+   <properties>
+    <property name="when" value="enter"/>
+   </properties>
+  </object>
  </objectgroup>
  <objectgroup name="Spawn">
   <object name="poisoland_goblinguard" type="spawn" x="160" y="160" width="32" height="32">

@@ -200,7 +200,8 @@
         "iconID":"monsters_rltiles4:18",
         "unique":1,
         "faction":"poisonland_goblins",
-        "horizontalFlipChance":100
+        "horizontalFlipChance":100,
+        "phraseID":"poisonland_retep_selector"
     },
     {
         "id":"poisonland_goblin",

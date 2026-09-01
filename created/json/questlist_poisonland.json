@@ -34,7 +34,7 @@
             },
             {
                 "progress":20,
-                "logText":"He told me he had heard a different version of the battle of Brightport, the monsters that emerged did not differentiate between feygard or Nor city in their carnage."
+                "logText":"He told me he had heard a different version of the battle of Brightport, the monsters that emerged did not differentiate between Feygard or Nor city in their carnage."
             },
             {
                 "progress":25,
@@ -244,7 +244,7 @@
                 "logText":"Spoken with eiden at the start of the lecture"
             },
             {
-                "progress":27,
+                "progress":85,
                 "logText":"book received from aurelia"
             },
             {
@@ -601,11 +601,11 @@
             },
             {
                 "progress":10,
-                "logText":"Before the goblin could spew its vile words I moved to slay it.."
+                "logText":"Before the goblin could spew its vile words I moved to slay it."
             },
             {
                 "progress":15,
-                "logText":"The goblins inside offered little resistance. I made quick work of them."
+                "logText":"The goblin offered little resistance. I made quick work of it."
             },
             {
                 "progress":20,
@@ -621,7 +621,7 @@
             },
             {
                 "progress":32,
-                "logText":"A goblin named Dak ordered me to get something called a \"dingus\" from another goblin called Oublig. Quite insolent of him."
+                "logText":"A goblin named Dak ordered me to get something called a \"dingus\" from another goblin called Oublig. Quite rudely even."
             },
             {
                 "progress":31,
@@ -633,7 +633,7 @@
             },
             {
                 "progress":40,
-                "logText":"The chief of the goblin clan which pillaged Charwood, Dartax. Draws his power from these shamans. If I find and slay the shamans before confronting Dartax I should have a much easier battle against him."
+                "logText":"The goblin chief Dartax draws his power from those shamans. If I find and slay the shamans before confronting Dartax I should have a much easier battle against him."
             },
             {
                 "progress":45,
@@ -641,11 +641,15 @@
             },
             {
                 "progress":46,
-                "logText":"I found the room where Dartax stands in."
+                "logText":"I found Dartax's chamber. Time to end his reign."
             },
             {
                 "progress":50,
                 "logText":"I defeated the goblin chief and his shamans. Once I stepped outside a horn rang and the goblins of Charwood hastily scattered in every direction. I should tell Maevalia what happened."
+            },
+            {
+                "progress":51,
+                "logText":"I defeated the goblin chief and his shamans. Once I stepped outside a horn rang and the goblins hastily scattered in every direction."
             },
             {
                 "progress":100,
