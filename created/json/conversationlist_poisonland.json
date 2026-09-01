@@ -16989,6 +16989,11 @@
                         "requireID":"poisonland_nondisplay",
                         "value":84,
                         "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":32
                     }
                 ]
             }
@@ -17192,6 +17197,18 @@
                 "rewardType":"questProgress",
                 "rewardID":"poisonland_goblinquest",
                 "value":20
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":86,
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":35
+                    }
+                ]
             }
         ]
     },
@@ -18704,6 +18721,13 @@
                     }
                 ]
             }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_goblinquest",
+                "value":32
+            }
         ]
     },
     {
@@ -18711,7 +18735,18 @@
         "message":"Mmm, that's the stuff, I'm feeling all better. Now, what brings you before the great Dak, he who grasped the chains and broke the shackles!",
         "replies":[
             {
-                "text":"I think that's obvious. You seem quite friendly, which is unusual.",
+                "text":"I just stumbled upon this place and decided not to slaughter you like I did those pests in Charwood.",
+                "nextPhraseID":"poisonland_dak9",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"charwood1",
+                        "value":115
+                    }
+                ]
+            },
+            {
+                "text":"You seem quite friendly, which is unusual.",
                 "nextPhraseID":"poisonland_dak8"
             }
         ],
@@ -18885,7 +18920,18 @@
         "message":"What brings you before the great Dak, he who grasped the chains and broke the shackles!",
         "replies":[
             {
-                "text":"I think that's obvious. You seem quite friendly, which is unusual.",
+                "text":"I just stumbled upon this place and decided not to slaughter you like I did those pests in Charwood.",
+                "nextPhraseID":"poisonland_dak9",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"charwood1",
+                        "value":115
+                    }
+                ]
+            },
+            {
+                "text":"You seem quite friendly, which is unusual.",
                 "nextPhraseID":"poisonland_dak8"
             }
         ]
@@ -18931,6 +18977,21 @@
                 "text":"N",
                 "nextPhraseID":"poisonland_dak7"
             }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_goblinquest",
+                "value":30,
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":86,
+                        "negate":false
+                    }
+                ]
+            }
         ]
     },
     {
@@ -18945,13 +19006,401 @@
     },
     {
         "id":"poisonland_dak6",
-        "message":"As you can see, our numbers around here have increased. Plenty wished to join us after the spell broke."
+        "message":"As you can see, our numbers around here have increased. Plenty wished to join us after the shaman's spells were wiped."
     },
     {
         "id":"poisonland_dak7",
-        "message":"What do you want learn this time?"
+        "message":"What do you want learn this time?",
+        "replies":[
+            {
+                "text":"How do I deal with Dartax, again?",
+                "nextPhraseID":"poisonland_dak21",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":40
+                    }
+                ]
+            },
+            {
+                "text":"While exploring I fell into a stream of water and it felt like someone pulled me out. Was it one of you?",
+                "nextPhraseID":"poisonland_dak23",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":30
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":87,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Can you tell me about the goblins again?",
+                "nextPhraseID":"poisonland_dak10",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":35
+                    }
+                ]
+            }
+        ]
     },
     {
-        "id":"poisonland_dak8"
+        "id":"poisonland_dak8",
+        "message":"You're asking why we're not like our cousins you met aboveground, eh?",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dak10"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak9",
+        "message":"You were right not to fight. Neither I nor my friends want to harm you. There are a lot of things to explain.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dak10"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak10",
+        "message":"Going back to time immemorial, we goblins rose from spirits inhabiting the bodies of mushrooms.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dak11"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak11",
+        "message":"Straying further from our fellow spirits, it became tradition to ordain shamans to carry our words to them. Our tribe had five such shamans.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dak12"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak12",
+        "message":"But one day, a shaman fled to the caverns where we were forbidden to go because of the evil creatures. And in there, something awoke.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dak13"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak13",
+        "message":"The shaman's name was Dartax. He and those who followed him came back changed, following a \"master.\" Along with their return came the dragon's army: pyrelings, emberlings, and other assorted fire spirits. This master's name was Thukuzun.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dak14"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak14",
+        "message":"Forced by the Shamans who received Thukuzun's powers, our whole clan began worshipping the fiery dragon's power. The heat was unbearable so we started prodding the ceilings and made cracks from which our whispers were to be heard, soon the hole was created and we finally escaped the control of the dragon. ",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dak15"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak15",
+        "message":"I implored my fellow shamans to discard the dragon's power and live freely once again, but they ignored me. They wanted to capture humans and offer them to Thukuzun in exchange for even more power. Taking the opportunity, I wiped their influence from the minds of my fellow goblins and we took refuge here.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dak19"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_goblinquest",
+                "value":35
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak16",
+        "message":"You fool. Thukuzun is a draconic lich. It cannot be defeated without crushing its heart. You must have dealt with a bone puppet!",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dak22"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak17",
+        "message":"Ahem, as you can see, the spell still lingers somewhat. Every now and then we have to break it this way. Hehe.",
+        "switchToNPC":"poisonland_dak",
+        "replies":[
+            {
+                "text":"So these shamans are still around?",
+                "nextPhraseID":"poisonland_dak18"
+            },
+            {
+                "text":"I defeated that former master of yours. It was nothing but bone.",
+                "nextPhraseID":"poisonland_dak16",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"charwood2",
+                        "value":50
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak18",
+        "message":"Indeed, they follow Dartax and use their powers to strenghten him. If you are to face Dartax you have to take out the shamans, else the fight would be unwinnable.",
+        "replies":[
+            {
+                "text":"Find the shamans and defeat them. Understood.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_goblinquest",
+                "value":40
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak19",
+        "message":"Thukuzun the Great! You fools shall feel its wrath! Bow down before the might of the Thukuzun!",
+        "switchToNPC":"poisonland_retep",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dak20"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak20",
+        "message":"Dak and the rest of the tribe grin. They drop what they're doing and line up in front of the goblin. One by one, they each give him a slap.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dak17"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak21",
+        "message":"The goblin shamans use their powers to strenghten him. If you are to face Dartax you have to take out the shamans, else the fight would be unwinnable.",
+        "replies":[
+            {
+                "text":"Find the shamans and defeat them. Understood.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_goblinquest",
+                "value":40
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak22",
+        "message":"Whether it's defeated or not it's powers still linger in the shamans. If you want to stop it from spreading its influence you have to defeat Dartax.",
+        "replies":[
+            {
+                "text":"What should I do?",
+                "nextPhraseID":"poisonland_dak21"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak23",
+        "message":"Eh, maybe. Retep returned quite wet, you can ask him.",
+        "replies":[
+            {
+                "text":"Sure, I'll ask him.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":87
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dartaxdefeat",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dartaxdefeat1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":50,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":51,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"killedMonster",
+                        "requireID":"poisonland_goblinking0",
+                        "value":1
+                    },
+                    {
+                        "requireType":"killedMonster",
+                        "requireID":"poisonland_shaman",
+                        "value":3
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dartaxdefeat1"
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":50,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":51,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"killedMonster",
+                        "requireID":"poisonland_goblinking1",
+                        "value":1
+                    },
+                    {
+                        "requireType":"killedMonster",
+                        "requireID":"poisonland_shaman",
+                        "value":3
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dartaxdefeat1"
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":50,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":51,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"killedMonster",
+                        "requireID":"poisonland_goblinking2",
+                        "value":1
+                    },
+                    {
+                        "requireType":"killedMonster",
+                        "requireID":"poisonland_shaman",
+                        "value":3
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dartaxdefeat1"
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":50,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":51,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"killedMonster",
+                        "requireID":"poisonland_goblinking3",
+                        "value":1
+                    },
+                    {
+                        "requireType":"killedMonster",
+                        "requireID":"poisonland_shaman",
+                        "value":3
+                    }
+                ]
+            },
+        ]
+    },
+    {
+        "id":"poisonland_dartaxdefeat1",
+        "message":"dartax defeat teehee.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_goblinquest",
+                "value":50,
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"charwood1",
+                        "value":115
+                    }
+                ]
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_goblinquest",
+                "value":51,
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"charwood1",
+                        "value":115,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
     }
 ]

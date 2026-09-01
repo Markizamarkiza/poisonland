@@ -475,6 +475,14 @@
             {
                 "progress":84,
                 "logText":"dingus recieved"
+            },
+            {
+                "progress":86,
+                "logText":"Fell after first meeting."
+            },
+            {
+                "progress":87,
+                "logText":"spoke regarding the save"
             }
         ]
     },
@@ -629,7 +637,7 @@
             },
             {
                 "progress":35,
-                "logText":"Speaking to Dak I learnt that the goblins terrorizing the settlement of Charwood once lived peacefully in the caves before Thukuzun, a draconic lich, gave his powers to a group of shamans who used them to control the rest and force them to serve Thukuzun."
+                "logText":"Speaking to Dak I learnt that the goblins terrorizing the settlement of Charwood once lived peacefully in the caves before Thukuzun, a dragon, gave his powers to a group of shamans who used them to control the rest and force them to serve Thukuzun."
             },
             {
                 "progress":40,
