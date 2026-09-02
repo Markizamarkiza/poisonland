@@ -657,11 +657,15 @@
             },
             {
                 "progress":50,
-                "logText":"I defeated the goblin chief and his shamans. Once I stepped outside a horn rang and the goblins of Charwood hastily scattered in every direction. I should tell Maevalia what happened."
+                "logText":"I defeated the goblin chief and his shamans. Once I stepped outside a horn rang and the goblins of Charwood hastily scattered in every direction. I should check what happened in Charwood."
             },
             {
                 "progress":51,
                 "logText":"I defeated the goblin chief and his shamans. Once I stepped outside a horn rang and the goblins hastily scattered in every direction."
+            },
+            {
+                "progress":53,
+                "logText":"The goblins of Charwood are all gone, I should tell Maevalia what happened."
             },
             {
                 "progress":100,

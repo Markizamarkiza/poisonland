@@ -59,5 +59,26 @@
                 "value":30
             }
         ]
+    },
+    {
+        "id":"maevalia_q1",
+        "message":"Thank you for all your help!",
+        "replies":[
+            {
+                "text":"I bring good news. The goblins are out of Charwood.",
+                "nextPhraseID":"poisonland_maevalia1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":53
+                    }
+                ]
+            },
+            {
+                "text":"Can I rest here?",
+                "nextPhraseID":"maevalia_d2"
+            }
+        ]
     }
 ]

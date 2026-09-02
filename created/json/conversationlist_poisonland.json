@@ -19153,7 +19153,7 @@
     },
     {
         "id":"poisonland_dak13",
-        "message":"The shaman's name was Dartax. He and those who followed him came back changed, following a \"master.\" Along with their return came the dragon. With his breath, he turned our home into a sea of magma, and fire spirits arose. This master's name was Thukuzun.",
+        "message":"The shaman's name was Dartax. He and those who followed him came back as hobgoblins, following a \"master.\" Along with their return came the dragon. With his breath, he turned our home into a sea of magma, and fire spirits rose. This master's name was Thukuzun.",
         "replies":[
             {
                 "text":"N",
@@ -19163,7 +19163,7 @@
     },
     {
         "id":"poisonland_dak14",
-        "message":"The shamans who received Thukuzun's powers forced our whole clan to revere the fiery dragon as a deity. The heat became unbearable, so we began prodding the ceilings and made cracks where whispers could be heard. Soon the miners found the cracks and began digging. They opened a hole, and Thukuzun's breath escaped, burning all of them to ash.",
+        "message":"The shamans who received Thukuzun's powers cast a spell to force our whole clan to revere the fiery dragon as a deity. The heat became unbearable, so we began prodding the ceilings and made cracks where whispers could be heard. Soon the miners found the cracks and began digging. They opened a hole, and Thukuzun's breath escaped, burning all of them to ash.",
         "replies":[
             {
                 "text":"N",
@@ -19173,7 +19173,7 @@
     },
     {
         "id":"poisonland_dak15",
-        "message":"I implored my fellow shamans to discard the dragon's power and live freely once again, but they ignored me. They wanted to capture humans and offer them to Thukuzun in exchange for even more power. Taking the opportunity, I wiped their influence from the minds of my underlings, and we took refuge here.",
+        "message":"I implored my fellow shamans to discard the dragon's power and live freely once again, but they ignored me. They wanted to capture humans and offer them to Thukuzun in exchange for even more power. Taking the opportunity, I wiped the influence of their spells from the minds of my tribe, and we took refuge here.",
         "replies":[
             {
                 "text":"N",
@@ -19190,7 +19190,7 @@
     },
     {
         "id":"poisonland_dak16",
-        "message":"You fool, Thukuzun is a draconic lich! It cannot be defeated that easily without crushing its heart. You must have dealt with a bone puppet!",
+        "message":"You fool, Thukuzun is a draconic lich! You cannot defeat a lich fully without crushing its heart. You must have dealt with a bone puppet!",
         "replies":[
             {
                 "text":"N",
@@ -19278,7 +19278,7 @@
     },
     {
         "id":"poisonland_dak22",
-        "message":"Whether Thukuzun is defeated or not it's powers still linger in the shamans. If you want to stop it from spreading its influence you have to defeat Dartax.",
+        "message":"Whether Thukuzun is defeated or not its powers still linger in the shamans. If you want to stop it from spreading its influence you have to defeat Dartax.",
         "replies":[
             {
                 "text":"What should I do?",
@@ -19291,7 +19291,7 @@
         "message":"Eh, maybe. Retep returned quite wet, you can ask him.",
         "replies":[
             {
-                "text":"Sure, I'll ask him.",
+                "text":"Sure, I will.",
                 "nextPhraseID":"X"
             }
         ],
@@ -19493,6 +19493,43 @@
                 "rewardType":"removeSpawnArea",
                 "rewardID":"guard",
                 "mapName":"poisonland_goblincave3"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_maevalia1",
+        "message":"Thank the Shadow! What happened?",
+        "replies":[
+            {
+                "text":"It's a long story. In short, I defeated their leader in combat and the rest fled.",
+                "nextPhraseID":"poisonland_maevalia2"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_maevalia2",
+        "message":"That means it's finally over...",
+        "switchToNPC":"khorailla",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_maevalia4"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_maevalia3",
+        "message":"Indeed. You had no reason to help us, yet you went above and beyond. You not only helped find our missing people but also dealt with those hordes of monsters.",
+        "switchToNPC":"maevalia"
+    },
+    {
+        "id":"poisonland_maevalia4",
+        "message":"You are a hero $playername!",
+        "switchToNPC":"kantya",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_maevalia3"
             }
         ]
     }
