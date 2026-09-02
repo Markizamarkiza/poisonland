@@ -16743,7 +16743,15 @@
             {
                 "rewardType":"questProgress",
                 "rewardID":"poisonland_goblinquest",
-                "value":5
+                "value":5,
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":20,
+                        "negate":true
+                    }
+                ]
             }
         ]
     },
@@ -16833,19 +16841,8 @@
         "message":"Eh, really? Boss Dak might find you interesting, head inside.",
         "replies":[
             {
-                "nextPhraseID":"R"
-            }
-        ],
-        "rewards":[
-            {
-                "rewardType":"removeSpawnArea",
-                "rewardID":"poisonland_goblinguard",
-                "mapName":"poisonland_goblincave6"
-            },
-            {
-                "rewardType":"removeSpawnArea",
-                "rewardID":"poisonland_goblinguard",
-                "mapName":"poisonland_goblincave3"
+                "text":"N",
+                "nextPhraseID":"poisonland_goblinguard3"
             }
         ]
     },
@@ -16978,10 +16975,14 @@
     },
     {
         "id":"poisonland_oublig",
-        "message":"Watch your step! You were about to step on my fungus... Yummy fungus, fungus for mongus!",
+        "message":"Watch your step! You were about to step on my fungus... Yummy fungus, fungus f-for mongus!",
         "replies":[
             {
-                "text":"I don't know what a \"dingus\" is, but Dak asked for one.",
+                "text":"What's with all these mushrooms around.",
+                "nextPhraseID":"poisonland_oublig5"
+            },
+            {
+                "text":"I don't know what a \"dingus\" is, but your friend Dak asked for one.",
                 "nextPhraseID":"poisonland_oublig1",
                 "requires":[
                     {
@@ -17185,7 +17186,7 @@
     },
     {
         "id":"poisonland_bridgebreak1",
-        "message":"You find yourself washed up beside a stream inside a cave. Everything after the fall is a hazy memory. But you are safe for now.",
+        "message":"You find yourself washed up beside the stream inside a cave. Everything after the fall is a hazy memory. But you are safe for now.",
         "replies":[
             {
                 "text":"That was close, I can't swim!",
@@ -17450,7 +17451,7 @@
             },
             {
                 "rewardType":"spawnAll",
-                "rewardID":"mazart1",
+                "rewardID":"mazarth1",
                 "mapName":"charwood_manor10"
             },
             {
@@ -17610,7 +17611,18 @@
         "switchToNPC":"poisonland_goblinking_display",
         "replies":[
             {
-                "nextPhraseID":"X"
+                "text":"You'll pay for what you did to Charwood!",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"charwood1",
+                        "value":115
+                    }
+                ]
+            },
+            {
+                
             }
         ],
         "rewards":[
@@ -17627,7 +17639,15 @@
         "switchToNPC":"none",
         "replies":[
             {
-                "nextPhraseID":"X"
+                "text":"You'll pay for what you did to Charwood!",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"charwood1",
+                        "value":115
+                    }
+                ]
             }
         ]
     },
@@ -17637,7 +17657,15 @@
         "switchToNPC":"none",
         "replies":[
             {
-                "nextPhraseID":"X"
+                "text":"You'll pay for what you did to Charwood!",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"charwood1",
+                        "value":115
+                    }
+                ]
             }
         ]
     },
@@ -17650,8 +17678,8 @@
                 "requires":[
                     {
                         "requireType":"questProgress",
-                        "requireID":"poisonland_goblinquest",
-                        "value":31,
+                        "requireID":"poisonland_nondisplay",
+                        "value":88,
                         "negate":false
                     }
                 ]
@@ -17660,7 +17688,7 @@
     },
     {
         "id":"poisonland_fungus_dumdum1",
-        "message":"That fungus is a dum-dum. Makes you dizzy and numb. You can bite it, it doesn't affect dumb people.",
+        "message":"That fungus is a dum-dum. Makes you dizzy and numb. You can bite it, doesn't affect dumb people.",
         "switchToNPC":"poisonland_oublig",
         "replies":[
             {
@@ -17700,8 +17728,8 @@
                 "requires":[
                     {
                         "requireType":"questProgress",
-                        "requireID":"poisonland_goblinquest",
-                        "value":31,
+                        "requireID":"poisonland_nondisplay",
+                        "value":88,
                         "negate":false
                     }
                 ]
@@ -17744,7 +17772,7 @@
     },
     {
         "id":"poisonland_fungus_dingus2",
-        "message":"You take a small sprout and chew it. A dam of emotions bursts. - You think you're back in Crossglen, at the mouth of the hearth, with your father and mother nearby.",
+        "message":"You take a small sprout and chew it. A dam of emotions bursts. - You feel as if you're back in Crossglen, at the mouth of the hearth, with your father and mother nearby.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -17774,8 +17802,8 @@
                 "requires":[
                     {
                         "requireType":"questProgress",
-                        "requireID":"poisonland_goblinquest",
-                        "value":31,
+                        "requireID":"poisonland_nondisplay",
+                        "value":88,
                         "negate":false
                     }
                 ]
@@ -17791,8 +17819,8 @@
                 "requires":[
                     {
                         "requireType":"questProgress",
-                        "requireID":"poisonland_goblinquest",
-                        "value":31,
+                        "requireID":"poisonland_nondisplay",
+                        "value":88,
                         "negate":false
                     }
                 ]
@@ -17808,8 +17836,8 @@
                 "requires":[
                     {
                         "requireType":"questProgress",
-                        "requireID":"poisonland_goblinquest",
-                        "value":31,
+                        "requireID":"poisonland_nondisplay",
+                        "value":88,
                         "negate":false
                     }
                 ]
@@ -17825,8 +17853,8 @@
                 "requires":[
                     {
                         "requireType":"questProgress",
-                        "requireID":"poisonland_goblinquest",
-                        "value":31,
+                        "requireID":"poisonland_nondisplay",
+                        "value":88,
                         "negate":false
                     }
                 ]
@@ -17901,11 +17929,11 @@
     },
     {
         "id":"poisonland_fungus_shinypus3",
-        "message":"I see where you reach but once is enough! That one's a shinypus, special one. My friends get on their knees and I climb them to reach it. Very good system.",
+        "message":"I see where you reach but once is enough! That fungus is a shinypus, special one. My friends get on their knees and I climb them to reach it. Very good system.",
         "switchToNPC":"poisonland_oublig",
         "replies":[
             {
-                "text":"Eh... If you say so.",
+                "text":"If you say so.",
                 "nextPhraseID":"X"
             }
         ]
@@ -17960,7 +17988,7 @@
     },
     {
         "id":"poisonland_fungus_yumyum2",
-        "message":"You take a small sprout and chew it. It tastes quite... nice? The taste is agreeable but it's also nutritious.",
+        "message":"You take a small sprout and chew it. It tastes quite... nice?! The mushroom not only tastes agreeable but is also nutritious.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -17998,11 +18026,11 @@
     },
     {
         "id":"poisonland_fungus_munchus2",
-        "message":"You rip off a leaf and chew it. Makes you feel funny and relaxed. And hungry? You discover new sensations with every passing moment.",
+        "message":"You rip off a leaf and chew it. Makes you feel funny and relaxed. And hungrier? Almost like a spice. You discover new sensations with every passing moment.",
         "switchToNPC":"none",
         "replies":[
             {
-                "text":"Ooh, the gold would pile high if I sold this in Crossglen.",
+                "text":"The gold would pile high if I sold this in Crossglen. How do you cultivate this?",
                 "nextPhraseID":"poisonland_fungus_munchus3"
             }
         ],
@@ -18023,8 +18051,8 @@
                 "requires":[
                     {
                         "requireType":"questProgress",
-                        "requireID":"poisonland_goblinquest",
-                        "value":31,
+                        "requireID":"poisonland_nondisplay",
+                        "value":88,
                         "negate":false
                     }
                 ]
@@ -18116,8 +18144,8 @@
                 "requires":[
                     {
                         "requireType":"questProgress",
-                        "requireID":"poisonland_goblinquest",
-                        "value":31,
+                        "requireID":"poisonland_nondisplay",
+                        "value":88,
                         "negate":false
                     }
                 ]
@@ -18130,8 +18158,27 @@
         "switchToNPC":"poisonland_oublig",
         "replies":[
             {
+                "text":"I'll have a bite, I don't remember how it was last time.",
+                "nextPhraseID":"poisonland_fungus_dingdong2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":80
+                    }
+                ]
+            },
+            {
                 "text":"Sure, I'll have a bite.",
-                "nextPhraseID":"poisonland_fungus_dingdong2"
+                "nextPhraseID":"poisonland_fungus_dingdong2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":80,
+                        "negate":true
+                    }
+                ]
             },
             {
                 "text":"I'll pass.",
@@ -18186,8 +18233,8 @@
                 "requires":[
                     {
                         "requireType":"questProgress",
-                        "requireID":"poisonland_goblinquest",
-                        "value":31,
+                        "requireID":"poisonland_nondisplay",
+                        "value":88,
                         "negate":false
                     }
                 ]
@@ -18278,8 +18325,8 @@
                 "requires":[
                     {
                         "requireType":"questProgress",
-                        "requireID":"poisonland_goblinquest",
-                        "value":31,
+                        "requireID":"poisonland_nondisplay",
+                        "value":88,
                         "negate":false
                     }
                 ]
@@ -18361,7 +18408,7 @@
     },
     {
         "id":"poisonland_fungus_munchus3",
-        "message":"Munchus grows fast but only if I pour exactly a third of a cup made from the tree grown on the southernmost side of the land near the crag, but not the tree near the crag, the other one.",
+        "message":"Munchus grows fast, but only if I pour exactly a third of liquid from a cup made from the tree grown on the southernmost side of the land near the crag, but not the tree near the crag, the other one.",
         "switchToNPC":"poisonland_oublig",
         "replies":[
             {
@@ -18497,7 +18544,7 @@
             {
                 "rewardType":"mapchange",
                 "rewardID":"fungus",
-                "mapName":"poisonland_goblincave3"
+                "mapName":"poisonland_goblincave4"
             },
             {
                 "rewardType":"alignmentSet",
@@ -18512,7 +18559,7 @@
         "switchToNPC":"poisonland_oublig",
         "replies":[
             {
-                "text":"Geez, those were just some kitties. The fall was scarier.",
+                "text":"Those were just some kitties, the fall was scarier.",
                 "nextPhraseID":"X"
             },
             {
@@ -18770,7 +18817,8 @@
         "rewards":[
             {
                 "rewardType":"questProgress",
-                "rewardID":"poisonland_nondisplay"
+                "rewardID":"poisonland_nondisplay",
+                "value":84
             },
             {
                 "rewardType":"giveItem",
@@ -18893,7 +18941,7 @@
     },
     {
         "id":"poisonland_fungusachievement1",
-        "message":"You have a stomach-churning realization. You sampled a fungus from every one of Oublig's patches.",
+        "message":"You have a stomach-churning realization. You sampled a fungus from each one of Oublig's patches.",
         "replies":[
             {
                 "text":"I'm still alive!",
@@ -18996,7 +19044,7 @@
     },
     {
         "id":"poisonland_dak5",
-        "message":"You made that fool Dartax pay the price for the lives of our brethren.",
+        "message":"You made that fool Dartax pay the price for the lives of our brethren. Haha!",
         "replies":[
             {
                 "text":"N",
@@ -19006,7 +19054,7 @@
     },
     {
         "id":"poisonland_dak6",
-        "message":"As you can see, our numbers around here have increased. Plenty wished to join us after the shaman's spells were wiped."
+        "message":"Our numbers around here increased. Many sought refuge after the shaman's spells were wiped."
     },
     {
         "id":"poisonland_dak7",
@@ -19065,7 +19113,7 @@
     },
     {
         "id":"poisonland_dak9",
-        "message":"You were right not to fight. Neither I nor my friends want to harm you. There are a lot of things to explain.",
+        "message":"You were right to not attack us. Neither I nor my friends want to harm you. There are a lot of things to explain.",
         "replies":[
             {
                 "text":"N",
@@ -19105,7 +19153,7 @@
     },
     {
         "id":"poisonland_dak13",
-        "message":"The shaman's name was Dartax. He and those who followed him came back changed, following a \"master.\" Along with their return came the dragon's army: pyrelings, emberlings, and other assorted fire spirits. This master's name was Thukuzun.",
+        "message":"The shaman's name was Dartax. He and those who followed him came back changed, following a \"master.\" Along with their return came the dragon. With his breath, he turned our home into a sea of magma, and fire spirits arose. This master's name was Thukuzun.",
         "replies":[
             {
                 "text":"N",
@@ -19115,7 +19163,7 @@
     },
     {
         "id":"poisonland_dak14",
-        "message":"Forced by the Shamans who received Thukuzun's powers, our whole clan began worshipping the fiery dragon's power. The heat was unbearable so we started prodding the ceilings and made cracks from which our whispers were to be heard, soon the hole was created and we finally escaped the control of the dragon. ",
+        "message":"The shamans who received Thukuzun's powers forced our whole clan to revere the fiery dragon as a deity. The heat became unbearable, so we began prodding the ceilings and made cracks where whispers could be heard. Soon the miners found the cracks and began digging. They opened a hole, and Thukuzun's breath escaped, burning all of them to ash.",
         "replies":[
             {
                 "text":"N",
@@ -19125,7 +19173,7 @@
     },
     {
         "id":"poisonland_dak15",
-        "message":"I implored my fellow shamans to discard the dragon's power and live freely once again, but they ignored me. They wanted to capture humans and offer them to Thukuzun in exchange for even more power. Taking the opportunity, I wiped their influence from the minds of my fellow goblins and we took refuge here.",
+        "message":"I implored my fellow shamans to discard the dragon's power and live freely once again, but they ignored me. They wanted to capture humans and offer them to Thukuzun in exchange for even more power. Taking the opportunity, I wiped their influence from the minds of my underlings, and we took refuge here.",
         "replies":[
             {
                 "text":"N",
@@ -19142,7 +19190,7 @@
     },
     {
         "id":"poisonland_dak16",
-        "message":"You fool. Thukuzun is a draconic lich. It cannot be defeated without crushing its heart. You must have dealt with a bone puppet!",
+        "message":"You fool, Thukuzun is a draconic lich! It cannot be defeated that easily without crushing its heart. You must have dealt with a bone puppet!",
         "replies":[
             {
                 "text":"N",
@@ -19156,7 +19204,7 @@
         "switchToNPC":"poisonland_dak",
         "replies":[
             {
-                "text":"So these shamans are still around?",
+                "text":"So the other goblins are still under the Shaman's influence?",
                 "nextPhraseID":"poisonland_dak18"
             },
             {
@@ -19230,7 +19278,7 @@
     },
     {
         "id":"poisonland_dak22",
-        "message":"Whether it's defeated or not it's powers still linger in the shamans. If you want to stop it from spreading its influence you have to defeat Dartax.",
+        "message":"Whether Thukuzun is defeated or not it's powers still linger in the shamans. If you want to stop it from spreading its influence you have to defeat Dartax.",
         "replies":[
             {
                 "text":"What should I do?",
@@ -19288,7 +19336,7 @@
             },
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_dartaxdefeat1"
+                "nextPhraseID":"poisonland_dartaxdefeat1",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -19316,7 +19364,7 @@
             },
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_dartaxdefeat1"
+                "nextPhraseID":"poisonland_dartaxdefeat1",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -19344,7 +19392,7 @@
             },
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_dartaxdefeat1"
+                "nextPhraseID":"poisonland_dartaxdefeat1",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -19369,7 +19417,7 @@
                         "value":3
                     }
                 ]
-            },
+            }
         ]
     },
     {
@@ -19400,6 +19448,51 @@
                         "negate":true
                     }
                 ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_oublig5",
+        "message":"We grow them to eat, obviously. Try some for yourself!",
+        "replies":[
+            {
+                "text":"Sure, sounds fun.",
+                "nextPhraseID":"poisonland_oublig6"
+            },
+            {
+                "text":"I'd rather not.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_oublig6",
+        "message":"Go over which ones you want to try and I'll tell you what they are.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":88
+            }
+        ]
+    },
+    {
+        "id":"poisonland_goblinguard3",
+        "replies":[
+            {
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"guard",
+                "mapName":"poisonland_goblincave6"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"guard",
+                "mapName":"poisonland_goblincave3"
             }
         ]
     }

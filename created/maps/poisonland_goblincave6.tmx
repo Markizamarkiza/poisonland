@@ -246,7 +246,7 @@
   </object>
  </objectgroup>
  <objectgroup name="Spawn">
-  <object name="poisoland_goblinguard" type="spawn" x="160" y="160" width="32" height="32">
+  <object name="guard" type="spawn" x="160" y="160" width="32" height="32">
    <properties>
     <property name="spawngroup" value="poisoland_goblinguard"/>
    </properties>

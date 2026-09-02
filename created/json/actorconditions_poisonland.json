@@ -3,7 +3,7 @@
         "id":"poisonland_happy",
         "iconID":"actorconditions_1:64",
         "name":"Happy",
-        "description":"You feel nice and giddy.",
+        "description":"You feel nice and in a good mood.",
         "category":"mental",
         "isPositive":1,
         "abilityEffect":{
@@ -19,7 +19,7 @@
         "id":"poisonland_depressed",
         "iconID":"actorconditions_1:65",
         "name":"Depressed",
-        "description":"Your mood is down.",
+        "description":"Your mood is down. You feel terrible.",
         "category":"mental",
         "abilityEffect":{
             "increaseAttackChance":-25,
