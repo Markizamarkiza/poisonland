@@ -28,5 +28,23 @@
                 "max":-3
             }
         }
+    },
+    {
+        "id":"poisonland_amoeba",
+        "iconID":"actorconditions_1:57",
+        "name":"Amoebiasis",
+        "description":"A rot spread by the spores of a poisonous amoeba.",
+        "category":"blood",
+        "roundEffect":{
+            "increaseCurrentHP":{
+                "min":-1,
+                "max":-5
+            }
+        },
+        "abilityEffect":{
+            "increaseAttackChance":-15,
+            "increaseBlockChance":-5,
+            "increaseDamageResistance":-3
+        }
     }
 ]

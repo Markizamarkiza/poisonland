@@ -143,39 +143,77 @@
         "id":"brightport_goblin2",
         "name":"Charwood hobgoblin",
         "iconID":"monsters_newb_1:92",
-        "maxHP":310,
-        "maxAP":12,
+        "maxHP":1,
+        "maxAP":10,
         "monsterClass":"humanoid",
         "movementAggressionType":"none",
         "attackDamage":{
-            "min":13,
-            "max":22
+            "min":1,
+            "max":1
         },
         "droplistID":"charwdg",
-        "attackCost":8,
-        "attackChance":220,
-        "blockChance":120,
-        "damageResistance":5
+        "attackCost":10,
+        "attackChance":1,
+        "blockChance":1,
+        "damageResistance":1
     },
     {
         "id":"brightport_goblin",
         "name":"Charwood goblin hogrider",
         "iconID":"monsters_newb_1:48",
-        "maxHP":280,
-        "maxAP":12,
-        "moveCost":3,
+        "maxHP":1,
+        "maxAP":10,
+        "moveCost":10,
         "monsterClass":"animal",
         "movementAggressionType":"protectSpawn",
         "attackDamage":{
-            "min":15,
-            "max":27
+            "min":1,
+            "max":1
         },
         "droplistID":"charwdg",
-        "attackCost":6,
-        "attackChance":200,
-        "criticalSkill":5,
+        "attackCost":10,
+        "attackChance":1,
+        "criticalSkill":1,
         "criticalMultiplier":1.0,
-        "blockChance":110,
-        "damageResistance":4
+        "blockChance":1,
+        "damageResistance":1
+    },
+    {
+        "id":"brightport_amoeba",
+        "name":"Blooming amoeba",
+        "iconID":"monsters_tometik10:11",
+        "maxHP":60,
+        "maxAP":10,
+        "moveCost":3,
+        "monsterClass":"insect",
+        "movementAggressionType":"helpOthers",
+        "attackDamage":{
+            "min":4,
+            "max":10
+        },
+        "attackCost":2,
+        "attackChance":100,
+        "blockChance":50,
+        "damageResistance":6,
+        "hitEffect":{
+            "conditionsTarget":[
+                {
+                    "condition":"poisonland_amoeba",
+                    "magnitude":1,
+                    "duration":3,
+                    "chance":"15"
+                }
+            ]
+        },
+        "hitReceivedEffect":{
+            "conditionsTarget":[
+                {
+                    "condition":"brightport_poison",
+                    "magnitude":1,
+                    "duration":8,
+                    "chance":"80"
+                }
+            ]
+        }
     }
 ]

@@ -64,6 +64,7 @@
         "name":"Blight chimera",
         "iconID":"monsters_tometik4:39",
         "monsterClass":"animal",
+        "movementAggressionType":"protectSpawn",
         "horizontalFlipChance":30
     },
     {
