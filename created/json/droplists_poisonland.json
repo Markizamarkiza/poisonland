@@ -204,5 +204,18 @@
                 }
             }
         ]
+    },
+    {
+        "id":"poisonland_dartax",
+        "items":[
+            {
+                "itemID":"poisonland_key1",
+                "chance":"100",
+                "quantity":{
+                    "min":1,
+                    "max":1
+                }
+            }
+        ]
     }
 ]

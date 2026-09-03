@@ -215,9 +215,9 @@
    eJxjYBgF1AQAAVAAAQ==
   </data>
  </layer>
- <layer name="Walkable" width="7" height="12" visible="0">
+ <layer name="Walkable" width="7" height="12">
   <data encoding="base64" compression="zlib">
-   eJy7KMbAcBGIkcFFMVSMS5wWcsS4g1K91JLDhgHUdTC7
+   eJy7KMbAcBGIkcFFMVSMS5wWcvjcQaw76SWHDQMAaGoxog==
   </data>
  </layer>
  <objectgroup name="Mapevents">
@@ -233,9 +233,9 @@
     <property name="place" value="south"/>
    </properties>
   </object>
-  <object name="poisonland_crackedgargoyle" type="spawn" x="64" y="64" width="64" height="160">
+  <object name="poisonland_crackedgargoyle" type="spawn" x="64" y="64" width="96" height="224">
    <properties>
-    <property name="quantity" value="2"/>
+    <property name="quantity" value="3"/>
     <property name="spawngroup" value="poisonland_crackedgargoyle"/>
    </properties>
   </object>

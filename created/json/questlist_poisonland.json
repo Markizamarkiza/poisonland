@@ -6,7 +6,7 @@
         "stages":[
             {
                 "progress":1,
-                "logText":"During a history lecture at the Brightport academy I learnt that the cursed land north was the site of a battle during the Noble Wars."
+                "logText":"During a history lecture at the Brightport academy I learnt that the cursed land up north was the site of a battle during the Noble Wars."
             },
             {
                 "progress":2,
@@ -487,6 +487,18 @@
             {
                 "progress":88,
                 "logText":"eating mushrooms allowed"
+            },
+            {
+                "progress":89,
+                "logText":"petted a kitty"
+            },
+            {
+                "progress":90,
+                "logText":"Chose to not attack the goblins and dak"
+            },
+            {
+                "progress":91,
+                "logText":"bucket key taken"
             }
         ]
     },

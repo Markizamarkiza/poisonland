@@ -126,25 +126,29 @@
         "id":"poisonland_goblinking0",
         "name":"Clanboss Dartax",
         "iconID":"monsters_fatboy73:22",
-        "unique":1
+        "unique":1,
+        "droplistID":"poisonland_dartax"
     },
     {
         "id":"poisonland_goblinking1",
         "name":"Clanboss Dartax",
         "iconID":"monsters_fatboy73:22",
-        "unique":1
+        "unique":1,
+        "droplistID":"poisonland_dartax"
     },
     {
         "id":"poisonland_goblinking2",
         "name":"Clanboss Dartax",
         "iconID":"monsters_fatboy73:22",
-        "unique":1
+        "unique":1,
+        "droplistID":"poisonland_dartax"
     },
     {
         "id":"poisonland_goblinking3",
         "name":"Clanboss Dartax",
         "iconID":"monsters_fatboy73:22",
-        "unique":1
+        "unique":1,
+        "droplistID":"poisonland_dartax"
     },
     {
         "id":"poisonland_wildmazarth",
@@ -294,5 +298,23 @@
         "spawnGroup":"poisonland_cat",
         "horizontalFlipChance":50,
         "phraseID":"poisonland_kitty"
+    },
+    {
+        "id":"poisonland_deleteme",
+        "name":"Deleteme man",
+        "iconID":"monsters_ld1:59",
+        "phraseID":"poisonland_deleteme"
+    },
+    {
+        "id":"poisonland_deleteme1",
+        "name":"Deletememan",
+        "iconID":"monsters_ld1:58",
+        "phraseID":"poisonland_deleteme3"
+    },
+    {
+        "id":"poisonland_goblin0",
+        "name":"Goblin refugee",
+        "iconID":"monsters_rltiles4:19",
+        "phraseID":"poisonland_goblin"
     }
 ]

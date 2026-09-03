@@ -328,6 +328,13 @@
     <property name="spawngroup" value="charwdg2"/>
    </properties>
   </object>
+  <object name="hardshell_beetle1" type="spawn" x="64" y="448" width="256" height="416">
+   <properties>
+    <property name="active" value="false"/>
+    <property name="quantity" value="3"/>
+    <property name="spawngroup" value="hardshell_beetle"/>
+   </properties>
+  </object>
  </objectgroup>
  <objectgroup name="Keys"/>
 </map>

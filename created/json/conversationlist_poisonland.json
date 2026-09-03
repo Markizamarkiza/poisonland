@@ -2059,7 +2059,8 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_nondisplay",
-                        "value":14
+                        "value":14,
+                        "negate":true
                     }
                 ]
             },
@@ -3777,7 +3778,7 @@
     },
     {
         "id":"poisonland_lecture4",
-        "message":"Good answer Aurelia. Indeed, last time we covered the Feygard entry into the war, marking the beginning of the third period of the Noble Wars. Today we will continue in much the same vein and continue from where we left off. Everyone, open your textbooks to the chapter titled \"The Taking of Brimhaven\" on page 158.",
+        "message":"Good answer Aurelia. Indeed, last time we covered the Feygard entry into the war, marking the beginning of the third period of the Noble Wars. Today we will continue in much the same vein and continue from where we left off. Everyone, open your textbooks to the chapter titled \"The Taking of Brimhaven\" on page 258.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -3945,7 +3946,7 @@
     },
     {
         "id":"poisonland_lecture9",
-        "message":"The Feygard troops arrived in a friendly town, though the locals foolishly spoke of the Shadow, the light of reason they displayed was the motive the town stands unharmed to this day over the foolish stoutforders, who dwell among ruins.",
+        "message":"The Feygard troops arrived in a friendly town, though the locals foolishly spoke of the Shadow, the light of reason they displayed was the motive the town stands unharmed to this day over the foolish Stoutforders, who dwell among ruins.",
         "replies":[
             {
                 "text":"N",
@@ -4110,7 +4111,7 @@
     },
     {
         "id":"poisonland_lecture12",
-        "message":"Everyone, open your textbooks to the chapter titled \"Battle of Brightport\" on page 172.",
+        "message":"Everyone, open your textbooks to the chapter titled \"Battle of Brightport\" on page 272.",
         "replies":[
             {
                 "text":"Good thing I have my textbook from Aurelia.",
@@ -4253,7 +4254,7 @@
     },
     {
         "id":"poisonland_lecture16",
-        "message":"The Feygard legion stopped somewhere south of the bridge. General Ahrensbach would not have risked crossing the bridge to Brightport nor marching through the dense forest. Instead he intended to circle the ravine and take Brightport from the south, which lacking natural fortifications was harder to defend than Brimhaven. His plans were cut short however by the Eastern Coalition. They had maneuvered in such a way that the Feygardian heavy infantry faced south while the attack came from the north. In summary, an ambush from the forest. Though the legions of Feygard were not so weak as to fall to such tricks.",
+        "message":"The Feygard legion stopped somewhere south of the bridge. General Ahrensbach would not have risked crossing the bridge to Brightport nor marching through the dense forest. Instead he intended to circle the ravine and take Brightport from the south, which lacking natural fortifications was harder to defend than Brimhaven. His plans were cut short however by the Eastern Coalition. They had maneuvered in such a way that the Feygardian heavy infantry faced south while the attack came from the north. In summary, a delayed ambush from the forest. Though the legions of Feygard were not so weak as to fall to such tricks.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -5077,7 +5078,7 @@
         "message":"[This looks like a ball made of leather.]",
         "replies":[
             {
-                "text":"[Kick the ball.",
+                "text":"[Kick the ball.]",
                 "nextPhraseID":"poisonland_ball1",
                 "requires":[
                     {
@@ -5429,7 +5430,8 @@
         "message":"Eh, OK. If you say so.",
         "replies":[
             {
-                "nextPhraseID":"X"
+                "text":"N",
+                "nextPhraseID":"poisonland_thaddeus8"
             }
         ]
     },
@@ -16923,7 +16925,7 @@
         "message":"Wow, you don't look green like the rest!",
         "replies":[
             {
-                "text":"I'm a human, not a goblin.",
+                "text":"I'm a human, not a goblin!",
                 "nextPhraseID":"poisonland_tabeth3"
             }
         ]
@@ -17218,7 +17220,8 @@
         "message":"Your consciousness feels muddled, as though you're viewing the world through a hazy lens. You feel yourself being dragged out of the cold water.",
         "replies":[
             {
-                "nextPhraseID":"X"
+                "text":"N",
+                "nextPhraseID":"poisonland_bridgebreak6"
             }
         ]
     },
@@ -17494,7 +17497,7 @@
             },
             {
                 "rewardType":"spawnAll",
-                "rewardID":"kin1",
+                "rewardID":"king1",
                 "mapName":"charwood_manor10"
             },
             {
@@ -17881,8 +17884,8 @@
                 "requires":[
                     {
                         "requireType":"questProgress",
-                        "requireID":"poisonland_goblinquest",
-                        "value":31,
+                        "requireID":"poisonland_nondisplay",
+                        "value":88,
                         "negate":false
                     }
                 ]
@@ -18105,7 +18108,7 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_nondisplay",
-                        "value":76
+                        "value":89
                     }
                 ]
             },
@@ -18116,7 +18119,7 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_nondisplay",
-                        "value":76,
+                        "value":89,
                         "negate":true
                     }
                 ]
@@ -18600,6 +18603,11 @@
                 "rewardType":"alignmentChange",
                 "rewardID":"poisonland_cat",
                 "value":1
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":89
             }
         ]
     },
@@ -18668,7 +18676,7 @@
     },
     {
         "id":"poisonland_goblin2",
-        "message":"I've seen plenty of you humans on the surface. Damn Dartax. Haven't ventured out in while because of those stinkers.",
+        "message":"I've seen plenty of you humans on the surface. Damn Dartax. Haven't ventured out in a while because of those stinkers.",
         "replies":[
             {
                 "text":"Dartax?",
@@ -18843,6 +18851,11 @@
         "rewards":[
             {
                 "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":71
+            },
+            {
+                "rewardType":"questProgress",
                 "rewardID":"poisonland_goblinquest",
                 "value":45
             }
@@ -18961,9 +18974,6 @@
         ]
     },
     {
-        "id":"poisonland_retep_selector"
-    },
-    {
         "id":"poisonland_dak3",
         "message":"What brings you before the great Dak, he who grasped the chains and broke the shackles!",
         "replies":[
@@ -19044,7 +19054,7 @@
     },
     {
         "id":"poisonland_dak5",
-        "message":"You made that fool Dartax pay the price for the lives of our brethren. Haha!",
+        "message":"You made that fool Dartax pay with his life. Haha!",
         "replies":[
             {
                 "text":"N",
@@ -19054,7 +19064,17 @@
     },
     {
         "id":"poisonland_dak6",
-        "message":"Our numbers around here increased. Many sought refuge after the shaman's spells were wiped."
+        "message":"Our numbers around here increased. Many sought refuge after the shaman's spells were wiped.",
+        "replies":[
+            {
+                "text":"I can see that. Bye.",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"Watch what you do in the future, else you may meet the same fate as Dartax.",
+                "nextPhraseID":"X"
+            }
+        ]
     },
     {
         "id":"poisonland_dak7",
@@ -19163,7 +19183,7 @@
     },
     {
         "id":"poisonland_dak14",
-        "message":"The shamans who received Thukuzun's powers cast a spell to force our whole clan to revere the fiery dragon as a deity. The heat became unbearable, so we began prodding the ceilings and made cracks where whispers could be heard. Soon the miners found the cracks and began digging. They opened a hole, and Thukuzun's breath escaped, burning all of them to ash.",
+        "message":"The shamans who received Thukuzun's powers cast a spell to force our whole clan to revere the fiery dragon as a deity. The heat became unbearable, so we began prodding the ceilings and made cracks where whispers could be heard. Soon the miners found the cracks and began digging. They opened a hole, and Thukuzun's breath escaped, burning most of them to ash.",
         "replies":[
             {
                 "text":"N",
@@ -19422,7 +19442,32 @@
     },
     {
         "id":"poisonland_dartaxdefeat1",
-        "message":"dartax defeat teehee.",
+        "message":"As you step outside, a horn suddenly rings, and a sound of great clamor rises. You spot some hobgoblins convulsing, while another goblin in the distance falls off a cliff. Many others flee in every direction.",
+        "replies":[
+            {
+                "text":"I should check what's happening in Charwood.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":50
+                    }
+                ]
+            },
+            {
+                "text":"This warrants an investigation later.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":51,
+                        "negate":false
+                    }
+                ]
+            }
+        ],
         "rewards":[
             {
                 "rewardType":"questProgress",
@@ -19448,6 +19493,545 @@
                         "negate":true
                     }
                 ]
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"refugee",
+                "mapName":"poisonland_goblincave5",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":90
+                    }
+                ]
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"refugee",
+                "mapName":"poisonland_goblincave4",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":90
+                    }
+                ]
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdgg",
+                "mapName":"waytolostmine0"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg",
+                "mapName":"waytolostmine0"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1",
+                "mapName":"waytolostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1_1",
+                "mapName":"waytolostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1_2",
+                "mapName":"waytolostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1_3",
+                "mapName":"waytolostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1_4",
+                "mapName":"waytolostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1_5",
+                "mapName":"waytolostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1_6",
+                "mapName":"waytolostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1_7",
+                "mapName":"waytolostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1_8",
+                "mapName":"waytolostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1_9",
+                "mapName":"waytolostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1_10",
+                "mapName":"waytolostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1_11",
+                "mapName":"waytolostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2",
+                "mapName":"waytolostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_1",
+                "mapName":"waytolostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_2",
+                "mapName":"waytolostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_3",
+                "mapName":"waytolostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_4",
+                "mapName":"waytolostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_5",
+                "mapName":"waytolostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1",
+                "mapName":"waytolostmine2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1_1",
+                "mapName":"waytolostmine2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2",
+                "mapName":"waytolostmine2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_1",
+                "mapName":"waytolostmine2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_2",
+                "mapName":"waytolostmine2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_3",
+                "mapName":"waytolostmine2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_4",
+                "mapName":"waytolostmine2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_5",
+                "mapName":"waytolostmine2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_6",
+                "mapName":"waytolostmine2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3",
+                "mapName":"waytolostmine2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3_1",
+                "mapName":"waytolostmine2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"mazarth1",
+                "mapName":"waytolostmine2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"ccentip",
+                "mapName":"waytolostmine2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"ccentip_1",
+                "mapName":"waytolostmine2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1",
+                "mapName":"waytolostmine3"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2",
+                "mapName":"waytolostmine3"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_1",
+                "mapName":"waytolostmine3"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_2",
+                "mapName":"waytolostmine3"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_3",
+                "mapName":"waytolostmine3"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_4",
+                "mapName":"waytolostmine3"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_5",
+                "mapName":"waytolostmine3"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_6",
+                "mapName":"waytolostmine3"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_7",
+                "mapName":"waytolostmine3"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_8",
+                "mapName":"waytolostmine3"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3",
+                "mapName":"waytolostmine3"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3_1",
+                "mapName":"waytolostmine3"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3_2",
+                "mapName":"waytolostmine3"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3_3",
+                "mapName":"waytolostmine3"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"mazarth1",
+                "mapName":"waytolostmine3"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"mazarth2",
+                "mapName":"waytolostmine3"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2",
+                "mapName":"lostmine0"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_1",
+                "mapName":"lostmine0"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3",
+                "mapName":"lostmine0"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3_1",
+                "mapName":"lostmine0"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3_2",
+                "mapName":"lostmine0"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"mazarth1",
+                "mapName":"lostmine0"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"mazarth2",
+                "mapName":"lostmine0"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"goblin",
+                "mapName":"waytobrightport10"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"goblin",
+                "mapName":"waytobrightport0"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"goblin1",
+                "mapName":"waytobrightport0"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"goblinrider",
+                "mapName":"waytobrightport0"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"goblinrider1",
+                "mapName":"waytobrightport0"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"goblinrider2",
+                "mapName":"waytobrightport0"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"goblinrider3",
+                "mapName":"waytobrightport0"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"goblin",
+                "mapName":"waytobrightport1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"goblin",
+                "mapName":"waytobrightport2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"rider",
+                "mapName":"waytobrightport2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin2",
+                "mapName":"charwood_east0"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin",
+                "mapName":"charwood_east0"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin",
+                "mapName":"charwood_east1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin",
+                "mapName":"charwood_east2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"poisonland_hobgoblin",
+                "mapName":"charwood_east3"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin",
+                "mapName":"charwood_east4"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin1",
+                "mapName":"charwood_east4"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin3",
+                "mapName":"charwood_east4"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin4",
+                "mapName":"charwood_east4"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"poisonland_hobgoblin",
+                "mapName":"charwood_east5"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"poisonland_hobgoblin1",
+                "mapName":"charwood_east5"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin1",
+                "mapName":"charwood_east5"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin2",
+                "mapName":"charwood_east5"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin",
+                "mapName":"charwood_manor0"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin1",
+                "mapName":"charwood_manor0"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin2",
+                "mapName":"charwood_manor0"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin3",
+                "mapName":"charwood_manor0"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin",
+                "mapName":"charwood_manor1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"poisonland_hobgoblin",
+                "mapName":"charwood_manor2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"poisonland_punygoblin",
+                "mapName":"charwood_manor2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"poisonland_punygoblin1",
+                "mapName":"charwood_manor2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin2",
+                "mapName":"charwood_manor3"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"poisonland_hobgoblin",
+                "mapName":"charwood_manor4"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin1",
+                "mapName":"charwood_manor4"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin2",
+                "mapName":"charwood_manor4"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"poisonland_hobgoblin",
+                "mapName":"charwood_manor5"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin1",
+                "mapName":"charwood_manor6"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin2",
+                "mapName":"charwood_manor6"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"poisonland_hobgoblin",
+                "mapName":"charwood_manor7"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin2",
+                "mapName":"charwood_manor7"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin2",
+                "mapName":"charwood_manor8"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"brightport_goblin2",
+                "mapName":"charwood_oakburnmanor"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"hardshell_beetle1",
+                "mapName":"waytolostmine2"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"hardshell_beetle1",
+                "mapName":"lostmine0"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"hardshell_beetle2",
+                "mapName":"lostmine0"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"poisonland_wildmazarth",
+                "mapName":"charwood_east4"
             }
         ]
     },
@@ -19493,6 +20077,11 @@
                 "rewardType":"removeSpawnArea",
                 "rewardID":"guard",
                 "mapName":"poisonland_goblincave3"
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":90
             }
         ]
     },
@@ -19519,17 +20108,300 @@
     },
     {
         "id":"poisonland_maevalia3",
-        "message":"Indeed. You had no reason to help us, yet you went above and beyond. You not only helped find our missing people but also dealt with those hordes of monsters.",
-        "switchToNPC":"maevalia"
+        "message":"Indeed. You had no reason to help us, yet you went above and beyond. You not only helped find our missing people but also dealt with those hordes of monsters... If morenavia was still around she would've carved you a statue.",
+        "switchToNPC":"maevalia",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_maevalia5"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_goblinquest",
+                "value":100
+            }
+        ]
     },
     {
         "id":"poisonland_maevalia4",
-        "message":"You are a hero $playername!",
+        "message":"You are our hero, $playername!",
         "switchToNPC":"kantya",
         "replies":[
             {
                 "text":"N",
                 "nextPhraseID":"poisonland_maevalia3"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_deleteme",
+        "message":"Boo hoo I can teleport you!",
+        "replies":[
+            {
+                "text":"OK lets do it.",
+                "nextPhraseID":"poisonland_deleteme1"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_deleteme1",
+        "message":"Did it work? (If you reply yes the game should crash)",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"Yes.",
+                "nextPhraseID":"poisonland_deleteme2"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"mapchange",
+                "rewardID":"south",
+                "mapName":"waytobrightport22"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_deleteme2",
+        "message":"it worked!",
+        "switchToNPC":"poisonland_deleteme1"
+    },
+    {
+        "id":"poisonland_deleteme3",
+        "message":"I can teleport you!",
+        "replies":[
+            {
+                "text":"OK.",
+                "nextPhraseID":"poisonland_deleteme4"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_deleteme4",
+        "message":"Did it work? (If you reply yes the game should crash)",
+        "replies":[
+            {
+                "text":"yes",
+                "nextPhraseID":"poisonland_deleteme5"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"mapchange",
+                "rewardID":"north",
+                "mapName":"waytobrightport23"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_deleteme5",
+        "message":"It worked",
+        "switchToNPC":"poisonland_deleteme"
+    },
+    {
+        "id":"poisonland_bridgebreak6",
+        "replies":[
+            {
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_thaddeus8",
+        "replies":[
+            {
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_charwood_empty",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_charwood_empty2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":50
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":53,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_charwood_empty2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":51
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":53,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_charwood_empty2",
+        "message":"It's true, that signal before was rung by the goblins. Charwood is devoid of them now.",
+        "replies":[
+            {
+                "text":"I should tell maevalia about this.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"charwood1",
+                        "value":115
+                    }
+                ]
+            },
+            {
+                "text":"I should tell maevalia about this after I search for the missing people.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"charwood1",
+                        "value":115,
+                        "negate":true
+                    }
+                ]
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_goblinquest",
+                "value":53
+            }
+        ]
+    },
+    {
+        "id":"poisonland_maevalia5",
+        "message":"Our families and friends can finally rest easy knowing that Charwood is no longer sullied by those monsters.",
+        "replies":[
+            {
+                "text":"What next?",
+                "nextPhraseID":"poisonland_maevalia6"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_maevalia6",
+        "message":"Now we can move on and find some semblance of normalcy. Perhaps it's time to return to Charwood...",
+        "replies":[
+            {
+                "text":"(A fourth quest would start here if approved)",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_goblin",
+        "message":"Eek, it's you! We're sorry, don't hit us!",
+        "replies":[
+            {
+                "text":"I've already done so enough.",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"Buzz off!",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_bucket",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_bucket1"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_bucket1",
+        "message":"I'm a bucket "
+    },
+    {
+        "id":"poisonland_retep",
+        "message":"I am Retep and I am evil!",
+        "replies":[
+            {
+                "text":"Hi Retep, was it you who pulled me out of the water?",
+                "nextPhraseID":"poisonland_retep2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":87
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_retep_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_retep1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":53
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_retep"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_retep1",
+        "message":"Ah, how nice and peaceful it is to be living in the dark.",
+        "replies":[
+            {
+                "text":"You seem to be feeling better now.",
+                "nextPhraseID":"poisonland_retep3"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_retep2",
+        "message":"D-dont make me do that again you fool! The water is r-really cold!",
+        "replies":[
+            {
+                "text":"Thanks a lot, I couldn't have swam out.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_retep3",
+        "message":"O-of course I am, idiot! The shamans are gone!",
+        "replies":[
+            {
+                "text":"I'm glad for that. Bye.",
+                "nextPhraseID":"X"
             }
         ]
     }

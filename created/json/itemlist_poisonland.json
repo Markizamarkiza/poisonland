@@ -1177,5 +1177,25 @@
         "baseMarketCost":0,
         "category":"other",
         "description":"A dingus shroom, Dak's favorite."
+    },
+    {
+        "id":"poisonland_key1",
+        "iconID":"items_japozero:392",
+        "name":"Charwood vault key",
+        "displaytype":"ordinary",
+        "hasManualPrice":1,
+        "baseMarketCost":1,
+        "category":"other",
+        "description":"A key taken from Dartax the goblin leader."
+    },
+    {
+        "id":"poisonland_key2",
+        "iconID":"items_japozero:393",
+        "name":"Rusty key",
+        "displaytype":"ordinary",
+        "hasManualPrice":1,
+        "baseMarketCost":1,
+        "category":"other",
+        "description":"A rusty key found at the bottom of a bucket in Charwood."
     }
 ]

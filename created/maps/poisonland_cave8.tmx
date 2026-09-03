@@ -230,7 +230,13 @@
     <property name="place" value="cave"/>
    </properties>
   </object>
-  <object name="poisonland_crackedgargoyle" type="spawn" x="192" y="96" width="96" height="64">
+  <object name="poisonland_crackedgargoyle" type="spawn" x="224" y="64" width="96" height="96">
+   <properties>
+    <property name="quantity" value="2"/>
+    <property name="spawngroup" value="poisonland_crackedgargoyle"/>
+   </properties>
+  </object>
+  <object name="poisonland_crackedgargoyle1" type="spawn" x="96" y="96" width="128" height="32">
    <properties>
     <property name="spawngroup" value="poisonland_crackedgargoyle"/>
    </properties>

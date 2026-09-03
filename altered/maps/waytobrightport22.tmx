@@ -242,7 +242,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn" visible="0">
+ <objectgroup name="Spawn">
   <object name="tree1" type="spawn" x="64" y="192" width="256" height="160">
    <properties>
     <property name="spawngroup" value="poisonland_tree2"/>
@@ -267,6 +267,11 @@
   <object name="fawn4" type="spawn" x="64" y="384" width="224" height="128">
    <properties>
     <property name="spawngroup" value="brightport_sickfawn"/>
+   </properties>
+  </object>
+  <object name="poisonland_deleteme1" type="spawn" x="416" y="352" width="128" height="96">
+   <properties>
+    <property name="spawngroup" value="poisonland_deleteme1"/>
    </properties>
   </object>
  </objectgroup>
