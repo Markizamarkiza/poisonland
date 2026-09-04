@@ -309,6 +309,9 @@
   </object>
  </objectgroup>
  <objectgroup name="Spawn">
+  <properties>
+   <property name="active" value="false"/>
+  </properties>
   <object name="poisonland_oublig" type="spawn" x="160" y="576" width="128" height="96">
    <properties>
     <property name="spawngroup" value="poisonland_oublig"/>
@@ -316,6 +319,7 @@
   </object>
   <object name="refugee" type="spawn" x="96" y="160" width="288" height="256">
    <properties>
+    <property name="active" value="false"/>
     <property name="quantity" value="3"/>
     <property name="spawngroup" value="poisonland_goblin0"/>
    </properties>

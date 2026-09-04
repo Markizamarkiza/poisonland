@@ -499,6 +499,26 @@
             {
                 "progress":91,
                 "logText":"bucket key taken"
+            },
+            {
+                "progress":92,
+                "logText":"dartax narration received"
+            },
+            {
+                "progress":93,
+                "logText":"leader spawn0"
+            },
+            {
+                "progress":94,
+                "logText":"leader spawn1"
+            },
+            {
+                "progress":95,
+                "logText":"leader spawn2"
+            },
+            {
+                "progress":96,
+                "logText":"leader spawn3"
             }
         ]
     },

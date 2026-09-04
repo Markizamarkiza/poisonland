@@ -5136,7 +5136,7 @@
     },
     {
         "id":"poisonland_regnal0",
-        "message":"Good thing you didn't sit next to me and I could get some rest. Otherwise I'd have had to do it in that order."
+        "message":"Good thing you didn't sit next to me and I could get some rest. Otherwise I would have had to do it in that order."
     },
     {
         "id":"poisonland_regnal1",
@@ -8725,6 +8725,12 @@
                         "requireID":"poisonland_rawchocolate3",
                         "value":1,
                         "negate":true
+                    },
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"poisonland_rawroll0",
+                        "value":1,
+                        "negate":true
                     }
                 ]
             },
@@ -11979,6 +11985,11 @@
                         "requireType":"questProgress",
                         "requireID":"poisonland_nondisplay",
                         "value":52
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_bakeryquest",
+                        "value":110
                     }
                 ]
             },
@@ -12031,6 +12042,23 @@
                         "requireType":"inventoryKeep",
                         "requireID":"milk",
                         "value":2,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I shouldn't mess around here without Ysolde's permission.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":52
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_bakeryquest",
+                        "value":110,
                         "negate":true
                     }
                 ]
@@ -17481,14 +17509,6 @@
     },
     {
         "id":"poisonland_leaderspawn_1",
-        "message":"You wretch, how dare you kill my shamans. Prepare to die from the power given to me by Thukuzun!",
-        "switchToNPC":"poisonland_goblinking_display",
-        "replies":[
-            {
-                "text":"N",
-                "nextPhraseID":"poisonland_leaderspawn_shaman1"
-            }
-        ],
         "rewards":[
             {
                 "rewardType":"spawnAll",
@@ -17514,19 +17534,16 @@
                 "rewardType":"removeSpawnArea",
                 "rewardID":"poisonland_shaman",
                 "mapName":"charwood_manor7"
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":94
             }
         ]
     },
     {
         "id":"poisonland_leaderspawn_2",
-        "message":"You killed one of my shamans. Prepare to face the wrath of Thukuzun!",
-        "switchToNPC":"poisonland_goblinking_display",
-        "replies":[
-            {
-                "text":"N",
-                "nextPhraseID":"poisonland_leaderspawn_shaman3"
-            }
-        ],
         "rewards":[
             {
                 "rewardType":"spawnAll",
@@ -17557,19 +17574,16 @@
                 "rewardType":"removeSpawnArea",
                 "rewardID":"poisonland_shaman",
                 "mapName":"charwood_east3"
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":95
             }
         ]
     },
     {
         "id":"poisonland_leaderspawn_3",
-        "message":"A fool to challenge Dartax, the clanboss appointed by Thukuzun, bow down to his might!",
-        "switchToNPC":"poisonland_goblinking_display",
-        "replies":[
-            {
-                "text":"N",
-                "nextPhraseID":"poisonland_leaderspawn_shaman3"
-            }
-        ],
         "rewards":[
             {
                 "rewardType":"spawnAll",
@@ -17605,34 +17619,26 @@
                 "rewardType":"removeSpawnArea",
                 "rewardID":"poisonland_shaman",
                 "mapName":"charwood_manor7"
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":96
             }
         ]
     },
     {
         "id":"poisonland_leaderspawn_0",
-        "message":"You...! You killed those who carry the power of Thukuzun, prepare to die!",
-        "switchToNPC":"poisonland_goblinking_display",
-        "replies":[
-            {
-                "text":"You'll pay for what you did to Charwood!",
-                "nextPhraseID":"X",
-                "requires":[
-                    {
-                        "requireType":"questProgress",
-                        "requireID":"charwood1",
-                        "value":115
-                    }
-                ]
-            },
-            {
-                
-            }
-        ],
         "rewards":[
             {
                 "rewardType":"spawnAll",
                 "rewardID":"king0",
                 "mapName":"charwood_manor10"
+            },
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":93
             }
         ]
     },
@@ -18661,6 +18667,18 @@
                     {
                         "requireType":"random",
                         "requireID":"30/100"
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":51,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":50,
+                        "negate":true
                     }
                 ]
             },
@@ -18837,7 +18855,7 @@
     },
     {
         "id":"poisonland_goblin5",
-        "message":"You know, a Margarth. Pff, a Markharth. AAA, a Mazarth!"
+        "message":"You know, a Margarth... Pff- a Markharth... AAA, a Mazarth!"
     },
     {
         "id":"poisonland_oublig2",
@@ -19173,7 +19191,7 @@
     },
     {
         "id":"poisonland_dak13",
-        "message":"The shaman's name was Dartax. He and those who followed him came back as hobgoblins, following a \"master.\" Along with their return came the dragon. With his breath, he turned our home into a sea of magma, and fire spirits rose. This master's name was Thukuzun.",
+        "message":"The shaman's name was Dartax. He and those who followed him came back as hobgoblins, following a \"master.\" Along with their return came the dragon. With its breath, it urned our home into a sea of magma, and fire spirits rose. This master's name was Thukuzun.",
         "replies":[
             {
                 "text":"N",
@@ -19298,7 +19316,7 @@
     },
     {
         "id":"poisonland_dak22",
-        "message":"Whether Thukuzun is defeated or not its powers still linger in the shamans. If you want to stop it from spreading its influence you have to defeat Dartax.",
+        "message":"Whether Thukuzun is defeated or not its power still lingers in the shamans. If you want to stop it from spreading its influence you have to defeat Dartax.",
         "replies":[
             {
                 "text":"What should I do?",
@@ -19525,7 +19543,7 @@
             },
             {
                 "rewardType":"removeSpawnArea",
-                "rewardID":"charwdg",
+                "rewardID":"charwdg1",
                 "mapName":"waytolostmine0"
             },
             {
@@ -20108,7 +20126,7 @@
     },
     {
         "id":"poisonland_maevalia3",
-        "message":"Indeed. You had no reason to help us, yet you went above and beyond. You not only helped find our missing people but also dealt with those hordes of monsters... If morenavia was still around she would've carved you a statue.",
+        "message":"Indeed. You had no reason to help us, yet you went above and beyond. You not only helped find our missing people but also dealt with those hordes of monsters... If Morenavia was still around she would've carved a statue in your honor.",
         "switchToNPC":"maevalia",
         "replies":[
             {
@@ -20260,7 +20278,7 @@
         "message":"It's true, that signal before was rung by the goblins. Charwood is devoid of them now.",
         "replies":[
             {
-                "text":"I should tell maevalia about this.",
+                "text":"I should tell Maevalia about this.",
                 "nextPhraseID":"X",
                 "requires":[
                     {
@@ -20271,7 +20289,7 @@
                 ]
             },
             {
-                "text":"I should tell maevalia about this after I search for the missing people.",
+                "text":"I should tell Maevalia about this after I search for the missing people.",
                 "nextPhraseID":"X",
                 "requires":[
                     {
@@ -20402,6 +20420,130 @@
             {
                 "text":"I'm glad for that. Bye.",
                 "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dartaxfight_narration",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dartaxfight_narration1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":92,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dartaxfight_narration1",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dartaxfight_narration2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":93
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dartaxfight_narration3",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":94
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dartaxfight_narration4",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":95
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dartaxfight_narration5",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":96
+                    }
+                ]
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":92
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dartaxfight_narration2",
+        "message":"You...! You killed those who carry the power of Thukuzun, prepare to die!",
+        "switchToNPC":"poisonland_goblinking_display",
+        "replies":[
+            {
+                "text":"You'll pay for what you did to Charwood!",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"charwood1",
+                        "value":115
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dartaxfight_narration3",
+        "message":"You wretch, how dare you kill my shamans. Prepare to die from the power given to me by Thukuzun!",
+        "switchToNPC":"poisonland_goblinking_display",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_leaderspawn_shaman1"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dartaxfight_narration4",
+        "message":"You killed one of my shamans. Prepare to face the wrath of Thukuzun!",
+        "switchToNPC":"poisonland_goblinking_display",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_leaderspawn_shaman3"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dartaxfight_narration5",
+        "message":"A fool to challenge Dartax, the clanboss appointed by Thukuzun, bow down to his might!",
+        "switchToNPC":"poisonland_goblinking_display",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_leaderspawn_shaman3"
             }
         ]
     }

@@ -236,7 +236,7 @@
     <property name="place" value="north3"/>
    </properties>
   </object>
-  <object name="poisonland_leaderspawn" type="script" x="160" y="224" width="64" height="64">
+  <object name="poisonland_dartaxfight_narration" type="script" x="160" y="224" width="64" height="64">
    <properties>
     <property name="when" value="always"/>
    </properties>
