@@ -100,7 +100,7 @@
     },
     {
         "id":"poisonland_mazarth",
-        "name":"Alpha mazarth beast",
+        "name":"Virile mazarth beast",
         "iconID":"monsters_tometik9:19",
         "monsterClass":"animal",
         "horizontalFlipChance":50

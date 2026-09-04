@@ -254,7 +254,7 @@
     <property name="place" value="north"/>
    </properties>
   </object>
-  <object name="poisonland_dartaxdefeat" type="script" x="160" y="224" width="224" height="160">
+  <object name="poisonland_dartaxdefeat" type="script" x="160" y="288" width="224" height="96">
    <properties>
     <property name="when" value="enter"/>
    </properties>

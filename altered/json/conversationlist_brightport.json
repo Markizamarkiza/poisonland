@@ -1340,5 +1340,9 @@
                 "value":9
             }
         ]
+    },
+    {
+        "id":"brightport_lectureroom",
+        "message":"I was kicked out the lecture room, I can't go back in without the Headmaster's permission."
     }
 ]

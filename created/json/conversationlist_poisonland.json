@@ -252,7 +252,7 @@
     },
     {
         "id":"poisonland_eckhart2",
-        "message":"It's not a safe spot. I applied a special reagent at the entrance that kept the monsters away, but I used it all up. I'm glad the Doughe sent you. I was about to run out of supplies.",
+        "message":"I applied a special reagent at the entrance that kept the monsters away, but I used it all up. I'm glad the Doughe sent you. I was about to run out of supplies.",
         "replies":[
             {
                 "text":"How come you didn\u2019t just leave and stayed stuck here for so long?",
@@ -920,7 +920,7 @@
     },
     {
         "id":"poisonland_eckhart19",
-        "message":"Glass gems and rubies are near worthless, you would need too many of them for the spirits to consider them of value, and polished sapphires are only slightly better. Sharp amethyst and sparkling jade would make suitable offerings. The most perfect of all would be Oegyth crystals, but those are the stuff of legend, perhaps it was with one of those that the spirits were bound for hundreds of years.",
+        "message":"Glass gems and rubies are near worthless, you would need too many of them for the spirits to consider of any value, and polished sapphires are only slightly better. Sharp amethyst and sparkling jade would make suitable offerings. The most perfect of all would be an Oegyth crystal, but those are the stuff of legend, perhaps it was with one of those that the spirits were bound for hundreds of years.",
         "replies":[
             {
                 "text":"That's informative, thanks.",
@@ -2127,6 +2127,16 @@
                 "value":14
             },
             {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":12
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"poisonland_fireperson",
+                "mapName":"poisonland_mountain7"
+            },
+            {
                 "rewardType":"alignmentChange",
                 "rewardID":"poisonland_gem",
                 "value":100
@@ -2140,13 +2150,6 @@
             {
                 "text":"N",
                 "nextPhraseID":"poisonland_altar_fireperson2"
-            }
-        ],
-        "rewards":[
-            {
-                "rewardType":"questProgress",
-                "rewardID":"poisonland_nondisplay",
-                "value":12
             }
         ]
     },
@@ -15248,7 +15251,7 @@
         "switchToNPC":"poisonland_hortensia",
         "replies":[
             {
-                "text":"Ysolde has a friend and and she had to bake him a pastry no matter what.",
+                "text":"Ysolde has a friend and she had to bake him a pastry no matter what.",
                 "nextPhraseID":"poisonland_hortensia6"
             }
         ]
@@ -15998,7 +16001,7 @@
         "message":"You examine what looks to be an altar.",
         "replies":[
             {
-                "text":"Doesn't seem useful.",
+                "text":"I don't see a use for it right now.",
                 "nextPhraseID":"X"
             }
         ]
@@ -16257,6 +16260,16 @@
                 "rewardType":"questProgress",
                 "rewardID":"poisonland_nondisplay",
                 "value":14
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":12
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"poisonland_fireperson",
+                "mapName":"poisonland_mountain7"
             }
         ]
     },
@@ -17005,7 +17018,7 @@
     },
     {
         "id":"poisonland_oublig",
-        "message":"Watch your step! You were about to step on my fungus... Yummy fungus, fungus f-for mongus!",
+        "message":"Watch your step! You were about to step on my fungus... Yummy f-fungus, fungus for mongus!",
         "replies":[
             {
                 "text":"What's with all these mushrooms around.",
@@ -20516,7 +20529,7 @@
     },
     {
         "id":"poisonland_dartaxfight_narration3",
-        "message":"You wretch, how dare you kill my shamans. Prepare to die from the power given to me by Thukuzun!",
+        "message":"You wretch, how dare you kill my shamans. Prepare to die by the power given to me by Thukuzun!",
         "switchToNPC":"poisonland_goblinking_display",
         "replies":[
             {
@@ -20544,6 +20557,38 @@
             {
                 "text":"N",
                 "nextPhraseID":"poisonland_leaderspawn_shaman3"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_gash",
+        "message":"You stand at the edge of the massive gash stretching before you.",
+        "replies":[
+            {
+                "text":"[Peer at the depths]",
+                "nextPhraseID":"poisonland_gash0"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_gash0",
+        "message":"You sit at the edge and stare into the darkness. After a few moments, you observe one of the floating creatures rising from the cold abyss, slowly floating up to the surface.",
+        "replies":[
+            {
+                "text":"I'd better not stare too much, lest it pull me in.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"amoeba",
+                "mapName":"poisonland2"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"amoeba1",
+                "mapName":"poisonland2"
             }
         ]
     }
