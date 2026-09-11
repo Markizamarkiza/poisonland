@@ -213,7 +213,7 @@
    eJy7KMbAcBEHRga41NBDDzZxfHoIiROSwwWINQ+f3wdLmA4lPcTEBTH6aOknSvQRSjOjeBTTGwMAQYslUw==
   </data>
  </layer>
- <objectgroup id="7" name="Mapevents">
+ <objectgroup id="7" name="Mapevents" visible="0">
   <object id="1" name="release_mouse0" type="script" x="0" y="0" width="416" height="224">
    <properties>
     <property name="when" value="step"/>
@@ -232,8 +232,8 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="8" name="Replace"/>
- <objectgroup id="9" name="Spawn">
+ <objectgroup id="8" name="Replace" visible="0"/>
+ <objectgroup id="9" name="Spawn" visible="0">
   <object id="4" name="brv_ball" type="spawn" x="32" y="288" width="64" height="64">
    <properties>
     <property name="spawngroup" value="brv_ball"/>

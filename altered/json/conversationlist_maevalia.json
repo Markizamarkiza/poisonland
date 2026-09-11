@@ -41,7 +41,7 @@
     },
     {
         "id":"maevalia8",
-        "message":"We ran down the hills, leaving behind our hometown of Charwood. Some of us made it here to our former cabin.",
+        "message":"We ran down the hills, leaving behind our hometown of Charwood. Some of us made it here to our hunting lodge.",
         "replies":[
             {
                 "text":"N",
@@ -62,7 +62,7 @@
     },
     {
         "id":"maevalia_q1",
-        "message":"Thank you for all your help!",
+        "message":"Thank you for your help, $playername. Sigh... What will we do now?",
         "replies":[
             {
                 "text":"I bring good news. The goblins are out of Charwood.",
@@ -183,6 +183,114 @@
                 "rewardType":"questProgress",
                 "rewardID":"charwood1",
                 "value":19
+            }
+        ]
+    },
+    {
+        "id":"maevalia_r10",
+        "message":"Good. We are truly grateful for the help that you have provided regarding our settlement of Charwood.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"maevalia_d1"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"charwood1",
+                "value":115
+            }
+        ]
+    },
+    {
+        "id":"maevalia_d3",
+        "message":"I have my guesses. Go talk to Kantya about it. I hear he has the full story, and some interesting theories."
+    },
+    {
+        "id":"maevalia_d4",
+        "message":"Good. Did he tell you about that marking on the ground? I saw it myself. Nothing like I've ever seen before.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"maevalia_d5"
+            }
+        ]
+    },
+    {
+        "id":"maevalia26",
+        "message":"Head up to our mining town of Charwood in the heights of the hills, and look for the missing people.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"maevalia27"
+            }
+        ]
+    },
+    {
+        "id":"maevalia21",
+        "message":"I honestly don't know. We've sent out hunters to try to find help. So far, none have returned with help.",
+        "replies":[
+            {
+                "text":"Maybe I can help?",
+                "nextPhraseID":"maevalia23"
+            },
+            {
+                "text":"Tough luck. They're probably dead. You should move on with your lives.",
+                "nextPhraseID":"maevalia22"
+            }
+        ]
+    },
+    {
+        "id":"maevalia_d5",
+        "message":"I wonder what is down there, in the deeper parts of the mine. I bet that whatever released those monsters is still down there.",
+        "replies":[
+            {
+                "text":"I can go look down there if you want.",
+                "nextPhraseID":"maevalia_d7"
+            },
+            {
+                "text":"This all sounds too dangerous for me. I better not get involved.",
+                "nextPhraseID":"maevalia_d6"
+            }
+        ]
+    },
+    {
+        "id":"maevalia_h7",
+        "message":"You manage to find our missing people, and also freed us from the creature that caused all this trouble.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"maevalia_h8"
+            }
+        ]
+    },
+    {
+        "id":"maevalia_h8",
+        "message":"Though our settlement lays in ruins we are forever in your debt. Is there anything we can do to help you in return?",
+        "replies":[
+            {
+                "text":"I'm just happy to help.",
+                "nextPhraseID":"maevalia_h9"
+            },
+            {
+                "text":"How about some gold for all my troubles?",
+                "nextPhraseID":"maevalia_h10"
+            },
+            {
+                "text":"I think that one of your most precious items will suffice as payment.",
+                "nextPhraseID":"maevalia_h11"
+            }
+        ]
+    },
+    {
+        "id":"maevalia_h9",
+        "message":"Thank you, $playername. We won't forget this.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"charwood2",
+                "value":50
             }
         ]
     }

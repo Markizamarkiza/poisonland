@@ -217,5 +217,50 @@
                 }
             }
         ]
+    },
+    {
+        "id":"poisonland_charwoodvault",
+        "items":[
+            {
+                "itemID":"gold",
+                "chance":"100",
+                "quantity":{
+                    "min":34,
+                    "max":136
+                }
+            },
+            {
+                "itemID":"gold",
+                "chance":"30",
+                "quantity":{
+                    "min":34,
+                    "max":147
+                }
+            },
+            {
+                "itemID":"gem3",
+                "chance":"50",
+                "quantity":{
+                    "min":1,
+                    "max":13
+                }
+            },
+            {
+                "itemID":"poisonland_iron",
+                "chance":"60",
+                "quantity":{
+                    "min":1,
+                    "max":3
+                }
+            },
+            {
+                "itemID":"silver_bar",
+                "chance":"30",
+                "quantity":{
+                    "min":0,
+                    "max":2
+                }
+            }
+        ]
     }
 ]

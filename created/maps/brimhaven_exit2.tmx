@@ -205,7 +205,7 @@
  </layer>
  <layer name="Objects" width="16" height="20">
   <data encoding="base64" compression="zlib">
-   eJyVU9sKwjAMLXuQKV5oB4L7DB/8Hv9z9Dd8V8FN3IMobCoDTdhCs6xWDIy0aXJycplSQ6m0x9hJlPT9pqlSs9TpctW+STtpn9DbA/BKD2YIi59ff8TWepifuMt6QzWQ7chiN5G/zqPAf+hhDb8wpD+dZ6Yf2xh/LJc78HmLWecQV3SxBbzFcL6CPgd2AqXs3i3kPum21ixytlr769yD34H15WZa/0zUT3tX6GEfUbCXdYCjZXiyZ8TdJH2OmJMwR8bfd+JFd+KNemFcbst6kQNmtVRqB99Fux48RY/GED9hc+T/HuJsY/9uYm66E7b9sk+ct5yPvFvhg73Bc750PnHHl/Jyzs281Ti/Suw++YVmSD1BWSd9e+jfDNX9ASVETPs=
+   eJyVU8FqwzAMNTmUbLQbdiDQfEYP+57+Z/Fv9N4VmgxyKC0kXSlsEs4jiuJ6TBfZsvQkPcnGzKWzEeMgWTH1W1bGrKpRt+vwpu3QMcHbjfDaCGYKS57v/4jt7Tw/atf9pnqA7ShiP7J4n0eFf7PzHv7C0P44r9w09uHisVKuVM+PmnVNcc0Q29BbTucz6a/ETrC0w7un3Ccbet1lo6238T4P5PcpeLm44L9T/WPvGjvnkYW57BM1eoGnOUPtrpjWyDmBuXBx3lEX7qib9bsbc3vBRU2YXWnMvgw5wcG34uiF4l/FHOXfY5xtHt9Nzo07sP2TfZJ16/nou1c+zA2f63L0yYd6kVfW/HgLmufXqd2HX2qG4IRlU0ztqb+Z6vsX4qRMJA==
   </data>
  </layer>
  <layer name="Above" width="16" height="20">
@@ -220,11 +220,11 @@
  </layer>
  <layer name="Walkable" width="16" height="20" visible="0">
   <data encoding="base64" compression="zlib">
-   eJy7KMbAcHGQYBCgRC8l+tHNQQakuh9ZHynmIOuhxP+k6sfmRmLDAZu92NQSchOhMMLlDnyAGDvICTNs4URJGqM0zQ4VTKlfqaEf3QwACX7rhA==
+   eJy7KMbAcHGQYBCgRC8l+tHNQQakuh9ZHynmIOuhxP+k6sfmRmLDAZu92NQSchOhMMLlDnyAGDvICTNs4URpeI8ETKl/qaEf3QwAY/fsaw==
   </data>
  </layer>
  <objectgroup name="Mapevents">
-  <object name="west" type="mapchange" x="0" y="288" width="32" height="192">
+  <object name="west" type="mapchange" x="0" y="288" width="32" height="160">
    <properties>
     <property name="map" value="waytolostmine2"/>
     <property name="place" value="east"/>
@@ -261,6 +261,16 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys"/>
+ <objectgroup name="Keys">
+  <object name="box" type="key" x="352" y="544" width="32" height="32">
+   <properties>
+    <property name="phrase" value="poisonland_box"/>
+    <property name="requireId" value="andor"/>
+    <property name="requireNegation" value="true"/>
+    <property name="requireType" value="questProgress"/>
+    <property name="requireValue" value="1"/>
+   </properties>
+  </object>
+ </objectgroup>
  <objectgroup name="Replace"/>
 </map>

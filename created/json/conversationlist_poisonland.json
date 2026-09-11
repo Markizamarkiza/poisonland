@@ -235,7 +235,7 @@
     },
     {
         "id":"poisonland_eckhart1",
-        "message":"Ah! You gave me a fright, I thought I was hallucinating. I didn't think I'd see another soul again.",
+        "message":"Ah! You gave me a fright. I thought I was hallucinating. I didn't think I'd see another soul again.\"",
         "replies":[
             {
                 "text":"The Doughe was worried you had already perished. Good thing you found this safe spot.",
@@ -485,7 +485,7 @@
     },
     {
         "id":"poisonland_speaktoeckhart",
-        "message":"I came here to find Eckhart, I can't just ignore him and explore."
+        "message":"I came here to find Eckhart. I can't just ignore him and explore."
     },
     {
         "id":"poisonland_eckhart8",
@@ -2297,7 +2297,7 @@
             },
             {
                 "text":"That wasn't my motivation from the beginning. I don't attend the academy, I'm traveling around in search of my brother Andor.",
-                "nextPhraseID":"poisonland_isolatedman9",
+                "nextPhraseID":"poisonland_isolatedman9_selector",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -2309,7 +2309,7 @@
             },
             {
                 "text":"That wasn't my motivation from the beginning. I traveled all throughout the world in search of my brother, after I had found him I decided to continue my adventure.",
-                "nextPhraseID":"poisonland_isolatedman9",
+                "nextPhraseID":"poisonland_isolatedman9_selector",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -4229,7 +4229,7 @@
     },
     {
         "id":"poisonland_lecture14",
-        "message":"We passed the river and assumed a fighting position. Though tiring to our nerves, we moved at the pace of a leisurely stroll, looking to our left and right so that no movement through the crags or the forest might be missed. We passed a bog or two before a keen-eyed young man hurried toward me and said he had spotted something. We arranged ourselves in the preferred fighting position of the legions, with the heavy troops in front and the auxiliaries to our right. We watched carefully before we realized the deception we were caught in...\"",
+        "message":"\"We passed the river and assumed a fighting position. Though tiring to our nerves, we moved at the pace of a leisurely stroll, looking to our left and right so that no movement through the crags or the forest might be missed. We passed a bog or two before a keen-eyed young man hurried toward me and said he had spotted something. We arranged ourselves in the preferred fighting position of the legions, with the heavy troops in front and the auxiliaries to our right. We watched carefully before we realized the deception we were caught in...\"",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4899,7 +4899,7 @@
     },
     {
         "id":"poisonland_eiden10",
-        "message":"When we started the study on the subject of the Noble Wars half a year ago I went back to inquire with him on an essay. This time he didn't mention anything about those monsters, it felt forced. Like he was hiding it. ",
+        "message":"When we started the study on the subject of the Noble Wars half a year ago I went back to inquire with him on an essay. This time he didn't mention anything about those monsters. It felt forced, like he was hiding it.",
         "replies":[
             {
                 "text":"N",
@@ -5375,10 +5375,11 @@
     },
     {
         "id":"poisonland_heiter_rubiano",
-        "message":"He is the Doughe, you can find him in his office on the bakery's second floor.",
+        "message":"He is the Doughe. You can find him in his office on the bakery's second floor.",
         "replies":[
             {
-                "text":"OK,  I'll go see him."
+                "text":"OK, I'll go see him.",
+                "nextPhraseID":"X"
             }
         ]
     },
@@ -5412,7 +5413,7 @@
     },
     {
         "id":"poisonland_thaddeus2",
-        "message":"Hi, I've seen you at the lecture. Didn't know we had a new student, you can play the ba game with us.",
+        "message":"Hi, I've seen you at the lecture. Didn't know we had a new student. You can play the ba game with us.",
         "replies":[
             {
                 "text":"I might give it a shot.",
@@ -5571,7 +5572,7 @@
     },
     {
         "id":"poisonland_thaddeus7",
-        "message":"It's called that because you play it with this ball we have, it can get very intensive.",
+        "message":"It's called that because you play it with this ball we have. It can get pretty intense.",
         "replies":[
             {
                 "text":"I see, bye.",
@@ -6715,7 +6716,7 @@
         "message":"Have you figured out how we can convince Milena to give us the key?",
         "replies":[
             {
-                "text":"I spoke with Jalmor, he told me something I could try convince her with.",
+                "text":"I spoke with Jalmor. He told me something I could try to convince her with.",
                 "nextPhraseID":"poisonland_ysolde18",
                 "requires":[
                     {
@@ -16330,7 +16331,7 @@
     },
     {
         "id":"poisonland_erina1",
-        "message":"Eiden? No, we parted ways with him outside the academy, he went the other way we did.",
+        "message":"Eiden? No, we parted ways with him outside the academy. He went in the other direction we did.",
         "replies":[
             {
                 "text":"I see, I'll search for him in the west of town then.",
@@ -16801,7 +16802,7 @@
     {
         "id":"poisonland_goblinguard1",
         "message":"Haha, funny human. You speak a lot but do nothing.",
-        "switchToNPC":"poisoland_goblinguard",
+        "switchToNPC":"poisonland_goblinguard",
         "replies":[
             {
                 "text":"You'll pay for what you did to Charwood!",
@@ -16994,7 +16995,7 @@
     },
     {
         "id":"poisonland_beltran1",
-        "message":"My leg is broken, those goblins were keeping us safe while I recovered. - And you attacked them! Leave this place, you are less human than them."
+        "message":"My leg is broken. Those goblins were keeping us safe while I recovered, and you attacked them! Leave this place, you are less human than them."
     },
     {
         "id":"poisonland_beltran2",
@@ -17139,7 +17140,7 @@
     },
     {
         "id":"poisonland_beltran9",
-        "message":"I see, I will have to recover and see for myself. It was nice to speak with another person.",
+        "message":"I see. I will have to recover and see for myself. It was nice to speak with another person.",
         "replies":[
             {
                 "text":"What happened with your leg?",
@@ -17181,7 +17182,7 @@
     },
     {
         "id":"poisonland_beltran13",
-        "message":"They do look quite funny but we've had our fair share of trouble in Charwood. I've learned that humans aren't always as kind as they seem. I know their actions speak better for themselves."
+        "message":"They do look quite funny, but we've had our fair share of trouble in Charwood. I've learned that humans aren't always as kind as they seem. I know their actions speak better for themselves."
     },
     {
         "id":"poisonland_bridgebreak",
@@ -18872,7 +18873,7 @@
     },
     {
         "id":"poisonland_oublig2",
-        "message":"I heard Dak's shouts all the way here. If you're going to face Dartax you have to know they have traps set on the way there. Watch out for the cracks on the bridge.",
+        "message":"I heard Dak's shouts all the way here. If you're going to face Dartax, you have to know they have traps set on the way there. Watch out for the cracks on the bridge.",
         "replies":[
             {
                 "text":"Thanks, good to know.",
@@ -19060,7 +19061,7 @@
     },
     {
         "id":"poisonland_dak4",
-        "message":"It's you again, $playername.",
+        "message":"It's you again who stands before the mighty Dak!",
         "replies":[
             {
                 "text":"N",
@@ -19098,18 +19099,34 @@
         "message":"Our numbers around here increased. Many sought refuge after the shaman's spells were wiped.",
         "replies":[
             {
-                "text":"I can see that. Bye.",
-                "nextPhraseID":"X"
+                "text":"Do you not have a reward for me?",
+                "nextPhraseID":"poisonland_dak24",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":97
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":98
+                    }
+                ]
             },
             {
                 "text":"Watch what you do in the future, else you may meet the same fate as Dartax.",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"I can see that. Bye.",
                 "nextPhraseID":"X"
             }
         ]
     },
     {
         "id":"poisonland_dak7",
-        "message":"What do you want learn this time?",
+        "message":"What do you want learn this time, $playername?",
         "replies":[
             {
                 "text":"How do I deal with Dartax, again?",
@@ -19204,7 +19221,7 @@
     },
     {
         "id":"poisonland_dak13",
-        "message":"The shaman's name was Dartax. He and those who followed him came back as hobgoblins, following a \"master.\" Along with their return came the dragon. With its breath, it urned our home into a sea of magma, and fire spirits rose. This master's name was Thukuzun.",
+        "message":"The shaman's name was Dartax. He and those who followed him came back as hobgoblins, following a \"master.\" Along with their return came the dragon. With its breath, it turned our home into a sea of magma, and fire spirits rose. This master's name was Thukuzun.",
         "replies":[
             {
                 "text":"N",
@@ -19273,7 +19290,7 @@
     },
     {
         "id":"poisonland_dak18",
-        "message":"Indeed, they follow Dartax and use their powers to strenghten him. If you are to face Dartax you have to take out the shamans, else the fight would be unwinnable.",
+        "message":"Indeed, they follow Dartax and use their powers to strengthen him. If you are to face Dartax, you have to take out the shamans, else the fight would be unwinnable.",
         "replies":[
             {
                 "text":"Find the shamans and defeat them. Understood.",
@@ -19312,7 +19329,7 @@
     },
     {
         "id":"poisonland_dak21",
-        "message":"The goblin shamans use their powers to strenghten him. If you are to face Dartax you have to take out the shamans, else the fight would be unwinnable.",
+        "message":"The goblin shamans use their powers to strengthen him. If you are to face Dartax, you have to take out the shamans, else the fight would be unwinnable.",
         "replies":[
             {
                 "text":"Find the shamans and defeat them. Understood.",
@@ -19329,7 +19346,7 @@
     },
     {
         "id":"poisonland_dak22",
-        "message":"Whether Thukuzun is defeated or not its power still lingers in the shamans. If you want to stop it from spreading its influence you have to defeat Dartax.",
+        "message":"Whether Thukuzun is defeated or not its power still lingers in the shamans. If you want to stop it from spreading its influence, you have to defeat Dartax.",
         "replies":[
             {
                 "text":"What should I do?",
@@ -19339,7 +19356,7 @@
     },
     {
         "id":"poisonland_dak23",
-        "message":"Eh, maybe. Retep returned quite wet, you can ask him.",
+        "message":"Eh, maybe. Retep returned quite wet. You can ask him.",
         "replies":[
             {
                 "text":"Sure, I will.",
@@ -20139,7 +20156,7 @@
     },
     {
         "id":"poisonland_maevalia3",
-        "message":"Indeed. You had no reason to help us, yet you went above and beyond. You not only helped find our missing people but also dealt with those hordes of monsters... If Morenavia was still around she would've carved a statue in your honor.",
+        "message":"Indeed. You had no reason to help us, yet you went above and beyond. You not only helped find our missing people but also dealt with those hordes of monsters... If Morenavia was still around, she would've carved a statue in your honor.",
         "switchToNPC":"maevalia",
         "replies":[
             {
@@ -20361,13 +20378,31 @@
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_bucket1"
+                "nextPhraseID":"poisonland_bucket1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":101,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_bucket3"
             }
         ]
     },
     {
         "id":"poisonland_bucket1",
-        "message":"I'm a bucket "
+        "message":"You climb down the rope, at the bottom is a bucket. It seemingly hasn't been used in ages, as the water is covered in moss and algae. But you spot something glimmering at the bottom. A key.",
+        "replies":[
+            {
+                "text":"[Stretch down and grab the key.]",
+                "nextPhraseID":"poisonland_bucket2"
+            }
+        ]
     },
     {
         "id":"poisonland_retep",
@@ -20591,5 +20626,307 @@
                 "mapName":"poisonland2"
             }
         ]
+    },
+    {
+        "id":"poisonland_barrel",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_barrel1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_bakeryquest",
+                        "value":110
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_barrel1",
+        "message":"The barrel is full of water.",
+        "replies":[
+            {
+                "text":"[Extinguish the fire.]",
+                "nextPhraseID":"poisonland_barrel2",
+                "requires":[
+                    {
+                        "requireType":"factionScore",
+                        "requireID":"poisonland_fuel",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"No need for water, the fire isn't burning right now.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_baking",
+                        "value":12,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_barrel2",
+        "message":"You scoop some water with a ladle and throw it onto the wood inside the oven. Tidily, you put the ladle back next to the barrel.",
+        "replies":[
+            {
+                "text":"The fire will die out in no time. ",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"alignmentSet",
+                "rewardID":"poisonland_fuel",
+                "value":0
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak24",
+        "message":"Do we look like we have something to give you? Yeah okay, maybe we do.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dak25"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak25",
+        "message":"Take these enchanted shackles. Now, of course, your silly mind must be thinking, \"What do I need them for?!\" Heh. Watch this. No one would willingly wear shackles, but you can put them on one arm and swing them like this. [Dak spins the chain in the air.] And then like this. [He throws the spinning end toward Retep and the chains spin around him.] See? You can bind any opponent's body or arms. How do you think we managed to escape?",
+        "replies":[
+            {
+                "text":"Umm, usefulness aside, I'd rather not receive such a morbid item.",
+                "nextPhraseID":"poisonland_dak26"
+            },
+            {
+                "text":"Sounds good, I'll take any reward you have!",
+                "nextPhraseID":"poisonland_dak27"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak26",
+        "message":"Eh, I'll have it smashed to bits then.",
+        "replies":[
+            {
+                "text":"That's for the better.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":98
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak27",
+        "message":"I'm glad you see their value. Quite resourceful! We actually wouldn't have anything else to reward you with if you refused this trash.",
+        "replies":[
+            {
+                "text":"Nice to know?",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":98
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"poisonland_shackles",
+                "value":1
+            }
+        ]
+    },
+    {
+        "id":"poisonland_isolatedman9_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_isolatedman9",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"charwood1",
+                        "value":115,
+                        "negate":false
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_isolatedman6"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_vault",
+        "message":"Before you stands a heavy grated wall, barring the way forward.",
+        "replies":[
+            {
+                "text":"[Use the vault key.]",
+                "nextPhraseID":"poisonland_vault1",
+                "requires":[
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"poisonland_key1",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"[Use the rusty key.]",
+                "nextPhraseID":"poisonland_vault2",
+                "requires":[
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"poisonland_key2",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"I don't have a key for this.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"poisonland_key1",
+                        "value":1,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"poisonland_key2",
+                        "value":1,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_vault1",
+        "message":"You insert and turn the key you took from the goblin leader. The lock clicks, and the grates open.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":99
+            }
+        ]
+    },
+    {
+        "id":"poisonland_vault2",
+        "message":"You insert the rusty key and attempt to turn it, but the lock won't budge."
+    },
+    {
+        "id":"poisonland_box",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_box1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":100,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_box4"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_box1",
+        "message":"A locked box sits in the shadows.",
+        "replies":[
+            {
+                "text":"[Use the vault key.]",
+                "nextPhraseID":"poisonland_box2"
+            },
+            {
+                "text":"[Use the rusty key.]",
+                "nextPhraseID":"poisonland_box3"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_box2",
+        "message":"You insert the key you took from the goblin leader and try to turn it, but the lock won't budge."
+    },
+    {
+        "id":"poisonland_box3",
+        "message":"You insert the rusty key into the lock and turn it smoothly. Inside, you find a necklace bearing a cross-shaped insignia with leaf and tree motifs carved into it.",
+        "replies":[
+            {
+                "text":"Someone must have hidden it away here so it wouldn't get stolen",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"Treasure. Nice.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":100
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"poisonland_oakburn",
+                "value":1
+            }
+        ]
+    },
+    {
+        "id":"poisonland_box4",
+        "message":"You already took what was inside. The box is empty."
+    },
+    {
+        "id":"poisonland_bucket2",
+        "message":"You hold onto the rope with one hand using all your might while reaching into the bucket with the other. You grab the key, half of it rusted, with the light glimmering off its untarnished spots.",
+        "replies":[
+            {
+                "text":"Time to climb back out.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":101
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"poisonland_key2",
+                "value":1
+            }
+        ]
+    },
+    {
+        "id":"poisonland_bucket3",
+        "message":"I've already taken the key from the bucket, there is nothing else there."
     }
 ]

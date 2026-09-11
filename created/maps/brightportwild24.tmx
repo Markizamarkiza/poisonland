@@ -216,7 +216,7 @@
    eJylklEKwCAMQ3cK738lb7SPMRjBJE9XEEbqeGnqHNey5nhO673ferS3uuvK9VUnbOr/20szNu6O/1bKpHMlfmK1uzQHl6HTEkN19Zc8pB05bsvEaZTb3nDzRfOnOTdtd04yS8uA7GznH/KmCO9PDnS/zvMJt2WX6oR1A1ssy+8=
   </data>
  </layer>
- <objectgroup id="7" name="Mapevents">
+ <objectgroup id="7" name="Mapevents" visible="0">
   <object id="1" name="poisoned_ground" type="script" x="32" y="32" width="320" height="160">
    <properties>
     <property name="when" value="step"/>

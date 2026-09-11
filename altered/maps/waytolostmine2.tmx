@@ -216,7 +216,7 @@
    eJztklEKgDAMQ3cK73+l3Uj8EMZY16TpdIKFIejMS9rWo5T6H/lc9RZ3J/YTfm79tr6Wty82r+Ulizv7HulBJC+bxfKFlLIHEY7C9vK3z5E+y2TnFM3GzFvZG4W9U17P14rZruQimivzIn1Gdw/xiGax7rXv0R1k+tfr95yZL7Z/1t0Ra6TjFbsH6P8ZTLY/6Bwy9l71OdNR/le4TIYTvsNPKA==
   </data>
  </layer>
- <objectgroup id="7" name="Mapevents" visible="0">
+ <objectgroup id="7" name="Mapevents">
   <object id="1" name="minerhouse4" type="mapchange" x="384" y="224" width="128" height="32">
    <properties>
     <property name="map" value="minerhouse4"/>

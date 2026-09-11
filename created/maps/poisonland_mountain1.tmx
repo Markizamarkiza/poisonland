@@ -206,7 +206,7 @@
    eJy7KMbAcJFIDAPEqkfXS6w5lNiDrJ+W9uACtPILvvDE5R5y/UPL9ECKG5HlybWLVH+TG1f49GHzMzn2EBNelKYDWqaXUTx0MACzpCgI
   </data>
  </layer>
- <objectgroup id="5" name="Mapevents">
+ <objectgroup id="5" name="Mapevents" visible="0">
   <object id="1" name="north" type="mapchange" x="352" y="0" width="64" height="32">
    <properties>
     <property name="map" value="poisonland_mountain5"/>
@@ -231,13 +231,13 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="6" name="Spawn">
+ <objectgroup id="6" name="Spawn" visible="0">
   <object id="5" name="poisonland_gargoyle" type="spawn" x="352" y="64" width="64" height="32">
    <properties>
     <property name="spawngroup" value="poisonland_gargoyle"/>
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="7" name="Keys"/>
+ <objectgroup id="7" name="Keys" visible="0"/>
  <objectgroup id="8" name="Replace"/>
 </map>

@@ -34,7 +34,7 @@
             },
             {
                 "progress":20,
-                "logText":"He told me he had heard a different version of the battle of Brightport, the monsters that emerged did not differentiate between Feygard or Nor city in their carnage."
+                "logText":"He told me he had heard a different version of the Battle of Brightport, the monsters that emerged did not differentiate between Feygard and Nor City in their carnage."
             },
             {
                 "progress":25,
@@ -98,11 +98,11 @@
             },
             {
                 "progress":90,
-                "logText":"Up on the mountain I found a group of fire creatures - spirits or whatever you can call them. Fire and lava are quite similar, they could be the cause of this."
+                "logText":"Up on the mountain I found a group of fire creatures - spirits or whatever you can call them. Fire and lava are quite similar. They could be the cause of this."
             },
             {
                 "progress":95,
-                "logText":"The spirits are fickle and capricious. They speak our tongue then keep quiet. "
+                "logText":"The spirits are fickle and capricious. They speak our tongue, then keep quiet. "
             },
             {
                 "progress":96,
@@ -246,10 +246,6 @@
             {
                 "progress":85,
                 "logText":"book received from aurelia"
-            },
-            {
-                "progress":28,
-                "logText":"lecture checkpoint at the start"
             },
             {
                 "progress":29,
@@ -519,6 +515,26 @@
             {
                 "progress":96,
                 "logText":"leader spawn3"
+            },
+            {
+                "progress":97,
+                "logText":"shackles destroyed."
+            },
+            {
+                "progress":98,
+                "logText":"Shackles given."
+            },
+            {
+                "progress":99,
+                "logText":"Vault opened"
+            },
+            {
+                "progress":100,
+                "logText":"box looted"
+            },
+            {
+                "progress":101,
+                "logText":"bucket key taken"
             }
         ]
     },
@@ -561,7 +577,7 @@
             },
             {
                 "progress":40,
-                "logText":"Ysolde was overjoyed to hear I got the key, she'll be going ahead to prepare the dough and asked me to buy some firewood from Jalmor."
+                "logText":"Ysolde was overjoyed to hear I got the key. She'll be going ahead to prepare the dough and asked me to buy some firewood from Jalmor."
             },
             {
                 "progress":45,
@@ -613,7 +629,7 @@
             },
             {
                 "progress":96,
-                "logText":"I removed the rolls from the oven, but they underbaked. "
+                "logText":"I removed the rolls from the oven, but they were underbaked."
             },
             {
                 "progress":100,

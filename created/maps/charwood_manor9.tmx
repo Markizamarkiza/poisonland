@@ -239,6 +239,8 @@
     <property name="place" value="manor2"/>
    </properties>
   </object>
+  <object name="poisonland_charwoodvault" type="container" x="64" y="96" width="32" height="32"/>
+  <object name="poisonland_charwoodvault" type="container" x="160" y="192" width="32" height="32"/>
  </objectgroup>
  <objectgroup name="Spawn"/>
  <objectgroup name="Keys"/>

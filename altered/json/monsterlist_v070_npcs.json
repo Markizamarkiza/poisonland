@@ -4,5 +4,11 @@
         "name":"Maevalia",
         "iconID":"monsters_rltiles3:18",
         "phraseID":"maevalia"
+    },
+    {
+        "id":"kantya",
+        "name":"Kantya",
+        "iconID":"monsters_ld1:14",
+        "phraseID":"kantya"
     }
 ]

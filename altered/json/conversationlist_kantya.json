@@ -1,0 +1,31 @@
+[
+    {
+        "id":"kantya22",
+        "message":"Yes. Whatever was in that cavern, we should not have let it out. Maybe that way, Morenavia and Ayell would still be alive.",
+        "replies":[
+            {
+                "text":"Is there anything I can do?",
+                "nextPhraseID":"kantya23",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"charwood2",
+                        "value":50,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"It's regrettable, but we have to look towards the future.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"charwood2",
+                        "value":50
+                    }
+                ]
+            }
+        ]
+    }
+]
