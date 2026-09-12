@@ -207,12 +207,12 @@
    eJwT4mIYBaNgSAAATXIAHQ==
   </data>
  </layer>
- <layer name="Walkable" width="19" height="9">
+ <layer name="Walkable" width="19" height="9" visible="0">
   <data encoding="base64" compression="zlib">
    eJxjYGBguCg2uDEDDjcSK04NQE2z0M3D5n50cVxiAx039MQApYJxsw==
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="west" type="mapchange" x="0" y="96" width="32" height="64">
    <properties>
     <property name="map" value="brightport_school"/>
@@ -242,14 +242,14 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="brightportnpc5" type="spawn" x="0" y="0" width="32" height="32">
    <properties>
     <property name="spawngroup" value="brightportnpc5"/>
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys">
+ <objectgroup name="Keys" visible="0">
   <object name="classlocked" type="key" x="288" y="64" width="32" height="32">
    <properties>
     <property name="phrase" value="brightport_lockedclass"/>
@@ -266,5 +266,5 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Replace"/>
+ <objectgroup name="Replace" visible="0"/>
 </map>

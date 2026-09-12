@@ -218,12 +218,12 @@
    eJxjYICAx2IMOAFI7jMOeZA4TC82Mx6L4TYbJP5JDNUMZPCJgF5kM/C5C5u5+ORxmYlPHl8Y4HMTshg+O7GZTcid+PSSAgZCL774wQcAqwso2g==
   </data>
  </layer>
- <layer name="Walkable" width="15" height="12">
+ <layer name="Walkable" width="15" height="12" visible="0">
   <data encoding="base64" compression="zlib">
    eJy7KMbAcJEIDAPEqKW2XmLNRwbE2ItLH7FuRreLHDupoReb+4mNA2L04tJPib3ExC8x7kLHAOFNcbM=
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="north" type="mapchange" x="320" y="0" width="64" height="32">
    <properties>
     <property name="map" value="poisonland_goblincave"/>
@@ -237,7 +237,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="poisonland_mazarth" type="spawn" x="320" y="64" width="32" height="32">
    <properties>
     <property name="spawngroup" value="poisonland_mazarth"/>
@@ -255,6 +255,6 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys"/>
- <objectgroup name="Replace"/>
+ <objectgroup name="Keys" visible="0"/>
+ <objectgroup name="Replace" visible="0"/>
 </map>

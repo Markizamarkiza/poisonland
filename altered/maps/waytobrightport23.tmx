@@ -209,7 +209,7 @@
    eJy9lFEKACEIROcU3f9Ke6P9igVxdNRaIYqYfBpTAPCseADfbMPq7J7NYbWevhveWTVvh836Zlx2L916PN5eezqvngk/ylHptROs79PcLM+EqXjgNDPjK56teKni48y3Sr2V+JunnL/1Vio+YX1PmOo9Ztroz30Bw3CHWw==
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="east" type="mapchange" x="896" y="320" width="32" height="160">
    <properties>
     <property name="map" value="brightport4"/>
@@ -246,7 +246,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="virilefawn" type="spawn" x="608" y="64" width="256" height="128">
    <properties>
     <property name="spawngroup" value="brightport_fawn"/>
@@ -279,5 +279,5 @@
   </object>
  </objectgroup>
  <objectgroup name="Keys" visible="0"/>
- <objectgroup name="Replace"/>
+ <objectgroup name="Replace" visible="0"/>
 </map>

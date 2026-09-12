@@ -226,7 +226,7 @@
    eJy7KMYABxfFEBgZECsGE8cmho4B404Mow==
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="east" type="mapchange" x="128" y="96" width="32" height="64">
    <properties>
     <property name="map" value="charwood_manor7"/>
@@ -240,13 +240,13 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="poisonland_hobgoblin" type="spawn" x="32" y="64" width="64" height="96">
    <properties>
     <property name="spawngroup" value="poisonland_hobgoblin"/>
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys"/>
- <objectgroup name="Replace"/>
+ <objectgroup name="Keys" visible="0"/>
+ <objectgroup name="Replace" visible="0"/>
 </map>

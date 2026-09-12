@@ -27,5 +27,15 @@
                 ]
             }
         ]
+    },
+    {
+        "id":"kantya12",
+        "message":"I wasn't there myself, but I heard from some of the miners. As they broke through, there was a rush of hot air and a clattering noise, almost like claws, coming from the dark hole beneath.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"kantya13"
+            }
+        ]
     }
 ]

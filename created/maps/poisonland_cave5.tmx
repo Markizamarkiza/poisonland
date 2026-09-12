@@ -255,7 +255,7 @@
    eJxjYBg+4KIYKqa3fnQzRsEooDUAANHACe4=
   </data>
  </layer>
- <objectgroup id="13" name="Mapevents">
+ <objectgroup id="13" name="Mapevents" visible="0">
   <object id="1" name="south" type="mapchange" x="64" y="448" width="96" height="32">
    <properties>
     <property name="map" value="poisonland_cave6"/>
@@ -263,7 +263,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="14" name="Spawn">
+ <objectgroup id="14" name="Spawn" visible="0">
   <object id="2" name="poisonland_crackedgargoyle" type="spawn" x="96" y="384" width="64" height="32">
    <properties>
     <property name="spawngroup" value="poisonland_crackedgargoyle"/>
@@ -280,8 +280,8 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="15" name="Keys"/>
- <objectgroup id="16" name="Replace">
+ <objectgroup id="15" name="Keys" visible="0"/>
+ <objectgroup id="16" name="Replace" visible="0">
   <object id="5" name="lavaspill_add" type="replace" x="96" y="32" width="224" height="160">
    <properties>
     <property name="Above" value="Above_lava"/>

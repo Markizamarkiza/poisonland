@@ -223,7 +223,7 @@
    eJy7KMbAcJEEDAKkqEfXS4l+XG4g1UxK9VPbX9SwnxKzYWqQATofXQyXHbj0opuBK/xI0YfPDfgAvjjE5RZi0wAhv6DrAwBtII96
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="south" type="mapchange" x="64" y="416" width="64" height="32">
    <properties>
     <property name="map" value="charwood_east4"/>
@@ -260,7 +260,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="poisonland_hobgoblin1" type="spawn" x="128" y="288" width="128" height="64">
    <properties>
     <property name="spawngroup" value="poisonland_hobgoblin"/>
@@ -283,6 +283,6 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys"/>
- <objectgroup name="Replace"/>
+ <objectgroup name="Keys" visible="0"/>
+ <objectgroup name="Replace" visible="0"/>
 </map>

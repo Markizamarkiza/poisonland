@@ -1,0 +1,23 @@
+[
+    {
+        "id":"charwd_guard4",
+        "message":"Behind me is the path up to the Charwood settlement. You really should go talk to Maevalia though. She's inside the cabin.",
+        "replies":[
+            {
+                "text":"OK, I'll go talk to her.",
+                "nextPhraseID":"charwd_guard3"
+            },
+            {
+                "text":"I've already talked to her, and I have agreed to help find your missing people.",
+                "nextPhraseID":"charwd_guard1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"charwood1",
+                        "value":30
+                    }
+                ]
+            }
+        ]
+    }
+]

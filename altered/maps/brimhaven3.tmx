@@ -371,7 +371,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="10" name="Keys">
+ <objectgroup id="10" name="Keys" visible="0">
   <object id="29" name="andor:1" type="key" x="608" y="896" width="64" height="32">
    <properties>
     <property name="phrase" value="brv_fisher"/>

@@ -226,7 +226,7 @@
    eJy7KMbAcHEAMTIgVh0htch6qKkOm1oAAU8/Kw==
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="cave" type="mapchange" x="192" y="224" width="32" height="32">
    <properties>
     <property name="map" value="charwood_east1"/>
@@ -245,13 +245,13 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="guard" type="spawn" x="160" y="160" width="32" height="32">
    <properties>
     <property name="spawngroup" value="poisoland_goblinguard"/>
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys"/>
- <objectgroup name="Replace"/>
+ <objectgroup name="Keys" visible="0"/>
+ <objectgroup name="Replace" visible="0"/>
 </map>

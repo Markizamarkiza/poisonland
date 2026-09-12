@@ -220,7 +220,7 @@
    eJytlMsNACAMQp3C/VdyI08mpoEWqk16UXzgJ645xgqN6p6L+qpdXuURGWwt0jG/LJeT+9YxRicXq2zv7MwUjlrRD40j7+oukU/GZrnUN9jN9eJ/dD84nUzsTNU3w7Tun6DyXW5nvcN196zc32uuirUBJ2avDw==
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="east" type="mapchange" x="576" y="32" width="32" height="128">
    <properties>
     <property name="map" value="poisonland_mountain5"/>
@@ -282,10 +282,11 @@
   <object name="crystal_berry1" type="spawn" x="224" y="96" width="128" height="448">
    <properties>
     <property name="active" value="false"/>
+    <property name="quantity" value="2"/>
     <property name="spawngroup" value="poisonland_crystalberrygather"/>
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys"/>
- <objectgroup name="Replace"/>
+ <objectgroup name="Keys" visible="0"/>
+ <objectgroup name="Replace" visible="0"/>
 </map>

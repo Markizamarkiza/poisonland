@@ -204,7 +204,7 @@
    eJztksERwCAIBK0i/bdkR5l8nSDHgiYPmeEF3MJpv1rrJ09+kE/s1lND5UX6FS3vJrIn8S3qD9nF01c0rZ7Z7HgD8XLmw0rfiP5bjXCr3nc1V7n/j1yyZ5ZL/dnJ9XoIV5lXuZTtRZV31r2jToRLvFF9qv5blEvYdKZKI8uu2D3Dteo3PspH8A==
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="east" type="mapchange" x="928" y="160" width="32" height="128">
    <properties>
     <property name="map" value="waytolostmine2"/>
@@ -247,7 +247,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="charwdg1" type="spawn" x="672" y="640" width="128" height="160">
    <properties>
     <property name="spawngroup" value="charwdg1"/>
@@ -350,5 +350,5 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys"/>
+ <objectgroup name="Keys" visible="0"/>
 </map>

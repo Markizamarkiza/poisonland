@@ -217,7 +217,7 @@
    eJy7KMbAcHEQYnRAqnpcgFL9hNxCrB0wMQBjOjx2
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="south" type="mapchange" x="352" y="160" width="96" height="32">
    <properties>
     <property name="map" value="poisonland_cave7"/>
@@ -242,7 +242,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn"/>
- <objectgroup name="Keys"/>
- <objectgroup name="Replace"/>
+ <objectgroup name="Spawn" visible="0"/>
+ <objectgroup name="Keys" visible="0"/>
+ <objectgroup name="Replace" visible="0"/>
 </map>

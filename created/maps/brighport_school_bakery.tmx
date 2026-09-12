@@ -256,12 +256,12 @@
    eJybxMlAEpgEVZ8sRpq+gdSzEIgXAfFiIC7GYR66noNAfAWID+NxAz63kaOniAw9pNpPCz0OsrS3h1QAABGKDYE=
   </data>
  </layer>
- <layer id="12" name="Walkable" width="13" height="14">
+ <layer id="12" name="Walkable" width="13" height="14" visible="0">
   <data encoding="base64" compression="zlib">
    eJxjYGBgCBQjHjPgUY9Pjhp6sAFi1BEjR44efP4gxW3INDFuQ9dLjNvIVYfP7oGyh5i0AwBNjCly
   </data>
  </layer>
- <objectgroup id="13" name="Mapevents">
+ <objectgroup id="13" name="Mapevents" visible="0">
   <object id="1" name="entrance" type="mapchange" x="192" y="416" width="32" height="32">
    <properties>
     <property name="map" value="brightport_school1"/>
@@ -315,7 +315,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="15" name="Keys">
+ <objectgroup id="15" name="Keys" visible="0">
   <object id="10" name="oven" type="key" x="192" y="224" width="32" height="32">
    <properties>
     <property name="phrase" value="poisonland_oven_selector"/>

@@ -199,12 +199,12 @@
    eJydVVsKwzAM6x32lfvs/tD1PydZoSnDoAopdiYIbRLFVv1Ie9u27xjnGAie87rbx73362cboXwxkOO4bIf9uDNqPtOkOL09bWVng4O2MvQCB/2wBhWfStxX4WIY83jiu/KXaQvsg/dpPpccN+XXaVf1qr5NaT+FJtaS5d9prNZXBcg7Jj3m7oRZra3UT3Yv/NNfK35Vvdz5V3xle9ZvroaqutjOAVoxB6qe7vXVu6MC939gPbF+Ae/8huQ=
   </data>
  </layer>
- <layer name="Walkable" width="14" height="29">
+ <layer name="Walkable" width="14" height="29" visible="0">
   <data encoding="base64" compression="zlib">
    eJzFk8ENwDAIAzNF918pG/VVqYoMPtNHkXgkwsBBsq+19kd/TJ3f90rTaYlO5ZjUOWOS3pROxVT9VfXIvBWfs7Mfwtrldrvp6tC90/lXbImGvqFOS7nJXpM/qLhcHmfTui4+3a9joGwJz1RDeSfvheb802/VLN7i
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="west" type="mapchange" x="0" y="128" width="32" height="224">
    <properties>
     <property name="map" value="waterway_forest1"/>
@@ -212,7 +212,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="irdegh_spawn_1" type="spawn" x="64" y="32" width="352" height="384">
    <properties>
     <property name="quantity" value="8"/>
@@ -232,6 +232,6 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys"/>
- <objectgroup name="Replace"/>
+ <objectgroup name="Keys" visible="0"/>
+ <objectgroup name="Replace" visible="0"/>
 </map>

@@ -225,7 +225,7 @@
    eJy7KMbAcBEJw8BFMUyMS5wW+pABOXpxqUEH+MSJBbjcR4z/ycXE2o3Pz6TYQaw/0dUR0octzEkJM1xxRaq/8OkhxlxSAClxgyxGbJjgwwBm5JpO
   </data>
  </layer>
- <objectgroup id="7" name="Mapevents">
+ <objectgroup id="7" name="Mapevents" visible="0">
   <object id="1" name="west1" type="mapchange" x="0" y="128" width="32" height="32">
    <properties>
     <property name="map" value="charwood_east0"/>
@@ -299,6 +299,6 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="9" name="Keys"/>
- <objectgroup id="10" name="Replace"/>
+ <objectgroup id="9" name="Keys" visible="0"/>
+ <objectgroup id="10" name="Replace" visible="0"/>
 </map>

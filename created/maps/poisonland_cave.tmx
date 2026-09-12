@@ -216,7 +216,7 @@
    eJy7KMbAcBENowN0eXzqCakdDuqR9ZBqPqnhSUg9NkBN9YMx/GmtHqYHmzgA8zKGdA==
   </data>
  </layer>
- <objectgroup id="7" name="Mapevents">
+ <objectgroup id="7" name="Mapevents" visible="0">
   <object id="1" name="south" type="mapchange" x="192" y="512" width="32" height="32">
    <properties>
     <property name="map" value="poisonland4"/>
@@ -235,7 +235,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="8" name="Spawn">
+ <objectgroup id="8" name="Spawn" visible="0">
   <object id="4" name="poisonland_normalbeast" type="spawn" x="160" y="64" width="96" height="128">
    <properties>
     <property name="quantity" value="2"/>
@@ -248,6 +248,6 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="9" name="Keys"/>
- <objectgroup id="10" name="Replace"/>
+ <objectgroup id="9" name="Keys" visible="0"/>
+ <objectgroup id="10" name="Replace" visible="0"/>
 </map>

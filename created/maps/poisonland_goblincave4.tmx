@@ -223,7 +223,7 @@
    eJzVkkEKACEMA32F//9Sf+RJCKLtRE8GelkypG4avbWQmYqez8nzA595VC6v30lGlu3uuMsmyrIJV+1POO3z5CW8elze6fbmNn/k1U86rG5zlXtD1Xsou/tPLkt3p+xtV68zAE1A38k=
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="east" type="mapchange" x="480" y="192" width="32" height="448">
    <properties>
     <property name="map" value="poisonland_goblincave5"/>
@@ -308,7 +308,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <properties>
    <property name="active" value="false"/>
   </properties>
@@ -325,7 +325,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys">
+ <objectgroup name="Keys" visible="0">
   <object name="poisonland_goblin" type="spawn" x="64" y="224" width="64" height="96">
    <properties>
     <property name="spawngroup" value="poisonland_goblin"/>
@@ -338,5 +338,5 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Replace"/>
+ <objectgroup name="Replace" visible="0"/>
 </map>

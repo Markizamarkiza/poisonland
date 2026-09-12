@@ -220,7 +220,7 @@
    eJzNVFsOgDAI4xTe/0reyPhhQgylXUXj/jYeLQUWEbFv0Z7Tnn2uO4rL9uxXvamY7B1hIx8lV4eB+LC7whthOTkq/VGM2hslfrVmFOvMGard4c3mcFKvKc3ewnd65PCf0rv7t9z+PTkT/Z7icc+vcP1CpxVMtN8OV7VeZVYZD3UuWS3uHlS2P+wCqr3S6wDsBbrK
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="north" type="mapchange" x="64" y="0" width="576" height="32">
    <properties>
     <property name="map" value="korhald_cave_outdoor1"/>
@@ -274,7 +274,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <properties>
    <property name="active" value="false"/>
   </properties>
@@ -338,5 +338,5 @@
   </object>
  </objectgroup>
  <objectgroup name="Keys" visible="0"/>
- <objectgroup name="Replace"/>
+ <objectgroup name="Replace" visible="0"/>
 </map>

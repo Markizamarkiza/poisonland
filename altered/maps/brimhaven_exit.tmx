@@ -266,7 +266,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="10" name="Keys">
+ <objectgroup id="10" name="Keys" visible="0">
   <object id="10" name="block" type="key" x="64" y="352" width="64" height="32">
    <properties>
     <property name="phrase" value="poisonland_bagame0"/>

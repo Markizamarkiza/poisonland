@@ -252,7 +252,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="erumen_4_1" type="spawn" x="224" y="448" width="32" height="64">
    <properties>
     <property name="quantity" value="2"/>
@@ -300,5 +300,5 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys"/>
+ <objectgroup name="Keys" visible="0"/>
 </map>

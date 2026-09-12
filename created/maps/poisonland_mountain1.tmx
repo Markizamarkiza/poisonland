@@ -239,5 +239,5 @@
   </object>
  </objectgroup>
  <objectgroup id="7" name="Keys" visible="0"/>
- <objectgroup id="8" name="Replace"/>
+ <objectgroup id="8" name="Replace" visible="0"/>
 </map>

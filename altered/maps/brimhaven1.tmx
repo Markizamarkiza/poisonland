@@ -286,7 +286,7 @@
    eJztVEEKwCAM8xX7/5f80a6lGJNGNthoISA1LpltndcYs9FoNH4KFG/p5lzrPlffr+k6PXmqq4Si63iu+kD/yrzu7qpyH4yn1pT5PK0X8hZ1Ff9of/XdvFbOMt3ouep1xatqV/KOt8hXOKquGmpPMJ/53UH7mYPq7cRuxhlX7fWYd2bVnXX3rTjFDTXEU6s=
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="west_lower" type="mapchange" x="0" y="512" width="32" height="64">
    <properties>
     <property name="map" value="brimhaven4"/>

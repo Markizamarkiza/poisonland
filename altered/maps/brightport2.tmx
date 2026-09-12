@@ -212,7 +212,7 @@
    eJy7KMbAcHGIYnyAHvahi9Hbj8h2UtN+YvxEir+p4TZSw5mQ28mNb2LjiBi341NHyI3UBOhmEhNu5NpBTHgRq5YSgO4napiDzCfF7bSIU3S3EMpP9LSXGu7CZh4AgQ/d+w==
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="south" type="mapchange" x="448" y="448" width="96" height="32">
    <properties>
     <property name="map" value="brightport1"/>
@@ -239,6 +239,6 @@
   </object>
  </objectgroup>
  <objectgroup name="Spawn" visible="0"/>
- <objectgroup name="Keys"/>
- <objectgroup name="Replace"/>
+ <objectgroup name="Keys" visible="0"/>
+ <objectgroup name="Replace" visible="0"/>
 </map>

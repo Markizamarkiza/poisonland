@@ -212,7 +212,7 @@
    eJzlklEKwCAMQz2F97+SNxr7k5I0qUz9WKEwmOYltaO3NqZ+a/SzfYP5p6w3mXOd4KDMsb5kIn3EWeVGPcVE/IyNfEaWmiFjOueYPrvv3HP2g/lk38wHYmc5lf9sfs681CzUP3cnmF+mrd4Y6VWyMq9uOW+/UpX9ru4J0mCZVrnZXBRfnd3Zkf0AhKNTWA==
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="north" type="mapchange" x="128" y="0" width="32" height="32">
    <properties>
     <property name="map" value="waytobrightport1"/>
@@ -237,7 +237,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn" visible="0">
+ <objectgroup name="Spawn">
   <object name="goblinrider" type="spawn" x="64" y="192" width="160" height="160">
    <properties>
     <property name="quantity" value="2"/>
@@ -271,8 +271,21 @@
     <property name="spawngroup" value="brightport_goblin2"/>
    </properties>
   </object>
+  <object name="mazarth1" type="spawn" x="64" y="192" width="320" height="224">
+   <properties>
+    <property name="active" value="false"/>
+    <property name="quantity" value="2"/>
+    <property name="spawngroup" value="poisonland_frenziedmazarth"/>
+   </properties>
+  </object>
+  <object name="mazarth2" type="spawn" x="384" y="384" width="480" height="160">
+   <properties>
+    <property name="active" value="false"/>
+    <property name="spawngroup" value="poisonland_wildmazarth"/>
+   </properties>
+  </object>
  </objectgroup>
- <objectgroup name="Keys">
+ <objectgroup name="Keys" visible="0">
   <object name="stanwick_quest" type="key" x="0" y="160" width="32" height="32">
    <properties>
     <property name="phrase" value="brightport_charwood_shortcut"/>
@@ -291,5 +304,5 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Replace"/>
+ <objectgroup name="Replace" visible="0"/>
 </map>

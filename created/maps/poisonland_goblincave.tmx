@@ -221,12 +221,12 @@
    eJy1lM0NwyAMhRG3LpAsmBXSETpR0wzEBnCOVCFixULGP4Q8KcoB8GfzbJy7FKbyj5MTlfcG5b6WkjIGjqXJrbUHeBZmrPYnw9ms0MGEczgHraBGyHudy6eRhYOF67PW2avdP8fiPLb6r+VJtVi5y+n5u+G9ZpZ67zezKe7d90LDXSu29i27q8UwZ+B3y1Or18A9PB2jfhOk3LRrdb04Nu4virn5MsNS7+e1F3OvlL9SzN2314AJcUCtOcI8qdcS4zk+u83Xx83vyHn6KHp3NHOkIuEZpe95rz+hXs6rp5T7kuv1kfoDG/tjXw==
   </data>
  </layer>
- <layer name="Walkable" width="29" height="22">
+ <layer name="Walkable" width="29" height="22" visible="0">
   <data encoding="base64" compression="zlib">
    eJztkkEOACEIA33F/v9L/mjjzWyA0ioeNpJwUWBKtT+t9Zu/yxHWmXVu1XiB+k7OzewT6di1C8Ot8G/lj6hMhZ/pm+++NQp3rot6GU2I7ele8V9935NMdU/Uy+5YyYzmZjzz/FXmMm+FgtGSZUbzkIad/9LzkfVN5So6q3kvFpi7HQ==
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="washed_up" type="mapchange" x="416" y="160" width="64" height="64"/>
   <object name="south" type="mapchange" x="128" y="672" width="64" height="32">
    <properties>
@@ -240,7 +240,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="poisonland_mazarth" type="spawn" x="864" y="384" width="32" height="32">
    <properties>
     <property name="spawngroup" value="poisonland_mazarth"/>
@@ -274,6 +274,6 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys"/>
- <objectgroup name="Replace"/>
+ <objectgroup name="Keys" visible="0"/>
+ <objectgroup name="Replace" visible="0"/>
 </map>

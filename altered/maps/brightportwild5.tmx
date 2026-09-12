@@ -209,7 +209,7 @@
    eJy7KMbAcJECDAKUyJNjFjLAphcdkGs/LkCsWcQCYswhJiyQxUgxk5B7SHEnNnNxxRE5YUcovimJB3xux2cmKfaQ62d85mBzNz6/YHMHNjNxuYPYtE8ofZCSj2B8AJF9ntE=
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="east" type="mapchange" x="608" y="256" width="32" height="160">
    <properties>
     <property name="map" value="brightportwild8"/>
@@ -228,7 +228,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="rashsquirmer" type="spawn" x="128" y="64" width="448" height="352">
    <properties>
     <property name="quantity" value="4"/>
@@ -265,6 +265,6 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys"/>
- <objectgroup name="Replace"/>
+ <objectgroup name="Keys" visible="0"/>
+ <objectgroup name="Replace" visible="0"/>
 </map>

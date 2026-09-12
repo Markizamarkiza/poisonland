@@ -214,12 +214,12 @@
    eJxjYBgFo2AUDDS4LsTAcEOIMjMei1HHLaNgFAwVAADB0gLN
   </data>
  </layer>
- <layer id="6" name="Walkable" width="24" height="18">
+ <layer id="6" name="Walkable" width="24" height="18" visible="0">
   <data encoding="base64" compression="zlib">
    eJztUkEKACAI8xX9/0v+qFMgMnWJRwWpZM221COim2G+sHsbHutXhEP8iJet256slkpPFl3fOp5GXnnNGWdU+/0Thpd9P8KydzMM4kHnTEflTccrlp+Z2+lcfm7upntMzMYFr1sOxA==
   </data>
  </layer>
- <objectgroup id="7" name="Mapevents">
+ <objectgroup id="7" name="Mapevents" visible="0">
   <object id="1" name="west" type="mapchange" x="0" y="96" width="32" height="64">
    <properties>
     <property name="map" value="poisonland_cave1"/>
@@ -238,7 +238,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="8" name="Spawn">
+ <objectgroup id="8" name="Spawn" visible="0">
   <object id="4" name="poisonland_crackedgargoyle" type="spawn" x="64" y="128" width="32" height="32">
    <properties>
     <property name="spawngroup" value="poisonland_crackedgargoyle"/>
@@ -272,6 +272,6 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="9" name="Keys"/>
- <objectgroup id="10" name="Replace"/>
+ <objectgroup id="9" name="Keys" visible="0"/>
+ <objectgroup id="10" name="Replace" visible="0"/>
 </map>

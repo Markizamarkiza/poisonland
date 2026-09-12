@@ -242,7 +242,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="tree1" type="spawn" x="64" y="192" width="256" height="160">
    <properties>
     <property name="spawngroup" value="poisonland_tree2"/>
@@ -276,5 +276,5 @@
   </object>
  </objectgroup>
  <objectgroup name="Keys" visible="0"/>
- <objectgroup name="Replace"/>
+ <objectgroup name="Replace" visible="0"/>
 </map>

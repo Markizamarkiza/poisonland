@@ -229,7 +229,7 @@
    eJy7KMbAcHEYYGSASx5ZHS696OZgo3HpxyaPTRyffnx8bO5DN48Uv5AStrjkAAG+Wj0=
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="stairs" type="mapchange" x="32" y="192" width="32" height="32">
    <properties>
     <property name="map" value="charwood_manor0"/>
@@ -243,13 +243,13 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="brightport_goblin2" type="spawn" x="224" y="224" width="32" height="32">
    <properties>
     <property name="spawngroup" value="brightport_goblin2"/>
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys"/>
- <objectgroup name="Replace"/>
+ <objectgroup name="Keys" visible="0"/>
+ <objectgroup name="Replace" visible="0"/>
 </map>

@@ -211,7 +211,7 @@
    eJytVLENACAI4xPv4v9HdDSE0qKQMCC1FFF9mfnxzHzVruDvHMLFtY6WCoeM7Y2aVTyrx3qLdVGMOKZM1YPml+GrnKKlc36Ksdm+cE3WY/c3xmoP3fuavdMf7psfxQr3xNy69V80K//ZD8cGnZI0CQ==
   </data>
  </layer>
- <objectgroup id="6" name="Mapevents">
+ <objectgroup id="6" name="Mapevents" visible="0">
   <object id="1" name="south" type="mapchange" x="416" y="480" width="288" height="32">
    <properties>
     <property name="map" value="waytobrightport16"/>
@@ -263,6 +263,6 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="8" name="Keys"/>
- <objectgroup id="9" name="Replace"/>
+ <objectgroup id="8" name="Keys" visible="0"/>
+ <objectgroup id="9" name="Replace" visible="0"/>
 </map>

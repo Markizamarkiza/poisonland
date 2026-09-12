@@ -221,12 +221,12 @@
    eJxjYICAx2IMOAE+OWLUgORobf4nPPL45IhRQ4z7KAFD3XwQ+EyCHaSohQFS/ECOf2llPgATUBPC
   </data>
  </layer>
- <layer name="Walkable" width="24" height="9">
+ <layer name="Walkable" width="24" height="9" visible="0">
   <data encoding="base64" compression="zlib">
    eJy7KMbAcBGIkcFFMVSMS5wUNbQ2H58aYvTC1BFyO7o/iBHDp4YY9djUkauPVLWE9BMTv6SkBUrinxrmk+J+YswFAFo9a2I=
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="stairs" type="mapchange" x="32" y="128" width="32" height="32">
    <properties>
     <property name="map" value="charwood_oakburnmanor"/>
@@ -275,7 +275,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="brightport_goblin" type="spawn" x="96" y="64" width="192" height="160">
    <properties>
     <property name="quantity" value="2"/>
@@ -299,7 +299,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys">
+ <objectgroup name="Keys" visible="0">
   <object name="Object" type="key" x="576" y="32" width="64" height="32">
    <properties>
     <property name="phrase" value="poisonland_warning"/>
@@ -310,5 +310,5 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Replace"/>
+ <objectgroup name="Replace" visible="0"/>
 </map>

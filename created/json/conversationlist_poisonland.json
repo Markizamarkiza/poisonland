@@ -17019,7 +17019,7 @@
     },
     {
         "id":"poisonland_oublig",
-        "message":"Watch your step! You were about to step on my fungus... Yummy f-fungus, fungus for mongus!",
+        "message":"Watch your step! You were about to step on my fungus... Y-yummy fungus, fungus for mongus!",
         "replies":[
             {
                 "text":"What's with all these mushrooms around.",
@@ -18680,7 +18680,7 @@
                 "requires":[
                     {
                         "requireType":"random",
-                        "requireID":"30/100"
+                        "requireID":"35/100"
                     },
                     {
                         "requireType":"questProgress",
@@ -20080,6 +20080,21 @@
                 "rewardType":"spawnAll",
                 "rewardID":"poisonland_wildmazarth",
                 "mapName":"charwood_east4"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"mazarth",
+                "mapName":"waytobrightport2"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"mazarth1",
+                "mapName":"waytobrightport0"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"mazarth2",
+                "mapName":"waytobrightport0"
             }
         ]
     },

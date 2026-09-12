@@ -195,12 +195,12 @@
    eJy7yslAFHgsRr6am3zUMQcZfCJCDSEAABE7BrI=
   </data>
  </layer>
- <layer id="4" name="Walkable" width="9" height="7">
+ <layer id="4" name="Walkable" width="9" height="7" visible="0">
   <data encoding="base64" compression="zlib">
    eJxjYGBguChGP4wL4FKHzCfXHFxuAQB3qimD
   </data>
  </layer>
- <objectgroup id="5" name="Mapevents">
+ <objectgroup id="5" name="Mapevents" visible="0">
   <object id="1" name="entrance" type="mapchange" x="64" y="192" width="32" height="32">
    <properties>
     <property name="map" value="waterway_forest2"/>
@@ -213,7 +213,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="6" name="Spawn">
+ <objectgroup id="6" name="Spawn" visible="0">
   <object id="3" name="Isolated man" type="spawn" x="96" y="96" width="128" height="64">
    <properties>
     <property name="spawngroup" value="isolated_man"/>
@@ -225,5 +225,5 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="7" name="Keys"/>
+ <objectgroup id="7" name="Keys" visible="0"/>
 </map>

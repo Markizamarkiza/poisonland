@@ -206,14 +206,14 @@
    eJxjYKANmC7OwHACik+Ko8oh87ejySGLr8Ahhw4ADT4GiA==
   </data>
  </layer>
- <layer name="Objects0" width="7" height="7">
-  <data encoding="base64" compression="zlib">
-   eJxjYCAONLIRqXAAAABTAgCI
-  </data>
- </layer>
  <layer name="Objects" width="7" height="7">
   <data encoding="base64" compression="zlib">
    eJxjYGBgKGZiQAHaUL46kP7Kx8DQyAbBILY1mtrvggwMjMIQthlUjkmYAQOwCWGK4QMgM34IQtjJTBAMA5pIbJDbAaLiCCY=
+  </data>
+ </layer>
+ <layer name="Objects1" width="7" height="7">
+  <data encoding="base64" compression="zlib">
+   eJxjYBj6AAAAxAAB
   </data>
  </layer>
  <layer name="Above" width="7" height="7">
@@ -226,12 +226,12 @@
    eJxjYICAx2IMDIVsDFgBSA4X+IRHjl4AADC+A3I=
   </data>
  </layer>
- <layer name="Walkable" width="7" height="7">
+ <layer name="Walkable" width="7" height="7" visible="0">
   <data encoding="base64" compression="zlib">
    eJy7KMbAcBGIYeCiGCYmVQ4XoEQOHwYAO0kWkA==
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="west" type="mapchange" x="0" y="96" width="32" height="96">
    <properties>
     <property name="map" value="charwood_manor0"/>
@@ -245,7 +245,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="brightport_goblin1" type="spawn" x="64" y="64" width="96" height="64">
    <properties>
     <property name="spawngroup" value="poisonland_hobgoblin"/>
@@ -257,7 +257,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys">
+ <objectgroup name="Keys" visible="0">
   <object name="Object" type="key" x="64" y="32" width="64" height="32">
    <properties>
     <property name="phrase" value="poisonland_vault"/>
@@ -268,5 +268,15 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Replace"/>
+ <objectgroup name="Replace" visible="0">
+  <object name="vault" type="replace" x="64" y="32" width="64" height="32">
+   <properties>
+    <property name="Objects" value="Objects1"/>
+    <property name="requireId" value="poisonland_nondisplay"/>
+    <property name="requireNegation" value="false"/>
+    <property name="requireType" value="questProgress"/>
+    <property name="requireValue" value="99"/>
+   </properties>
+  </object>
+ </objectgroup>
 </map>
