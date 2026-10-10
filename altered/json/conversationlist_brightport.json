@@ -367,7 +367,7 @@
                 ]
             },
             {
-                "text":"Can you tell me again where I can find Eiden ?",
+                "text":"Can you tell me again where I can find Eiden?",
                 "nextPhraseID":"poisonland_frederich3",
                 "requires":[
                     {

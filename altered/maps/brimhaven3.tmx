@@ -195,7 +195,7 @@
  </layer>
  <layer id="3" name="Above" width="30" height="30">
   <data encoding="base64" compression="zlib">
-   eJxjYCANPBYjUQOVwGCx958w7e1kZWZgYORAFZMTwa/nM9CdduwQTAlQ5MAth+4mEPhE43gpZsXuJiU87iQVaDKh8m2A/GZW7GrxpUM2OcKYVKADdRu+cCbGXnLsphSQYi++fEUoz+GTP4oWt9jyFRMHdnn0PIcrT8L0f8YTR4TSML58J4hDTggqLiiOKo7s50eiuM0lBAjZCwLofka2Wwct7NHTMHK+243ExhUWyOGF7md0u8kBb3GEFaE8jw9ECjAwRAkQttsGye2V0LIHFF4f0eyGhTfMXlx+zgTamUWEvSDQAbWvkxXCRrcTBGDhjZynCYU3tvoCGRBbl4L8TEo5hivdwtyDry5lwpLGiPUzLnvx5W0YwFWfEWM3MebjAreILB+w2f2KCL02OMoDStoNU4BpdCqO+nkgAb7ynxi95YwQXMFImj5KwhJf3YEPUKM9jhxe9LSXHD/vpbBuGWhAbPoCAHR/Qbc=
+   eJxjYCANPBYjUQOVwGCx958w7e1kZWZgYORAFZMTwa/nM9CdduwQTAlQ5MAth+4mEPhE43gpZsXuJiU87iQVaDKh8m2A/GZW7GrxpUM2OcKYVKADdRu+cCbGXnLsphSQYi++fEUoz+GTP4oWt9jyFRMHdnn0PIcrT8L0f8YTR4TSML58J4hDTggqLiiOKo7s50eiuM0lBAjZCwLofka2Wwct7NHTMHK+243ExhUWyOGF7md0u8kBb3GEFaE8jw9ECjAwRAkQttsGye2V0LIHFF4f0eyGhTfMXlx+zgTamUWEvSDQAbWvkxXCRrcTBGDhjZynCYU3tvoCGRBbl4L8TEo5hivdwtyDry5lwpLGiPUzLnvx5W0YwFWfEWM3MebjAreILB+w2f2KCL02OMoDStoNU4BpdCqO+nkgAb7ynxi95YwQXMFImj5KwhJf3YEPUKM9jhxe9LSXHD/vpbBuIQfUSDIw1EpispEBchmKSw0IEJu+ABKcRkk=
   </data>
  </layer>
  <layer id="4" name="Objects_brother2_open_door" width="30" height="30" visible="0">

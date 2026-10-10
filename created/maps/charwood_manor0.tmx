@@ -248,7 +248,7 @@
   <object name="north3" type="mapchange" x="576" y="0" width="64" height="32">
    <properties>
     <property name="map" value="charwood_manor10"/>
-    <property name="place" value="north"/>
+    <property name="place" value="south"/>
    </properties>
   </object>
   <object name="east" type="mapchange" x="736" y="96" width="32" height="96">

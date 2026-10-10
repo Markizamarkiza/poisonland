@@ -215,7 +215,7 @@
    eJxjYMAOPovhkKAC+CtJO7NHweAAtEw/AwWEpRgYRKToYxcAfRsDhA==
   </data>
  </layer>
- <layer name="Walkable" width="23" height="10">
+ <layer name="Walkable" width="23" height="10" visible="0">
   <data encoding="base64" compression="zlib">
    eJy7KMbAcJEIDAPEqCUFIwNqm41sBy3Npof7h3r40Mp8WrqfEKClnwBVNrrK
   </data>
@@ -234,7 +234,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="brightport_elderdeer" type="spawn" x="352" y="64" width="32" height="32">
    <properties>
     <property name="spawngroup" value="brightport_elderdeer"/>

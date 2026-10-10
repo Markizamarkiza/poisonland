@@ -205,7 +205,7 @@
    eJy7J8nA8AeI/wKxpwIDgxcQUwPAzERng0C0FANDjBSCfw9J7iKQfQmJjw3MBuqdI4VfDSE3/CVgBy5z0N2LDSCHIyG15NhPSPyeJOluxqYGl/nE6IHRVhIMDO9wmNGrwMDQp0DYXYTSJTZ3gtylLYHdjcQAYvyODohJu9jMJyY9o4crITMJuZ9Y/6HbS4z9M4F+mQX1z2Uy3YDLXmLTPACRPlvs
   </data>
  </layer>
- <layer name="Walkable" width="31" height="10">
+ <layer name="Walkable" width="31" height="10" visible="0">
   <data encoding="base64" compression="zlib">
    eJytUskNADAIcoruv5Ib9WsMKrSa+PECWvyYOcgYqIb6G7kRClbEZDhUM+jOr040z/JjNbMc1LqqWfVct8PoZf+B9X7Fa/JKd3PC7Xh0+/ltVE/93nzBnDjk/gVKmXRo
   </data>
@@ -236,7 +236,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="brightport_squirrel1" type="spawn" x="64" y="64" width="352" height="192">
    <properties>
     <property name="quantity" value="2"/>

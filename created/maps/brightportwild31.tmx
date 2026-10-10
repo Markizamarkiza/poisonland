@@ -212,7 +212,7 @@
    eJxjYKAueCxGZQPJBP8lB9oFQxcAABNWAhI=
   </data>
  </layer>
- <layer name="Walkable" width="19" height="7">
+ <layer name="Walkable" width="19" height="7" visible="0">
   <data encoding="base64" compression="zlib">
    eJy7KMbAcBELxgZwqcGmH5856PrwiRNjDiF3kmIGIb/gkyekh5B9uOSJdTchPxFrBgBSKjRX
   </data>
@@ -254,7 +254,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="poisonland_normalbeast" type="spawn" x="128" y="64" width="384" height="64">
    <properties>
     <property name="quantity" value="2"/>

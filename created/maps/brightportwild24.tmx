@@ -212,7 +212,7 @@
    eJxjYBgFowA7uCc50C4YBaNgaII/IzDvAAAYuQIN
   </data>
  </layer>
- <layer name="Walkable" width="31" height="13">
+ <layer name="Walkable" width="31" height="13" visible="0">
   <data encoding="base64" compression="zlib">
    eJylklEKwCAMQ3cK738lb7SPMRjBJE9XEEbqeGnqHNey5nhO673ferS3uuvK9VUnbOr/20szNu6O/1bKpHMlfmK1uzQHl6HTEkN19Zc8pB05bsvEaZTb3nDzRfOnOTdtd04yS8uA7GznH/KmCO9PDnS/zvMJt2WX6oR1A1ssy+8=
   </data>
@@ -277,7 +277,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="poisonland_tree2" type="spawn" x="64" y="96" width="64" height="224">
    <properties>
     <property name="quantity" value="2"/>

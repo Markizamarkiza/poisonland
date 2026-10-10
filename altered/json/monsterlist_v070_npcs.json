@@ -10,5 +10,18 @@
         "name":"Kantya",
         "iconID":"monsters_ld1:14",
         "phraseID":"kantya"
+    },
+    {
+        "id":"charwd_guard",
+        "name":"Guard",
+        "iconID":"monsters_ld1:114",
+        "unique":1,
+        "phraseID":"charwd_guard"
+    },
+    {
+        "id":"lethenlor",
+        "name":"Lethenlor",
+        "iconID":"monsters_tometik6:16",
+        "phraseID":"lethenlor0"
     }
 ]

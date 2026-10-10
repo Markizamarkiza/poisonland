@@ -220,9 +220,9 @@
    eJxjYEAFj8UYsAJkcXQ1n8WI03dRElPuL5oYCPyRxC5OSG4gAbI/P+MIC2xqiWFjE/uERS22eLgsiaoWGcDEscXDYyxxhQzwxTmyenQ1j/HoQzYT3c3I+tDTAEgcXT1IHmYeTC2PFAMDrxRuNyMDXGE21AEAScszqQ==
   </data>
  </layer>
- <layer id="6" name="Walkable" width="14" height="18" visible="0">
+ <layer id="6" name="Walkable" width="14" height="18">
   <data encoding="base64" compression="zlib">
-   eJy7KMbAcBEJw8BFMUyMS5wW+pABOXpxqUEH+MSJBbjcR4z/ycXE2o3Pz6TYQaw/0dUR0octzEkJM1xxRaq/8OkhxlxSAClxgyxGbJjgwwBm5JpO
+   eJy7KMbAcBEJw8BFMUyMS5wW+pABOXpxqUEH+OwjFuByHzH+JxcTazc+P5NiB7H+RFdHSB+6u0ixD109sX4k1Z3EmEsKICVukMWIDRN8GADT+Zwc
   </data>
  </layer>
  <objectgroup id="7" name="Mapevents" visible="0">

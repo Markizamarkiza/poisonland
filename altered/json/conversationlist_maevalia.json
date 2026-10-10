@@ -1,7 +1,7 @@
 [
     {
         "id":"maevalia2",
-        "message":"For your sake, I urge you to leave. While we need all the help we can get, we can't take responsibility for the dangers that has befell our hometown of Charwood.",
+        "message":"For your sake, I urge you to leave. While we need all the help we can get, we can't take responsibility for the dangers that has befell our settlement of Charwood.",
         "replies":[
             {
                 "text":"What has happened here?",
@@ -41,7 +41,7 @@
     },
     {
         "id":"maevalia8",
-        "message":"We ran down the hills, leaving behind our hometown of Charwood. Some of us made it here to our hunting lodge.",
+        "message":"We ran down the hills, leaving behind our homes in Charwood. Some of us made it here to our hunting lodge.",
         "replies":[
             {
                 "text":"N",

@@ -214,7 +214,7 @@
    eJy7KMbAcHEUo2B0ABNDlqel3bjcge4mUs0jxlx083G5h1A44DKTXIBuLiF7CbmDEjeSEnekhjcxaREZAwD7Ior3
   </data>
  </layer>
- <objectgroup name="Mapevents" visible="0">
+ <objectgroup name="Mapevents">
   <object name="south" type="mapchange" x="416" y="224" width="64" height="32">
    <properties>
     <property name="map" value="waytobrightport9"/>
@@ -238,7 +238,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="brightport_squirrel1" type="spawn" x="512" y="96" width="288" height="128">
    <properties>
     <property name="spawngroup" value="brightport_squirrel2"/>
@@ -268,6 +268,7 @@
   </object>
   <object name="wild_berry1" type="spawn" x="608" y="128" width="224" height="128">
    <properties>
+    <property name="active" value="false"/>
     <property name="quantity" value="2"/>
     <property name="spawngroup" value="wild_berry3"/>
    </properties>

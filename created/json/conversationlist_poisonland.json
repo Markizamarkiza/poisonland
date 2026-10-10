@@ -149,7 +149,7 @@
     },
     {
         "id":"brv_playing_children_exit",
-        "message":"The old place got too crowded and we got told to move somewhere else."
+        "message":"The old place got too crowded and we were told to move somewhere else."
     },
     {
         "id":"poisonland_bagame",
@@ -235,10 +235,10 @@
     },
     {
         "id":"poisonland_eckhart1",
-        "message":"Ah! You gave me a fright. I thought I was hallucinating. I didn't think I'd see another soul again.\"",
+        "message":"Ah! You gave me a fright. I thought I was hallucinating. I didn't think I'd see another soul again.",
         "replies":[
             {
-                "text":"The Doughe was worried you had already perished. Good thing you found this safe spot.",
+                "text":"Eckhart, right? The Doughe was worried you had already perished and sent me to look for you. My name is $playername.",
                 "nextPhraseID":"poisonland_eckhart2"
             }
         ],
@@ -252,7 +252,7 @@
     },
     {
         "id":"poisonland_eckhart2",
-        "message":"I applied a special reagent at the entrance that kept the monsters away, but I used it all up. I'm glad the Doughe sent you. I was about to run out of supplies.",
+        "message":"I took refuge in this cave and applied a special reagent at the entrance to keep the monsters away. I've used it all up, and I was about to run out of supplies too. I'm glad the Doughe sent you!",
         "replies":[
             {
                 "text":"How come you didn\u2019t just leave and stayed stuck here for so long?",
@@ -2254,7 +2254,7 @@
     },
     {
         "id":"poisonland_isolatedman",
-        "message":"And what are you trying to achieve by coming here and bothering me?",
+        "message":"So what? What are you trying to achieve by coming here and bothering me!",
         "replies":[
             {
                 "text":"I just don't like the feeling of being lied to by that Feygard professor. I want to know what really happened.",
@@ -2322,7 +2322,7 @@
     },
     {
         "id":"poisonland_isolatedman3",
-        "message":"To solve you say...?",
+        "message":"To solve... you say?",
         "replies":[
             {
                 "text":"N",
@@ -2372,7 +2372,7 @@
     },
     {
         "id":"poisonland_isolatedman4",
-        "message":"The last time I was in Brightport, I heard rumors of some commotion in my hometown of Charwood. They said a young adventurer descended into the mines and slew a vile creature called 'Thukuzun.'",
+        "message":"The last time I was in Brightport, I heard rumors of some commotion in my former home of Charwood. They said a young adventurer descended into the mines and slew a vile creature called 'Thukuzun'.",
         "replies":[
             {
                 "text":"N",
@@ -2389,7 +2389,7 @@
     },
     {
         "id":"poisonland_isolatedman5",
-        "message":"The last time I was in Brightport, I heard rumors of some commotion in my hometown of Charwood. Creatures called goblins emerged from the mines one day and overran the area. Some people did not manage to flee in time and were captured, but a brave young adventurer saved them.",
+        "message":"The last time I was in Brightport, I heard rumors of some commotion in my former home of Charwood. Creatures called goblins emerged from the mines one day and overran the area. Some people did not manage to flee in time and were captured, but a brave young adventurer saved them.",
         "replies":[
             {
                 "text":"N",
@@ -2441,7 +2441,7 @@
     },
     {
         "id":"poisonland_isolatedman9",
-        "message":"In search of your brother? Hah, You really think that I'd believe that...?",
+        "message":"In search of your brother? Hah, You really think that I'd believe that...",
         "replies":[
             {
                 "text":"N",
@@ -2599,7 +2599,7 @@
     },
     {
         "id":"poisonland_isolatedman10",
-        "message":"Travelling...? I'm starting to feel crazy believing the words of a child like you. Even so, that look in your eyes is convincing me you're not here to joke around...",
+        "message":"Travelling you say.. I'm starting to feel crazy believing the words of a child like you. Even so, that look in your eyes is convincing me you're not here to joke around.",
         "replies":[
             {
                 "text":"N",
@@ -2746,7 +2746,7 @@
     },
     {
         "id":"poisonland_brimhavenguard1",
-        "message":"You haven't left with you friends?",
+        "message":"You haven't left with your friends?",
         "replies":[
             {
                 "text":"They're not my friends. I don't even know their names.",
@@ -2785,7 +2785,7 @@
     },
     {
         "id":"poisonland_brimhavenguard2",
-        "message":"I'd still advise you to turn back, this way you're leaving Brimhaven and further in is a dead end.",
+        "message":"I'd still advise you to turn back, going this way leads out of Brimhaven, and further in is just a dead end.",
         "replies":[
             {
                 "text":"Why are you guarding a dead end then?",
@@ -2820,8 +2820,8 @@
     },
     {
         "id":"poisonland_isolatedman14",
-        "message":"Ah, that hit a spot. Thank you, kid. I should introduce myself first. My name is Heiter.",
-        "switchToNPC":"poisonland_heiter",
+        "message":"Ah, that hit the spot. Thank you, kid. I should introduce myself first. My name is Heiter.",
+        "switchToNPC":"isolated_man",
         "replies":[
             {
                 "text":"N",
@@ -2849,7 +2849,7 @@
     },
     {
         "id":"poisonland_heiter1",
-        "message":"I suppose I shall start from the very beginning. I was born in Charwood. We were three brothers in our family. My father was a miner, like many in Charwood, but none of us wanted that kind of life for ourselves.",
+        "message":"I suppose I shall start from the very beginning. I grew up in Charwood. We were three brothers in our family. My father was a miner, like many in Charwood, but none of us wanted that kind of life for ourselves.",
         "replies":[
             {
                 "text":"N",
@@ -2998,7 +2998,7 @@
     },
     {
         "id":"poisonland_heiter4",
-        "message":"As you might have heard at the academy, those rich folk who held all the influence in our town quickly switched sides when Feygard was at our doorstep. So did my patron. And so did Heinkel's.",
+        "message":"As you might have heard at the academy, those rich folk who held all the influence in our town quickly switched sides when Feygard was at our doorstep. So did my patron, and so did Heinkel's.",
         "replies":[
             {
                 "text":"N",
@@ -3389,7 +3389,7 @@
     },
     {
         "id":"poisonland_eidenstart",
-        "message":"Why did you sit next to me? We're not friends. [The boy talks to himself.] Why is Agnese being late...",
+        "message":"Why did you sit next to me? We're not friends. [The boy talks to himself.] Why is Agnese late...",
         "switchToNPC":"brightportstudent6",
         "replies":[
             {
@@ -3865,12 +3865,12 @@
     },
     {
         "id":"poisonland_lecture5",
-        "message":"As the forces of Feygard approached the crucial crossroads, a second army was dispatched south from Thalgard to secure the flank of the main force. The town of Brimhaven stood at this important position. The Nor City garrison had not been greatly diminished by the years of skirmishing, so the fighting was expected to be fierce. As these heavy thoughts loomed over the marching soldiers, a missive from the wealthy families of Brimhaven arrived. The letter reads as follow.",
+        "message":"As the forces of Feygard approached the crucial crossroads, a second army was dispatched south from Thalgard to secure the flank of the main force. The town of Brimhaven stood at this important position. The Nor City garrison had not been greatly diminished by the years of skirmishing, so the fighting was expected to be fierce. As these heavy thoughts loomed over the marching soldiers, a missive from the wealthy families of Brimhaven arrived. The letter reads as follows.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_lecture6"
+                "nextPhraseID":"poisonland_lecture6alt"
             }
         ]
     },
@@ -3910,7 +3910,7 @@
     },
     {
         "id":"poisonland_lecture6",
-        "message":"[The teacher begins reading from the book.]\n\n\"To the great and magnificent forces of the venerable city, these years of conflict have weighed heavily upon us. Our loyalty was drawn at the behest of those with a sword in hand, never by our own moral judgment. The people of Brimhaven have suffered greatly themselves, and the raids upon the village of Loneford, enabled by our forced allegiance to the East, have weighed heavily upon our minds...",
+        "message":"\"To the great and magnificent forces of the venerable city, these years of conflict have weighed heavily upon us. Our loyalty was drawn at the behest of those with a sword in hand, never by our own moral judgment. The people of Brimhaven have suffered greatly themselves, and the raids upon the village of Loneford, enabled by our forced allegiance to the East, have weighed heavily upon our minds...",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -3938,7 +3938,7 @@
     },
     {
         "id":"poisonland_lecture8",
-        "message":"Though their request was little more than a demand that Feygard hasten its advance and abandon its caution, it proved fortuitous. Once the tired and war-weary people of Brimhaven learned of this news, it inspired a fervor that only a wounded prey animal fighting for survival could muster. Rather than the fight they expected, a portion of the Nor City soldiers themselves renounced their allegiance to their commander. A man known to us only as Vergas, he fell in the Battle of Duleian and, as he was adopted rather than a trueborn Houdart, no knowledge of his life remains other than this.",
+        "message":"Though their request was little more than a demand that Feygard hasten its advance and abandon its caution, it proved fortuitous. Once the tired and war-weary people of Brimhaven learned of this news, it inspired a fervor that only a wounded prey animal fighting for survival could muster. Rather than the fight they expected, a portion of the Nor City soldiers themselves renounced their allegiance to their commander. A man known to us only as Vergas, he fell in the Battle of Duleian and, as he was adopted rather than a trueborn Houdart, no knowledge of his life remains other than the accounts of the battle.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4008,7 +4008,7 @@
     },
     {
         "id":"poisonland_lecture_aurelia3",
-        "message":"Having lost no lives and with the burden on their supply lines lessened, General Ahrensbach decided no respite would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport, and in turn, by securing the waterway infrastructure, Remgard would be able to support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
+        "message":"Having lost no lives and with the burden on their supply lines lessened, General Ahrensbach decided no respite would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport, in turn, by securing the waterway infrastructure, Remgard would be able to support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4172,7 +4172,7 @@
     },
     {
         "id":"poisonland_lecture13",
-        "message":"Though Brightport lies some distance from the river, no missive such as the one from Brimhaven arrived. And, as history proved, they were content in their fate. I quote from the memoirs of General Ahrensbach: \"It is my memory of that day, and the devils of the south that I recall...\"",
+        "message":"Though Brightport lies some distance from the river, no missive such as the one from Brimhaven arrived. As history proved, they were content in their fate. I quote from the memoirs of General Ahrensbach: \"It is my memory of that day, and the devils of the south that I recall...\"",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4278,7 +4278,7 @@
     },
     {
         "id":"poisonland_lecture18",
-        "message":"The Easterners summoned a horde of monsters to attack the Feygardians after they had barely recovered from the dirty tricks they were subjected to. It was a slaughter, not a battle. And to this day, none of the cultists responsible were held accountable for this crime! As unbelievable as it sounds, this is our history.",
+        "message":"The Easterners summoned a horde of monsters to attack the Feygardians after they had barely recovered from the dirty tricks they were subjected to. It was a slaughter, not a battle, and to this day, none of the cultists responsible were held accountable for this crime! As unbelievable as it sounds, this is our history.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4504,7 +4504,7 @@
     },
     {
         "id":"poisonland_lecture23",
-        "message":"Tch, you and your Nor city ilk have no manners... With this, today's lecture will end. Six years of fighting and Eight of venerable rule by our King Geomyr. Today marks the fourteenth year since the death of King Luthor and the end of the Era of Prosperity. Next time you will learn about the Battle of the Duleian, the Siege of Stoutford, and the signing of the Treaty of Fallhaven. You are free to go.",
+        "message":"Tch, you and your Nor City ilk have no manners... With this, today's lecture will end. Six years of fighting and Eight of venerable rule by our King Geomyr. Today marks the fourteenth year since the death of King Luthor and the end of the Era of Prosperity. Next time you will learn about the Battle of the Duleian, the Siege of Stoutford, and the signing of the Treaty of Fallhaven. You are free to go.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -16735,7 +16735,7 @@
     },
     {
         "id":"poisonland_goblinguard",
-        "message":"Human! Stay away, or else...!",
+        "message":"Human! Stay away, or else...",
         "replies":[
             {
                 "text":"More of you monsters? I'll put a quick end to you.",
@@ -16978,10 +16978,10 @@
     },
     {
         "id":"poisonland_beltran",
-        "message":"You murderer! You killed our benefactors!",
+        "message":"[The man has a ghastly expression on his face.]",
         "replies":[
             {
-                "text":"What are you talking about, I saved you!",
+                "text":"Hey, I saved you from those creatures. You're free to go!",
                 "nextPhraseID":"poisonland_beltran1"
             }
         ],
@@ -16995,7 +16995,7 @@
     },
     {
         "id":"poisonland_beltran1",
-        "message":"My leg is broken. Those goblins were keeping us safe while I recovered, and you attacked them! Leave this place, you are less human than them."
+        "message":"You... You're a monster! You're inhuman! Get away from me!"
     },
     {
         "id":"poisonland_beltran2",
@@ -17046,7 +17046,7 @@
     },
     {
         "id":"poisonland_beltran0",
-        "message":"[The man looks at the blood on your hands and is petrified.]",
+        "message":"[The man looks at the blood stains on you and is petrified.]",
         "replies":[
             {
                 "text":"Humans here? You're safe now, I killed those monsters.",
@@ -17073,7 +17073,7 @@
     },
     {
         "id":"poisonland_beltran5",
-        "message":"Many others were similarly on alert, I didn't wait much and grabbed my son Tabeth and ran from those foul creatures. But in the darkness of night I stumbled down and hit a rock, injuring my leg badly.",
+        "message":"Many others were similarly on alert, I didn't wait much and grabbed my brother Tabeth and ran from those foul creatures. But in the darkness of night I stumbled down and hit a rock, injuring my leg badly.",
         "replies":[
             {
                 "text":"N",
@@ -17111,7 +17111,7 @@
     },
     {
         "id":"poisonland_beltran8",
-        "message":"More importantly, you must know what's happening in my hometown of Charwood. What are Morenavia and the others doing?",
+        "message":"More importantly, you must know what's happening in Charwood. What are Morenavia and the others doing?",
         "replies":[
             {
                 "text":"Morenavia and some others are dead. A scant few managed to flee down to the cabin at the foot of the hills.",
@@ -17154,7 +17154,7 @@
     },
     {
         "id":"poisonland_beltran10",
-        "message":"I see... The cabin is where I wanted to go when I ran away, but this injury didn't allow me to.",
+        "message":"I see. The cabin is where I wanted to go when I ran away, but this injury didn't allow me to.",
         "replies":[
             {
                 "text":"What happened with your leg?",
@@ -17218,6 +17218,12 @@
                 "text":"N",
                 "nextPhraseID":"poisonland_bridgebreak1",
                 "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":70,
+                        "negate":false
+                    },
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_goblinquest",
@@ -20061,6 +20067,171 @@
                 "rewardID":"brightport_goblin2",
                 "mapName":"charwood_oakburnmanor"
             },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2",
+                "mapName":"minerhouse0"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3",
+                "mapName":"minerhouse0"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_1",
+                "mapName":"minerhouse0"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1",
+                "mapName":"minerhouse1	"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2",
+                "mapName":"minerhouse1"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_1",
+                "mapName":"minerhouse1"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3",
+                "mapName":"minerhouse1"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2",
+                "mapName":"minerhouse2"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_1",
+                "mapName":"minerhouse2"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1",
+                "mapName":"minerhouse2"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1",
+                "mapName":"minerhouse3"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2",
+                "mapName":"minerhouse3"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_1",
+                "mapName":"minerhouse3"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_2",
+                "mapName":"minerhouse3"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"ccentip",
+                "mapName":"minerhouse4"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"ccentip_1",
+                "mapName":"minerhouse4"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"ccentip_2",
+                "mapName":"minerhouse4"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"ccentip_3",
+                "mapName":"minerhouse4"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"ccentip",
+                "mapName":"minerhouse5"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"ccentip_1",
+                "mapName":"minerhouse5"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"ccentip_2",
+                "mapName":"minerhouse5"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"ccentip_3",
+                "mapName":"minerhouse5"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3",
+                "mapName":"minerhouse6"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2",
+                "mapName":"minerhouse7"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_1",
+                "mapName":"minerhouse7"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3",
+                "mapName":"minerhouse8"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1",
+                "mapName":"minerhouse8"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2",
+                "mapName":"minerhouse8"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3_1",
+                "mapName":"minerhouse8"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1_1",
+                "mapName":"minerhouse8"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2",
+                "mapName":"minerhouse9"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1",
+                "mapName":"minerhouse9"
+            },
+			{
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_1",
+                "mapName":"minerhouse9"
+            },
             {
                 "rewardType":"spawnAll",
                 "rewardID":"hardshell_beetle1",
@@ -20366,10 +20537,10 @@
     },
     {
         "id":"poisonland_maevalia6",
-        "message":"Now we can move on and find some semblance of normalcy. Perhaps it's time to return to Charwood...",
+        "message":"We can move on and find some semblance of normalcy. The area above is too ruined to return to, but we can rest easy now.",
         "replies":[
             {
-                "text":"(A fourth quest would start here if approved)",
+                "text":"I wish you the best.",
                 "nextPhraseID":"X"
             }
         ]
@@ -20411,7 +20582,7 @@
     },
     {
         "id":"poisonland_bucket1",
-        "message":"You climb down the rope, at the bottom is a bucket. It seemingly hasn't been used in ages, as the water is covered in moss and algae. But you spot something glimmering at the bottom. A key.",
+        "message":"You climb down the rope. At the bottom is a bucket. It seemingly hasn't been used in ages, as the water is covered in moss and algae. But you spot something glimmering at the bottom. A key.",
         "replies":[
             {
                 "text":"[Stretch down and grab the key.]",
@@ -20920,7 +21091,7 @@
     },
     {
         "id":"poisonland_bucket2",
-        "message":"You hold onto the rope with one hand using all your might while reaching into the bucket with the other. You grab the key, half of it rusted, with the light glimmering off its untarnished spots.",
+        "message":"You hold onto the rope with one hand using all your might while reaching into the bucket with the other. You grab the partially rusted key, with the light glimmering off its untarnished spots.",
         "replies":[
             {
                 "text":"Time to climb back out.",
@@ -20943,5 +21114,16 @@
     {
         "id":"poisonland_bucket3",
         "message":"I've already taken the key from the bucket, there is nothing else there."
+    },
+    {
+        "id":"poisonland_lecture6alt",
+        "message":"The teacher begins reading from the book.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_lecture6"
+            }
+        ]
     }
 ]
