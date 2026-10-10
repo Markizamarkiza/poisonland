@@ -283,6 +283,12 @@
     <property name="spawngroup" value="guard_dog"/>
    </properties>
   </object>
+  <object id="13" name="isolated_man_spawn" type="spawn" x="672" y="384" width="32" height="32">
+   <properties>
+    <property name="active" value="false"/>
+    <property name="spawngroup" value="isolated_man"/>
+   </properties>
+  </object>
  </objectgroup>
  <objectgroup id="9" name="Keys" visible="0"/>
 </map>
