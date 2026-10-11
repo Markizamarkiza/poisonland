@@ -22,5 +22,15 @@
         "name":"Playing child",
         "iconID":"monsters_ld1:36",
         "phraseID":"poisonland_playing_children_selector"
+    },
+    {
+        "id":"brv_tavern_west_waitress",
+        "name":"Waitress",
+        "iconID":"monsters_ld1:162",
+        "unique":1,
+        "monsterClass":"humanoid",
+        "spawnGroup":"brv_tavern_west_waitress",
+        "phraseID":"brv_tavern_west_waitress_select",
+        "droplistID":"brv_tavern_west_waitress"
     }
 ]

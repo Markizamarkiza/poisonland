@@ -1,0 +1,11 @@
+[
+    {
+        "id":"kendelow",
+        "name":"Kendelow",
+        "iconID":"monsters_man1:0",
+        "monsterClass":"humanoid",
+        "spawnGroup":"kendelow",
+        "phraseID":"kendelow",
+        "droplistID":"shop_kendelow"
+    }
+]

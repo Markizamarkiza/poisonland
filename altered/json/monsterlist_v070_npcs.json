@@ -23,5 +23,12 @@
         "name":"Lethenlor",
         "iconID":"monsters_tometik6:16",
         "phraseID":"lethenlor0"
+    },
+    {
+        "id":"lowyna",
+        "name":"Lowyna",
+        "iconID":"monsters_rltiles1:94",
+        "phraseID":"lowyna",
+        "droplistID":"shop_lowyna"
     }
 ]

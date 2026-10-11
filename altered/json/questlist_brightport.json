@@ -65,6 +65,14 @@
                 "logText":"Counterfeit, a thieves guild member in the basement of the Brightport warehouse, gave me a copy of the library key. "
             },
             {
+                "progress":53,
+                "logText":"I met a girl named Aurelia in the library, where she had sneaked in to read in peace. She suspected I might be the thief, but we cleared up the misunderstanding."
+            },
+            {
+                "progress":54,
+                "logText":"I met Aurelia in the library, where she had sneaked in to read in peace. We agreed to turn a blind eye to each other's presence, and she told me the archive I'm looking for is in the back."
+            },
+            {
                 "progress":55,
                 "logText":"In the library's basement archive, I found a record of a baker named Bryma requesting to read the secret scroll, but she was denied. I should seek out her whereabouts."
             },

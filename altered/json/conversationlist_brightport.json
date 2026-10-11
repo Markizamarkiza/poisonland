@@ -350,6 +350,23 @@
         "message":"The one student whose name I don't remember. The one that didn't bolt out of the door. What is it?",
         "replies":[
             {
+                "text":"What's up with that girl sleeping at the back of the lecture room?",
+                "nextPhraseID":"poisonland_frederich4",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":105
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":10,
+                        "negate":true
+                    }
+                ]
+            },
+            {
                 "text":"Could you tell me what you know about the library theft?",
                 "nextPhraseID":"brightport_frederich",
                 "requires":[
@@ -875,11 +892,6 @@
                 "requires":[
                     {
                         "requireType":"questProgress",
-                        "requireID":"poisonland_bakeryquest",
-                        "value":11
-                    },
-                    {
-                        "requireType":"questProgress",
                         "requireID":"brightport_nondisplay",
                         "value":258,
                         "negate":true
@@ -887,8 +899,27 @@
                 ]
             },
             {
+                "text":"I've read this book already. The recipes inside will prove useful if I ever come across this chocolate thing.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"brightport_nondisplay",
+                        "value":258
+                    }
+                ]
+            },
+            {
                 "text":"Brightporters and their obsession with pastries. This isn't a clue.",
-                "nextPhraseID":"X"
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"Stanwickquest",
+                        "value":55,
+                        "negate":true
+                    }
+                ]
             }
         ]
     },
@@ -1344,5 +1375,29 @@
     {
         "id":"brightport_lectureroom",
         "message":"I was kicked out the lecture room, I can't go back in without the Headmaster's permission."
+    },
+    {
+        "id":"brightport_student_4_reply",
+        "message":"[Upon closer inspection, you notice the girl is fast asleep.]",
+        "replies":[
+            {
+                "text":"The lecture is over. I wonder if she's okay. I should check in with Frederich.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"brightport_nondisplay",
+                        "value":224
+                    }
+                ]
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":105
+            }
+        ]
     }
 ]

@@ -1,0 +1,10 @@
+[
+    {
+        "id":"foaming_flask_cook",
+        "name":"Foaming Flask cook",
+        "iconID":"monsters_men:0",
+        "monsterClass":"humanoid",
+        "spawnGroup":"ff_cook",
+        "phraseID":"ff_cook_1"
+    }
+]

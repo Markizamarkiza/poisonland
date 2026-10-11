@@ -192,7 +192,7 @@
     },
     {
         "id":"poisonland_dak",
-        "name":"Dak",
+        "name":"Dark",
         "iconID":"monsters_rltiles4:22",
         "unique":1,
         "faction":"poisonland_goblins",

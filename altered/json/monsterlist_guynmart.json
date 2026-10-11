@@ -1,0 +1,11 @@
+[
+    {
+        "id":"guynmart_cook",
+        "name":"Hofala",
+        "iconID":"monsters_ld1:18",
+        "unique":1,
+        "monsterClass":"humanoid",
+        "phraseID":"guynmart_cook_10",
+        "droplistID":"guynmart_drp_cook_shop"
+    }
+]

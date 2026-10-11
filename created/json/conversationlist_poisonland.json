@@ -3403,6 +3403,17 @@
         "replies":[
             {
                 "text":"N",
+                "nextPhraseID":"poisonland_aurelia",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"brightport_nondisplay",
+                        "value":224
+                    }
+                ]
+            },
+            {
+                "text":"N",
                 "nextPhraseID":"poisonland_aureliashh1",
                 "requires":[
                     {
@@ -4172,7 +4183,7 @@
     },
     {
         "id":"poisonland_lecture13",
-        "message":"Though Brightport lies some distance from the river, no missive such as the one from Brimhaven arrived. As history proved, they were content in their fate. I quote from the memoirs of General Ahrensbach: \"It is my memory of that day, and the devils of the south that I recall...\"",
+        "message":"Though Brightport lies some distance from the river, no missive such as the one from Brimhaven arrived. And, as history proved, they were content in their fate. I quote from the memoirs of General Ahrensbach: \"It is my memory of that day, and the devils of the south that I recall...\"",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4607,6 +4618,16 @@
                 "rewardType":"spawnAll",
                 "rewardID":"brightportstudent13",
                 "mapName":"brightport_bakery"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"brightportstudent8",
+                "mapName":"brightport_school4"
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":102
             }
         ]
     },
@@ -15491,7 +15512,8 @@
         "message":"He is very diligent and comes from a reputable family. He wouldn't behave that way. What could the Headmaster be worried about, making such hasty judgment?",
         "replies":[
             {
-                "text":"Interesting, thanks."
+                "text":"Interesting, thanks.",
+                "nextPhraseID":"X"
             }
         ],
         "rewards":[
@@ -16802,7 +16824,7 @@
     {
         "id":"poisonland_goblinguard1",
         "message":"Haha, funny human. You speak a lot but do nothing.",
-        "switchToNPC":"poisonland_goblinguard",
+        "switchToNPC":"poisoland_goblinguard",
         "replies":[
             {
                 "text":"You'll pay for what you did to Charwood!",
@@ -16882,7 +16904,7 @@
     },
     {
         "id":"poisonland_goblinguard2",
-        "message":"Eh, really? Boss Dak might find you interesting, head inside.",
+        "message":"Eh, really? Boss Dark might find you interesting, head inside.",
         "replies":[
             {
                 "text":"N",
@@ -16995,7 +17017,13 @@
     },
     {
         "id":"poisonland_beltran1",
-        "message":"You... You're a monster! You're inhuman! Get away from me!"
+        "message":"You... You're a monster! You're inhuman! Get away from me!",
+        "replies":[
+            {
+                "text":"Right after I saved you from becoming today's meal. Your mind must not be in the right place.",
+                "nextPhraseID":"X"
+            }
+        ]
     },
     {
         "id":"poisonland_beltran2",
@@ -17026,7 +17054,7 @@
                 "nextPhraseID":"poisonland_oublig5"
             },
             {
-                "text":"I don't know what a \"dingus\" is, but your friend Dak asked for one.",
+                "text":"I don't know what a \"dingus\" is, but your friend asked for one.",
                 "nextPhraseID":"poisonland_oublig1",
                 "requires":[
                     {
@@ -17093,7 +17121,7 @@
     },
     {
         "id":"poisonland_beltran7",
-        "message":"I was startled when the goblins you see here approached us, but they were friendly and helped me move. Dak and his group are not the same as those foul creatures. They wanted no part in that terror in Charwood and fled from their clan.",
+        "message":"I was startled when the goblins you see here approached us, but they were friendly and helped me move. Dark and his group are not the same as those foul creatures. They wanted no part in that terror in Charwood and fled from the rest.",
         "replies":[
             {
                 "text":"I see, I was right to give them courtesy then.",
@@ -17178,7 +17206,7 @@
     },
     {
         "id":"poisonland_beltran12",
-        "message":"Yes with their help I'll recover until I can walk again. The moment I can I'll go to the cabin to help the others moving forward."
+        "message":"Yes. With their help I'll recover until I can walk again. The moment I can I'll go to the cabin to help the others moving forward."
     },
     {
         "id":"poisonland_beltran13",
@@ -18734,7 +18762,7 @@
     },
     {
         "id":"poisonland_goblin4",
-        "message":"Speak with Dak if you wanna hear our grudges, hehe 'Grudges' funny word."
+        "message":"Speak with Dark if you wanna hear our grudges. Hehe 'Grudges' funny word."
     },
     {
         "id":"poisonland_dak_selector",
@@ -18825,7 +18853,7 @@
     },
     {
         "id":"poisonland_dak2",
-        "message":"Mmm, that's the stuff, I'm feeling all better. Now, what brings you before the great Dak, he who grasped the chains and broke the shackles!",
+        "message":"Mmm, that's the stuff, I'm feeling all better. Now, what brings you before the great Dark, he who grasped the chains and broke the shackles!",
         "replies":[
             {
                 "text":"I just stumbled upon this place and decided not to slaughter you like I did those pests in Charwood.",
@@ -18879,7 +18907,7 @@
     },
     {
         "id":"poisonland_oublig2",
-        "message":"I heard Dak's shouts all the way here. If you're going to face Dartax, you have to know they have traps set on the way there. Watch out for the cracks on the bridge.",
+        "message":"I heard Dark's shouts all the way here. If you're going to face Dartax, you have to know they have traps set on the way there. Watch out for the cracks on the bridge.",
         "replies":[
             {
                 "text":"Thanks, good to know.",
@@ -18911,7 +18939,7 @@
     },
     {
         "id":"poisonland_oublig4",
-        "message":"Dak, pain in my behind. I eat shrooms, he eats shrooms. I make jokes, he makes jokes. I grow shrooms, he does not know how. Great success!"
+        "message":"Dark, pain in my behind. I eat shrooms, he eats shrooms. I make jokes, he makes jokes. I grow shrooms, he does not know how. Great success!"
     },
     {
         "id":"poisonland_fungusachievement",
@@ -19013,7 +19041,7 @@
     },
     {
         "id":"poisonland_dak3",
-        "message":"What brings you before the great Dak, he who grasped the chains and broke the shackles!",
+        "message":"What brings you before the great Dark, he who grasped the chains and broke the shackles!",
         "replies":[
             {
                 "text":"I just stumbled upon this place and decided not to slaughter you like I did those pests in Charwood.",
@@ -19067,7 +19095,7 @@
     },
     {
         "id":"poisonland_dak4",
-        "message":"It's you again who stands before the mighty Dak!",
+        "message":"It's you again who stands before the mighty Dark!",
         "replies":[
             {
                 "text":"N",
@@ -19227,7 +19255,7 @@
     },
     {
         "id":"poisonland_dak13",
-        "message":"The shaman's name was Dartax. He and those who followed him came back as hobgoblins, following a \"master.\" Along with their return came the dragon. With its breath, it turned our home into a sea of magma, and fire spirits rose. This master's name was Thukuzun.",
+        "message":"The shaman's name was Dartax. He and those who followed him came back as hobgoblins, following a draconic \"master\" Along with their return came the dragon. With its breath, it turned our home into a sea of magma, and fire spirits rose. This master's name was Thukuzun.",
         "replies":[
             {
                 "text":"N",
@@ -20067,167 +20095,167 @@
                 "rewardID":"brightport_goblin2",
                 "mapName":"charwood_oakburnmanor"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg2",
                 "mapName":"minerhouse0"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg3",
                 "mapName":"minerhouse0"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg2_1",
                 "mapName":"minerhouse0"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg1",
-                "mapName":"minerhouse1	"
+                "mapName":"minerhouse1\t"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg2",
                 "mapName":"minerhouse1"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg2_1",
                 "mapName":"minerhouse1"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg3",
                 "mapName":"minerhouse1"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg2",
                 "mapName":"minerhouse2"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg2_1",
                 "mapName":"minerhouse2"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg1",
                 "mapName":"minerhouse2"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg1",
                 "mapName":"minerhouse3"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg2",
                 "mapName":"minerhouse3"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg2_1",
                 "mapName":"minerhouse3"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg2_2",
                 "mapName":"minerhouse3"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"ccentip",
                 "mapName":"minerhouse4"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"ccentip_1",
                 "mapName":"minerhouse4"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"ccentip_2",
                 "mapName":"minerhouse4"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"ccentip_3",
                 "mapName":"minerhouse4"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"ccentip",
                 "mapName":"minerhouse5"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"ccentip_1",
                 "mapName":"minerhouse5"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"ccentip_2",
                 "mapName":"minerhouse5"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"ccentip_3",
                 "mapName":"minerhouse5"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg3",
                 "mapName":"minerhouse6"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg2",
                 "mapName":"minerhouse7"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg2_1",
                 "mapName":"minerhouse7"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg3",
                 "mapName":"minerhouse8"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg1",
                 "mapName":"minerhouse8"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg2",
                 "mapName":"minerhouse8"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg3_1",
                 "mapName":"minerhouse8"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg1_1",
                 "mapName":"minerhouse8"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg2",
                 "mapName":"minerhouse9"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg1",
                 "mapName":"minerhouse9"
             },
-			{
+            {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg2_1",
                 "mapName":"minerhouse9"
@@ -20370,49 +20398,6 @@
         ]
     },
     {
-        "id":"poisonland_deleteme",
-        "message":"Boo hoo I can teleport you!",
-        "replies":[
-            {
-                "text":"OK lets do it.",
-                "nextPhraseID":"poisonland_deleteme1"
-            }
-        ]
-    },
-    {
-        "id":"poisonland_deleteme1",
-        "message":"Did it work? (If you reply yes the game should crash)",
-        "switchToNPC":"none",
-        "replies":[
-            {
-                "text":"Yes.",
-                "nextPhraseID":"poisonland_deleteme2"
-            }
-        ],
-        "rewards":[
-            {
-                "rewardType":"mapchange",
-                "rewardID":"south",
-                "mapName":"waytobrightport22"
-            }
-        ]
-    },
-    {
-        "id":"poisonland_deleteme2",
-        "message":"it worked!",
-        "switchToNPC":"poisonland_deleteme1"
-    },
-    {
-        "id":"poisonland_deleteme3",
-        "message":"I can teleport you!",
-        "replies":[
-            {
-                "text":"OK.",
-                "nextPhraseID":"poisonland_deleteme4"
-            }
-        ]
-    },
-    {
         "id":"poisonland_deleteme4",
         "message":"Did it work? (If you reply yes the game should crash)",
         "replies":[
@@ -20428,11 +20413,6 @@
                 "mapName":"waytobrightport23"
             }
         ]
-    },
-    {
-        "id":"poisonland_deleteme5",
-        "message":"It worked",
-        "switchToNPC":"poisonland_deleteme"
     },
     {
         "id":"poisonland_bridgebreak6",
@@ -20887,7 +20867,7 @@
     },
     {
         "id":"poisonland_dak25",
-        "message":"Take these enchanted shackles. Now, of course, your silly mind must be thinking, \"What do I need them for?!\" Heh. Watch this. No one would willingly wear shackles, but you can put them on one arm and swing them like this. [Dak spins the chain in the air.] And then like this. [He throws the spinning end toward Retep and the chains spin around him.] See? You can bind any opponent's body or arms. How do you think we managed to escape?",
+        "message":"Take these enchanted shackles. Now, of course, your silly mind must be thinking, \"What do I need them for?!\" Heh. Watch this. No one would willingly wear shackles, but you can put them on one arm and swing them like this. [Dark spins the chain in the air.] And then like this. [He throws the spinning end toward Retep and the chains spin around him.] See? You can bind any opponent's body or arms. How do you think we managed to escape?",
         "replies":[
             {
                 "text":"Umm, usefulness aside, I'd rather not receive such a morbid item.",
@@ -20918,7 +20898,7 @@
     },
     {
         "id":"poisonland_dak27",
-        "message":"I'm glad you see their value. Quite resourceful! We actually wouldn't have anything else to reward you with if you refused this trash.",
+        "message":"I'm glad you see their value. Quite resourceful! We actually wouldn't have had anything else to reward you with if you refused this trash.",
         "replies":[
             {
                 "text":"Nice to know?",
@@ -21123,6 +21103,431 @@
             {
                 "text":"N",
                 "nextPhraseID":"poisonland_lecture6"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_archive",
+        "message":"I can't enter the archive without speaking to Aurelia first. It would look suspicious."
+    },
+    {
+        "id":"poisonland_aurelia",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_aurelia_during_norest",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"Stanwickquest",
+                        "value":96,
+                        "negate":false
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_aurelia_after_norest",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"Stanwickquest",
+                        "value":96,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_removeaurelia",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_removeaurelia1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"Stanwickquest",
+                        "value":96
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_removeaurelia1",
+        "rewards":[
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":102
+            }
+        ]
+    },
+    {
+        "id":"poisonland_aurelia_after_norest",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_aurelia1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":103
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":27
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_aurelia2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":103
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_aurelia_after_norest1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":27
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_aurelia_after_norest2"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_aurelia_during_norest",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_aurelia3",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":27
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":103
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_aurelia4",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":103
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_aurelia_during_norest1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":27
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_aurelia_during_norest2"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_aurelia_after_norest1",
+        "message":"Fancy seeing you here, $playername. The library is under lockdown. You're not supposed to be here.",
+        "replies":[
+            {
+                "text":"I doubt you have permission to be here either.",
+                "nextPhraseID":"poisonland_aurelia_after_norest1_1"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_aurelia_after_norest2",
+        "message":"The library is under lockdown. You're not supposed to be here... unless you're that heinous criminal trying to cover your tracks?",
+        "replies":[
+            {
+                "text":"I doubt you have permission to be here either.",
+                "nextPhraseID":"poisonland_aurelia_after_norest2_1"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_aurelia_during_norest1",
+        "message":"Nice to see you, friend! Would you join me for some reading time now that the library is open? Word is that you played a part in recovering the stolen scroll. That's amazing!",
+        "replies":[
+            {
+                "text":"Thanks for the offer but I'll pass on that.",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"Hmm, maybe there's some books in the archive that could interest me.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_aurelia_during_norest2",
+        "message":"Hello there! It's nice to have the library open again now that the incident has been resolved, isn't it?",
+        "replies":[
+            {
+                "text":"Sure is.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_aurelia_after_norest1_1",
+        "message":"That's why I propose we both pretend this conversation never happened and you get back to whatever you were doing.",
+        "replies":[
+            {
+                "text":"Hold your horses, might you be the culprit?",
+                "nextPhraseID":"poisonland_aurelia_after_norest1_2"
+            },
+            {
+                "text":"Sounds good to me.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":102
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":103
+            }
+        ]
+    },
+    {
+        "id":"poisonland_aurelia_after_norest1_2",
+        "message":"You should put that suspicion to rest immediately. I'm only here to study in peace!",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_aurelia_after_norest1_3"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":104
+            }
+        ]
+    },
+    {
+        "id":"poisonland_aurelia_after_norest1_3",
+        "message":"That's why I had to use this spare key, I suppose. I don't know anything about the theft, and I wouldn't dare enter the archive. If that's where you're headed, it's in the back.",
+        "replies":[
+            {
+                "text":"Then the matter is settled.",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"We'll see what I find there.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"Stanwickquest",
+                "value":54,
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"Stanwickquest",
+                        "value":53,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_aurelia_after_norest2_1",
+        "message":"Oh! Hehe, right... but that doesn't mean I will overlook a petty thief!",
+        "replies":[
+            {
+                "text":"Calm down. I'm helping with the investigation in my friend Stanwick's stead.",
+                "nextPhraseID":"poisonland_aurelia_after_norest2_2"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_aurelia_after_norest2_2",
+        "message":"Stanwick? Hmm, he's one of the better ones of his ilk. I might even admit that our shared passion for study makes us friends. Very well, I won't snitch on you.",
+        "replies":[
+            {
+                "text":"Hold on, you haven't answered my question about who allowed you in. Who's to say you aren't the culprit?",
+                "nextPhraseID":"poisonland_aurelia_after_norest1_2"
+            },
+            {
+                "text":"Sounds good to me.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":102
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":103
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"Stanwickquest",
+                "value":53
+            }
+        ]
+    },
+    {
+        "id":"poisonland_aurelia1",
+        "message":"I'll turn a blind eye to your presence as long as you do the same with mine.",
+        "replies":[
+            {
+                "text":"Hold your horses, might you be the culprit?",
+                "nextPhraseID":"poisonland_aurelia_after_norest1_2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":104,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Sounds good to me.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_aurelia2",
+        "message":"I'll keep your presence here a secret, as long as you're helping Stanwick.",
+        "replies":[
+            {
+                "text":"You haven't answered my question about who allowed you in. Who's to say you aren't the culprit?",
+                "nextPhraseID":"poisonland_aurelia_after_norest1_2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":104,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Sounds good to me.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_aurelia3",
+        "message":"Hi, $playername! It's nice to have the library open again. That's my friend for you!",
+        "replies":[
+            {
+                "text":"Thanks, I guess we're friends.",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"Move aside you're blocking the space.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_aurelia4",
+        "message":"It's you again! I was right to trust you and Stanwick. Feels a little silly now, considering our previous interaction.",
+        "replies":[
+            {
+                "text":"It's OK. All's well that ends well.",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"Move aside you're blocking the space.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_frederich4",
+        "message":"That's Evelina, the daughter of a good friend of mine. She is an earnest and diligent student, the likes of which those other dimwits could never be.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_frederich5"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_frederich5",
+        "message":"She often lends a hand with my lectures. In fact, she helped compile some of the material for today's lecture.",
+        "replies":[
+            {
+                "text":"She doesn't seem okay.",
+                "nextPhraseID":"poisonland_frederich6"
+            },
+            {
+                "text":"I was wondering why you'd allow her to sleep in the back.",
+                "nextPhraseID":"poisonland_frederich7"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_egg",
+                "value":5
+            }
+        ]
+    },
+    {
+        "id":"poisonland_frederich6"
+    },
+    {
+        "id":"poisonland_frederich7",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_frederich6"
             }
         ]
     }

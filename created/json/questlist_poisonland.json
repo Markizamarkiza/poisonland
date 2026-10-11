@@ -535,6 +535,22 @@
             {
                 "progress":101,
                 "logText":"bucket key taken"
+            },
+            {
+                "progress":102,
+                "logText":"NOT talked with aurelia to open archive."
+            },
+            {
+                "progress":103,
+                "logText":"Talked with aurelia to open archive."
+            },
+            {
+                "progress":104,
+                "logText":"Aurelia retorting"
+            },
+            {
+                "progress":105,
+                "logText":"checked on evelina"
             }
         ]
     },
@@ -677,19 +693,19 @@
             },
             {
                 "progress":30,
-                "logText":"Deeper within the cave I encountered Dak and his group. One of them had pulled me from the water while I was unconscious."
+                "logText":"Deeper within the cave I encountered Dark and his group. One of them had pulled me from the water while I was unconscious."
             },
             {
                 "progress":32,
-                "logText":"A goblin named Dak ordered me to get something called a \"dingus\" from another goblin called Oublig. Quite rudely even."
+                "logText":"A goblin named Dark ordered me to get something called a \"dingus\" from another goblin called Oublig. Quite rudely even."
             },
             {
                 "progress":31,
-                "logText":"I brought Dak a dingus shroom from Oublig, he seems to speak fine now."
+                "logText":"I brought Dark a dingus shroom from Oublig, he seems to speak fine now."
             },
             {
                 "progress":35,
-                "logText":"Speaking to Dak I learnt that the goblins terrorizing the settlement of Charwood once lived peacefully in the caves before Thukuzun, a dragon, gave his powers to a group of shamans who used them to control the rest and force them to serve Thukuzun."
+                "logText":"Speaking to Dark I learnt that the goblins terrorizing the settlement of Charwood once lived peacefully in the caves before Thukuzun, a dragon, gave his powers to a group of shamans who used them to control the rest and force them to serve Thukuzun."
             },
             {
                 "progress":40,
@@ -1125,6 +1141,83 @@
             {
                 "progress":100,
                 "logText":"teaching pie"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_egg",
+        "name":"Egg soup for Egg-velina",
+        "showInLog":1,
+        "stages":[
+            {
+                "progress":5,
+                "logText":"I asked Frederich about Evelina, the sleepy girl in class. He described her as diligent and earnest, saying she often helps him plan his lectures."
+            },
+            {
+                "progress":10,
+                "logText":"Frederich expressed his sympathy and said he wished to repay her effort. He told me of a recipe he had in Brimhaven that helps with sleep deprivation. I should visit the establishment there and get her a bowl of duck egg soup."
+            },
+            {
+                "progress":15,
+                "logText":"The waitress in Brimhaven said they hadn't served egg soup in years, but if I found a competent cook, I could buy some duck eggs and have them prepare it."
+            },
+            {
+                "progress":20,
+                "logText":"Both Nimael and Gison wouldn't cook me egg soup, so as not to affect the flavor stained into their utensils."
+            },
+            {
+                "progress":25,
+                "logText":"Lowyna agreed to \"brew me a pot\" of egg soup. Quite an ominous way of putting it."
+            },
+            {
+                "progress":30,
+                "logText":"Hofala, the cook from Guynmart, agreed to make a pot of egg soup."
+            },
+            {
+                "progress":34,
+                "logText":"Hofala, the cook from Guynmart, refused to make a pot of egg soup, saying he was too busy."
+            },
+            {
+                "progress":35,
+                "logText":"Milena was too preoccupied with her deer soup to make egg soup."
+            },
+            {
+                "progress":40,
+                "logText":"Kendelow in Remgard agreed to make a pot of egg soup."
+            },
+            {
+                "progress":45,
+                "logText":"The cook at the Foaming Flask agreed to make a pot of egg soup on the condition that I try a sip of anklebiter soup."
+            },
+            {
+                "progress":50,
+                "logText":"I tried the anklebiter soup and the contents of my stomach came back up. I think I might have food poisoning!"
+            },
+            {
+                "progress":55,
+                "logText":"I got the duck egg soup. Hopefully, there was no secret ingredient missing in the recipe I heard about."
+            },
+            {
+                "progress":60,
+                "logText":"I got the duck egg soup. Hopefully, there was no secret ingredient missing in the recipe I heard about. And hopefully Lowyna didn't take any liberties..."
+            },
+            {
+                "progress":65,
+                "logText":"I gave the egg soup to Evelina. She briefly awoke, gulped it down, then fell back asleep comfortably."
+            },
+            {
+                "progress":70,
+                "logText":"I gave the egg soup to Evelina. She briefly awoke and gulped down half of it before stopping. The color drained from her face, and she collapsed face-first onto the table."
+            },
+            {
+                "progress":75,
+                "logText":"Frederich thanked me for helping his student and praised my diligence.",
+                "finishesQuest":1
+            },
+            {
+                "progress":80,
+                "logText":"Frederich kicked me out of the lecture room for what I gave Evelina to drink.",
+                "finishesQuest":1
             }
         ]
     }

@@ -1,0 +1,16 @@
+[
+    {
+        "id":"nimael",
+        "name":"Nimael",
+        "iconID":"monsters_karvis2:6",
+        "spawnGroup":"nimael",
+        "phraseID":"nimael"
+    },
+    {
+        "id":"gison",
+        "name":"Gison",
+        "iconID":"monsters_gisons:0",
+        "spawnGroup":"gison",
+        "phraseID":"gison"
+    }
+]
