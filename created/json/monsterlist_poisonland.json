@@ -324,7 +324,7 @@
     {
         "id":"poisonland_goblinking0",
         "name":"Clanboss Dartax",
-        "iconID":"monsters_fatboy73:22",
+        "iconID":"monsters_newb_1_edit:0",
         "maxHP":350,
         "unique":1,
         "monsterClass":"humanoid",
@@ -343,7 +343,7 @@
     {
         "id":"poisonland_goblinking1",
         "name":"Clanboss Dartax",
-        "iconID":"monsters_fatboy73:22",
+        "iconID":"monsters_newb_1_edit:0",
         "maxHP":550,
         "moveCost":10,
         "unique":1,
@@ -363,7 +363,7 @@
     {
         "id":"poisonland_goblinking2",
         "name":"Clanboss Dartax",
-        "iconID":"monsters_fatboy73:22",
+        "iconID":"monsters_newb_1_edit:1",
         "maxHP":750,
         "unique":1,
         "monsterClass":"humanoid",
@@ -382,7 +382,7 @@
     {
         "id":"poisonland_goblinking3",
         "name":"Clanboss Dartax",
-        "iconID":"monsters_fatboy73:22",
+        "iconID":"monsters_newb_1_edit:1",
         "maxHP":950,
         "moveCost":10,
         "unique":1,
@@ -647,7 +647,7 @@
     {
         "id":"poisonland_goblinking_display",
         "name":"Dartax",
-        "iconID":"monsters_fatboy73:22"
+        "iconID":"monsters_newb_1_edit:0"
     },
     {
         "id":"poisonland_punygoblin",
