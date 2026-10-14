@@ -22873,5 +22873,75 @@
                 "nextPhraseID":"poisonland_foaming2"
             }
         ]
+    },
+    {
+        "id":"poisonland_fiamma",
+        "message":"If it isn't the famed adventurer $playername! Word has reached me from the Doughe about your great assistance. I have this rare sword that I would be willing to sell you. It's called 'Klingenlied'.",
+        "replies":[
+            {
+                "text":"Sounds interesting, how much does it cost?",
+                "nextPhraseID":"poisonland_fiamma2"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":112
+            }
+        ]
+    },
+    {
+        "id":"poisonland_fiamma1",
+        "message":"I have this rare sword that I would be willing to sell you. It's called 'Klingenlied'.",
+        "replies":[
+            {
+                "text":"Sounds interesting, how much does it cost?",
+                "nextPhraseID":"poisonland_fiamma2"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_fiamma2",
+        "message":"I won't take gold. What I want is a single 'garnet' gem. If I get my hands on one, the ground gemstone will make the sharpest edge that foreign weapons could never achieve.",
+        "replies":[
+            {
+                "text":"I have one here.",
+                "nextPhraseID":"poisonland_fiamma3",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"garnet_stone",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"If I ever come across one I'll tell you.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_fiamma3",
+        "message":"[Fiamma examines the gemstone in a ray of sunlight.] Brilliant! This will make a magnificent sword, for personal use of course. Here is that second-rate foreign sword.",
+        "replies":[
+            {
+                "text":"Time to examine it.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"giveItem",
+                "rewardID":"klingenlied",
+                "value":1
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":113
+            }
+        ]
     }
 ]

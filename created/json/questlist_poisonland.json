@@ -575,6 +575,14 @@
             {
                 "progress":111,
                 "logText":"hofala cooking start"
+            },
+            {
+                "progress":112,
+                "logText":"Klingenlied information learnt"
+            },
+            {
+                "progress":113,
+                "logText":"Klingenlied acquired"
             }
         ]
     },

@@ -216,5 +216,12 @@
                 }
             ]
         }
+    },
+    {
+        "id":"brightportsmith",
+        "name":"Fiamma",
+        "iconID":"monsters_ld1:219",
+        "phraseID":"brightport_fiamma_selector2",
+        "droplistID":"fiamma_shop"
     }
 ]

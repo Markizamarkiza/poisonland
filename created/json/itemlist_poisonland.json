@@ -2,7 +2,7 @@
     {
         "id":"brightport_shield",
         "iconID":"items_tometik3:18",
-        "name":"Feygard shield",
+        "name":"Legion shield",
         "displaytype":"ordinary",
         "category":"shld_mtl_li",
         "description":"A standard issue shield for all Feygard garrisons across Aewhata."
@@ -10,7 +10,7 @@
     {
         "id":"brightport_feygardarmor",
         "iconID":"items_tometik3:13",
-        "name":"Feygard breastplate",
+        "name":"Legion breastplate",
         "displaytype":"ordinary",
         "category":"plmail",
         "description":"A standard issue armor for all Feygard garrisons across Aewhata."

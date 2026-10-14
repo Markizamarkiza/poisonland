@@ -55,5 +55,38 @@
                 }
             ]
         }
+    },
+    {
+        "id":"klingenlied",
+        "iconID":"items_misc_6:20",
+        "name":"Klingenlied",
+        "displaytype":"rare",
+        "hasManualPrice":1,
+        "baseMarketCost":1884,
+        "category":"lsword",
+        "description":"An exotic weapon from a far away land.",
+        "equipEffect":{
+            "increaseAttackDamage":{
+                "min":4,
+                "max":8
+            },
+            "increaseMaxHP":5,
+            "increaseAttackCost":4,
+            "increaseAttackChance":14,
+            "increaseCriticalSkill":8,
+            "increaseBlockChance":5,
+            "setCriticalMultiplier":2.0,
+            "setNonWeaponDamageModifier":100
+        },
+        "killEffect":{
+            "conditionsSource":[
+                {
+                    "condition":"courage",
+                    "magnitude":1,
+                    "duration":2,
+                    "chance":"5"
+                }
+            ]
+        }
     }
 ]
