@@ -143,40 +143,41 @@
         "id":"brightport_goblin2",
         "name":"Charwood hobgoblin",
         "iconID":"monsters_newb_1:92",
-        "maxHP":1,
-        "maxAP":10,
+        "maxHP":150,
+        "maxAP":12,
+        "moveCost":5,
         "monsterClass":"humanoid",
         "movementAggressionType":"none",
         "attackDamage":{
-            "min":1,
-            "max":1
+            "min":9,
+            "max":11
         },
         "droplistID":"charwdg",
-        "attackCost":10,
-        "attackChance":1,
-        "blockChance":1,
-        "damageResistance":1
+        "attackCost":6,
+        "attackChance":180,
+        "blockChance":184,
+        "damageResistance":9
     },
     {
         "id":"brightport_goblin",
         "name":"Charwood goblin hogrider",
         "iconID":"monsters_newb_1:48",
-        "maxHP":1,
-        "maxAP":10,
-        "moveCost":10,
+        "maxHP":150,
+        "maxAP":12,
+        "moveCost":4,
         "monsterClass":"animal",
         "movementAggressionType":"protectSpawn",
         "attackDamage":{
-            "min":1,
-            "max":1
+            "min":7,
+            "max":13
         },
         "droplistID":"charwdg",
-        "attackCost":10,
-        "attackChance":1,
-        "criticalSkill":1,
-        "criticalMultiplier":1.0,
-        "blockChance":1,
-        "damageResistance":1
+        "attackCost":6,
+        "attackChance":186,
+        "criticalSkill":15,
+        "criticalMultiplier":2.0,
+        "blockChance":183,
+        "damageResistance":8
     },
     {
         "id":"brightport_amoeba",

@@ -1208,9 +1208,10 @@
         "category":"weapon_blocking",
         "description":"A pair of shackles and chains enchanted to burden anyone who is in touch with them. If spun around the opponent, they will nary be able to avoid attacks or remove it.",
         "equipEffect":{
-            "increaseMoveCost":-2,
-            "increaseUseItemCost":-1,
-            "increaseBlockChance":-10
+            "increaseMoveCost":2,
+            "increaseUseItemCost":1,
+            "increaseBlockChance":-10,
+            "increaseDamageResistance":1
         },
         "hitEffect":{
             "conditionsTarget":[
