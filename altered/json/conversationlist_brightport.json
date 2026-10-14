@@ -986,6 +986,35 @@
                 "nextPhraseID":"brightport_milena1"
             },
             {
+                "text":"I see you are cooking a soup, is there any chance you could cook me this egg soup? I have the recipe here.",
+                "nextPhraseID":"poisonland_milena9",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":15
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":35,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":55,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":60,
+                        "negate":true
+                    }
+                ]
+            },
+            {
                 "text":"Ysolde needs to bake something today but the classroom is locked. She asked me to see if you would let her use your oven instead.",
                 "nextPhraseID":"poisonland_milena",
                 "requires":[
@@ -1397,6 +1426,62 @@
                 "rewardType":"questProgress",
                 "rewardID":"poisonland_nondisplay",
                 "value":105
+            }
+        ]
+    },
+    {
+        "id":"brightport_frederich_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_frederich_evelina",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":10
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"brightport_frederich_afterlecture",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"brightport_nondisplay",
+                        "value":224
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"brightport_frederich_lecture",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"brightport_nondisplay",
+                        "value":225
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"brightport_nondisplay",
+                        "value":224,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"brightport_frederich_beforelecture",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"brightport_nondisplay",
+                        "value":225,
+                        "negate":true
+                    }
+                ]
             }
         ]
     }

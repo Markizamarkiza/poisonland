@@ -1159,7 +1159,7 @@
             },
             {
                 "progress":15,
-                "logText":"The waitress in Brimhaven said they hadn't served egg soup in years, but if I found a competent cook, I could buy some duck eggs and have them prepare it."
+                "logText":"The waitress in Brimhaven said they hadn't served egg soup in years, but if I found a competent cook, I could buy some duck eggs and have them prepare it by the recipe."
             },
             {
                 "progress":20,
@@ -1171,7 +1171,11 @@
             },
             {
                 "progress":30,
-                "logText":"Hofala, the cook from Guynmart, agreed to make a pot of egg soup."
+                "logText":"Hofala, the cook from Guynmart, agreed to make a pot of egg soup as long as I get some herbs from Nuik outside."
+            },
+            {
+                "progress":33,
+                "logText":"I received the bundle of herbs from Nuik."
             },
             {
                 "progress":34,
@@ -1195,11 +1199,11 @@
             },
             {
                 "progress":55,
-                "logText":"I got the duck egg soup. Hopefully, there was no secret ingredient missing in the recipe I heard about."
+                "logText":"I got the duck egg soup. Hopefully, there was no secret ingredient missing in the recipe I received."
             },
             {
                 "progress":60,
-                "logText":"I got the duck egg soup. Hopefully, there was no secret ingredient missing in the recipe I heard about. And hopefully Lowyna didn't take any liberties..."
+                "logText":"I got the duck egg soup. Hopefully, there was no secret ingredient missing in the recipe I received. And hopefully Lowyna didn't take any liberties..."
             },
             {
                 "progress":65,
@@ -1217,6 +1221,11 @@
             {
                 "progress":80,
                 "logText":"Frederich kicked me out of the lecture room for what I gave Evelina to drink.",
+                "finishesQuest":1
+            },
+            {
+                "progress":90,
+                "logText":"I refused Frederich's suggestion to help with Evelina's insomnia.",
                 "finishesQuest":1
             }
         ]

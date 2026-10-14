@@ -21507,7 +21507,7 @@
                 "nextPhraseID":"poisonland_frederich6"
             },
             {
-                "text":"I was wondering why you'd allow her to sleep in the back.",
+                "text":"I was wondering why you allow her to sleep in the back.",
                 "nextPhraseID":"poisonland_frederich7"
             }
         ],
@@ -21520,15 +21520,644 @@
         ]
     },
     {
-        "id":"poisonland_frederich6"
+        "id":"poisonland_frederich6",
+        "message":"Indeed. Staying up to study so often can't be good for her. Such effort shouldn't go to waste by ruining her health with insomnia.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_frederich8"
+            }
+        ]
     },
     {
         "id":"poisonland_frederich7",
+        "message":"I let her be. She already knows the material better than everyone else",
         "replies":[
             {
                 "text":"N",
                 "nextPhraseID":"poisonland_frederich6"
             }
         ]
+    },
+    {
+        "id":"poisonland_frederich8",
+        "message":"When I first came here from Feygard, our group arrived in Brimhaven around midday, and we decided to rest for the day. We stopped at a local establishment and were served soup with duck eggs in it. It made our tiredness fade, and we continued travelling, covering a great distance that day.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_frederich9"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_frederich9",
+        "message":"I'd like for you to visit that establishment in Brimhaven and get a bottle of duck egg soup, with that we could help Evelina's insomnia.",
+        "replies":[
+            {
+                "text":"Sure, I'll be passing through Brimhaven either way.",
+                "nextPhraseID":"poisonland_frederich10"
+            },
+            {
+                "text":"Who's we? I don't have time for this.",
+                "nextPhraseID":"poisonland_frederich_test"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_frederich10",
+        "message":"Great, a single bottle for Evelina would suffice.",
+        "replies":[
+            {
+                "text":"OK, I'll be back when I have it.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_egg",
+                "value":10
+            },
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"poisonland_egg",
+                "value":90
+            }
+        ]
+    },
+    {
+        "id":"poisonland_frederich_test",
+        "replies":[
+            {
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_egg",
+                "value":90
+            }
+        ]
+    },
+    {
+        "id":"poisonland_frederich_evelina",
+        "message":"How's the assignment to get a serving of duck egg soup coming along?",
+        "replies":[
+            {
+                "text":"I have the bottle right here.",
+                "nextPhraseID":"poisonland_frederich13",
+                "requires":[
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"poisonland_ducksoup",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"It's going well, sort of. Do you know where I could find a cook?",
+                "nextPhraseID":"poisonland_frederich12",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":15
+                    }
+                ]
+            },
+            {
+                "text":"Can we put that aside for now and talk about something else?",
+                "nextPhraseID":"poisonland_frederich11"
+            },
+            {
+                "text":"I haven't had many opportunities to pass through Brimhaven lately. I'll inform you when I do.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":15,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_frederich11",
+        "message":"Sure, what is it?",
+        "replies":[
+            {
+                "text":"Could you tell me what you know about the library theft?",
+                "nextPhraseID":"brightport_frederich",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"Stanwickquest",
+                        "value":25
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"Stanwickquest",
+                        "value":96,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Can you tell me again where I can find Eiden?",
+                "nextPhraseID":"poisonland_frederich3",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland",
+                        "value":5
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland",
+                        "value":10,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"What was with that student at the end?",
+                "nextPhraseID":"poisonland_frederich",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland",
+                        "value":3
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland",
+                        "value":10,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland",
+                        "value":5,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Nothing, sorry."
+            }
+        ]
+    },
+    {
+        "id":"poisonland_frederich12"
+    },
+    {
+        "id":"poisonland_frederich13",
+        "message":"What can I say? It is indeed duck egg soup. Go up to Evelina and briefly wake her up to drink it. I give you permission."
+    },
+    {
+        "id":"poisonland_brimhaven_waitress",
+        "message":"You're bad for business, but I'll serve you. Provided you leave a hefty tip on top.",
+        "replies":[
+            {
+                "text":"Here's fifty gold. Is this the place where duck egg soup is served?",
+                "nextPhraseID":"poisonland_brimhaven_waitress1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":10
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":15,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"gold",
+                        "value":50
+                    }
+                ]
+            },
+            {
+                "text":"Here's fifty gold upfront, show me what you have to trade.",
+                "nextPhraseID":"S",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"gold",
+                        "value":50
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_brimhaven_waitress1",
+        "message":"Thanks for the tip.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_brimhaven_waitress2"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_brimhaven_waitress2",
+        "message":"We don't serve duck egg soup here anymore. The former proprietor who used to make it has moved elsewhere.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_brimhaven_waitress3"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_brimhaven_waitress3",
+        "message":"I wouldn't mind teaching you the recipe for a hundred gold.",
+        "replies":[
+            {
+                "text":"Sure, that's not much.",
+                "nextPhraseID":"poisonland_brimhaven_waitress4",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"gold",
+                        "value":100
+                    }
+                ]
+            },
+            {
+                "text":"Maybe, I'll be back later.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_brimhaven_waitress4",
+        "message":"OK, I count a hundred. [She slips you a paper.] Although, would you really be able to cook this yourself? Buy a few eggs and better get a cook on this.",
+        "replies":[
+            {
+                "text":"A cook? I've got a few ideas.",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"I'm totally clueless who but I'll manage.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_egg",
+                "value":15
+            }
+        ]
+    },
+    {
+        "id":"poisonland_milena9",
+        "message":"The recipe's certainly piqued my interest as a chef, but as I've said, I have this deer soup to watch over.",
+        "replies":[
+            {
+                "text":"It's OK. Bye.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_egg",
+                "value":35
+            }
+        ]
+    },
+    {
+        "id":"poisonland_nimael",
+        "message":"Let me see...",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_nimael1"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_nimael1",
+        "message":"I'm afraid neither Gison nor I could cook this for you. The strong flavor of the eggs would stick to the utensils, and we can't wash away the flavors built up from the forest herbs and mushrooms.",
+        "replies":[
+            {
+                "text":"Oh, I'll find someone else to do it hopefully.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_egg",
+                "value":20
+            }
+        ]
+    },
+    {
+        "id":"poisonland_gison",
+        "message":"Let me see...",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_gison1"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_gison1",
+        "message":"Neither I nor Nimael could cook this for you. The strong flavor of the eggs would stick to the utensils, it would ruin the flavors built up from the mushrooms and forest herbs.",
+        "replies":[
+            {
+                "text":"Oh, I'll find someone else to do it hopefully.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_egg",
+                "value":20
+            }
+        ]
+    },
+    {
+        "id":"poisonland_kendelow",
+        "message":"So pour the raw eggs while it's boiling and... I see, shouldn't be a problem. ",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_kendelow1"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_kendelow1",
+        "message":"But those spices it uses are rarely delivered here, only once a month by shipment. If you've got 200 gold on you, that should cover the cost. I'll need the duck eggs too, 2 of them.",
+        "replies":[
+            {
+                "text":"Certainly, it's no problem.",
+                "nextPhraseID":"poisonland_kendelow2",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"eggs_duck",
+                        "value":2
+                    },
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"gold",
+                        "value":200
+                    }
+                ]
+            },
+            {
+                "text":"I'll be back in a bit.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"gold",
+                        "value":200,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_kendelow2",
+        "message":"Give me a moment and it will be done.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_egg",
+                "value":40
+            },
+            {
+                "rewardType":"createTimer",
+                "rewardID":"poisonland_kendelow"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_kendelow3",
+        "message":"Just a bit longer until the soup is ready. Feel free to take a stroll around the island."
+    },
+    {
+        "id":"poisonland_kendelow4",
+        "message":"Here it is, delicious duck egg soup. It's a pity we keep no ducks on the island. I'll attempt to recreate this recipe with some wilder varieties.",
+        "replies":[
+            {
+                "text":"Thanks. Bye.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"giveItem",
+                "rewardID":"poisonland_ducksoup",
+                "value":1
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_egg",
+                "value":55
+            }
+        ]
+    },
+    {
+        "id":"poisonland_hofala",
+        "message":"Be a little more considerate! I have a whole wedding to prepare for!",
+        "replies":[
+            {
+                "text":"Right, sorry.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_egg",
+                "value":34
+            }
+        ]
+    },
+    {
+        "id":"poisonland_hofala1",
+        "message":"I see, I see. I could cook this for you. It seems like an interesting test of my skill to get the timing right. But these spices are a real problem, I used most of them for the wedding. If you ask Nuik outside, maybe he could substitute some herbs for them.",
+        "switchToNPC":"guynmart_nuik",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_egg",
+                "value":30
+            }
+        ]
+    },
+    {
+        "id":"poisonland_nuik",
+        "message":"I sure do, and since you've helped Lady Hannah with her wedding, I'm sure she wouldn't mind parting with a few of them. That'll be 500 gold for the bundle.",
+        "replies":[
+            {
+                "text":"You too?! The people here are all the same! [Give the gold]",
+                "nextPhraseID":"poisonland_nuik1"
+            },
+            {
+                "text":"Umm, err, I'll be back.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"gold",
+                        "value":500,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_nuik1",
+        "message":"It's all for Lady Hannah, don't misunderstand.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_egg",
+                "value":33
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"poisonland_herb",
+                "value":1
+            }
+        ]
+    },
+    {
+        "id":"poisonland_hofala2",
+        "message":"Perfect. Give me a moment and it will be done.",
+        "rewards":[
+            {
+                "rewardType":"createTimer",
+                "rewardID":"poisonland_hofala"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_hofala3",
+        "message":"Just a bit longer until the soup is ready. Feel free to take a stroll around the castle."
+    },
+    {
+        "id":"poisonland_hofala4",
+        "message":"Here it is, delicious duck egg soup. You've taught me quite an interesting recipe, and for that, you have my thanks.",
+        "replies":[
+            {
+                "text":"Thank you for the soup.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_egg",
+                "value":55
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"poisonland_ducksoup",
+                "value":1
+            }
+        ]
+    },
+    {
+        "id":"poisonland_lowyna",
+        "message":"Uhh, duck eggs, duck eggs... Yeah, we've got some duck eggs for this, and these herbs, of course. You came just in time for lunch kid. I'll brew a pot.",
+        "replies":[
+            {
+                "text":"Great, you don't need my eggs then?",
+                "nextPhraseID":"poisonland_lowyna1"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_hofala5",
+        "message":"I need the duck eggs too, I can't cook egg soup without the eggs. Bring me two of them."
+    },
+    {
+        "id":"poisonland_lowyna1",
+        "message":"No I don't need your eggs, keep them. I'll give you a serving just for the recipe you brought",
+        "rewards":[
+            {
+                "rewardType":"createTimer",
+                "rewardID":"poisonland_lowyna"
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_egg",
+                "value":25
+            }
+        ]
+    },
+    {
+        "id":"poisonland_lowyna_selector",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_lowyna2",
+                "requires":[
+                    {
+                        "requireType":"timerElapsed",
+                        "requireID":"poisonland_lowyna",
+                        "value":4
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_lowyna3",
+                "requires":[
+                    {
+                        "requireType":"timerElapsed",
+                        "requireID":"poisonland_lowyna",
+                        "value":4,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_lowyna2",
+        "message":"Here it is, ended up pretty well eh? I really love the tingle.",
+        "replies":[
+            {
+                "text":"I'm not sure it's supposed to tingle... Well thanks anyway.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_egg",
+                "value":60
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"poisonland_ducksoup",
+                "value":1
+            }
+        ]
+    },
+    {
+        "id":"poisonland_lowyna3",
+        "message":"*Burp* It's not done yet. Could you catch that rat in the corner for me, please? I might need the tail."
     }
 ]

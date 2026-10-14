@@ -33,7 +33,7 @@
         "id":"poisonland_amoeba",
         "iconID":"actorconditions_1:57",
         "name":"Amoebiasis",
-        "description":"A rot spread by the spores of a poisonous amoeba.",
+        "description":"A rot spread by the spores of the poisonous amoeba.",
         "category":"blood",
         "roundEffect":{
             "increaseCurrentHP":{
@@ -45,6 +45,18 @@
             "increaseAttackChance":-15,
             "increaseBlockChance":-5,
             "increaseDamageResistance":-3
+        }
+    },
+    {
+        "id":"poisonland_chain",
+        "iconID":"actorconditions_1:34",
+        "name":"Enchained",
+        "description":"The chains weigh heavily.",
+        "category":"physical",
+        "abilityEffect":{
+            "increaseAttackChance":-30,
+            "increaseAttackCost":1,
+            "increaseBlockChance":-15
         }
     }
 ]

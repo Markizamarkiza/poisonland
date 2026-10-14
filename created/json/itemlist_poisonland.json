@@ -1201,14 +1201,16 @@
     {
         "id":"poisonland_shackles",
         "iconID":"items_newb:129",
-        "name":"Prisoner's shackles",
+        "name":"Slave's shackles",
         "displaytype":"ordinary",
+        "hasManualPrice":1,
+        "baseMarketCost":67,
         "category":"weapon_blocking",
         "description":"A pair of shackles and chains enchanted to burden anyone who is in touch with them. If spun around the opponent, they will nary be able to avoid attacks or remove it.",
         "equipEffect":{
             "increaseMoveCost":-2,
             "increaseUseItemCost":-1,
-            "increaseBlockChance":-15
+            "increaseBlockChance":-10
         }
     },
     {
@@ -1227,5 +1229,21 @@
         "displaytype":"rare",
         "category":"neck",
         "description":"A symbol of Charwood's Oakburn family. This insignia pairs its shape with the famed trees the settlement takes its name from, forming Oakburn's heraldry."
+    },
+    {
+        "id":"poisonland_ducksoup",
+        "iconID":"items_tometik1:8",
+        "name":"Duck egg soup",
+        "displaytype":"quest",
+        "category":"flask",
+        "description":"Emanates a strong smell of eggs."
+    },
+    {
+        "id":"poisonland_herb",
+        "iconID":"items_japozero:554",
+        "name":"Herb bundle",
+        "displaytype":"quest",
+        "category":"other",
+        "description":"Used as a substitute for certain spices."
     }
 ]

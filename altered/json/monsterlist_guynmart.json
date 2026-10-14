@@ -7,5 +7,13 @@
         "monsterClass":"humanoid",
         "phraseID":"guynmart_cook_10",
         "droplistID":"guynmart_drp_cook_shop"
+    },
+    {
+        "id":"guynmart_nuik",
+        "name":"Nuik",
+        "iconID":"monsters_ld1:134",
+        "unique":1,
+        "monsterClass":"humanoid",
+        "phraseID":"guynmart_nuik_10"
     }
 ]

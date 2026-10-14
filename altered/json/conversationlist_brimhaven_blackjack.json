@@ -1,6 +1,41 @@
 [
     {
         "id":"brv_tavern_west_waitress_100",
-        "message":"Please go away. I don't want you here in my tavern anymore."
+        "message":"Please go away. I don't want you here in my tavern anymore.",
+        "replies":[
+            {
+                "text":"Can we let bygones be bygones? I wish to buy something.",
+                "nextPhraseID":"poisonland_brimhaven_waitress"
+            }
+        ]
+    },
+    {
+        "id":"brv_tavern_west_waitress_10",
+        "message":"Welcome to my tavern. How can I help you?",
+        "replies":[
+            {
+                "text":"Do you know something about the back room?",
+                "nextPhraseID":"brv_tavern_west_waitress_20",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"brv_blackjack_hidden",
+                        "value":10
+                    }
+                ]
+            },
+            {
+                "text":" Is this the place where duck egg soup is served?",
+                "nextPhraseID":"poisonland_brimhaven_waitress2"
+            },
+            {
+                "text":"What do you offer for trade?",
+                "nextPhraseID":"S"
+            },
+            {
+                "text":"I am looking for my brother, Andor. He looks a bit like me.",
+                "nextPhraseID":"brv_tavern_west_waitress_11"
+            }
+        ]
     }
 ]
