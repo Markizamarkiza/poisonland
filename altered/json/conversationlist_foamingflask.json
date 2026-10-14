@@ -1,0 +1,93 @@
+[
+    {
+        "id":"ff_cook_1",
+        "message":"Hello. Do you want something from the kitchen?",
+        "replies":[
+            {
+                "text":"Sure, let me see what food you have to sell.",
+                "nextPhraseID":"ff_cook_3"
+            },
+            {
+                "text":"Is there any chance you could cook me this egg soup? I have the recipe here.",
+                "nextPhraseID":"poisonland_foaming",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":15
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":45,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":55,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":60,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"What's up with the egg soup?",
+                "nextPhraseID":"poisonland_foaming_selector",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":45
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":55,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":60,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"That smells horrible. What are you cooking?",
+                "nextPhraseID":"ff_cook_2"
+            },
+            {
+                "text":"That smells wonderful. What are you cooking?",
+                "nextPhraseID":"ff_cook_2"
+            }
+        ]
+    },
+    {
+        "id":"ff_cook_2",
+        "message":"Oh this? This is supposed to be a stew of anklebiter. Needs more seasoning I guess.",
+        "replies":[
+            {
+                "text":"I look forward to trying it when it is done. Good luck cooking.",
+                "nextPhraseID":"X"
+            },
+            {
+                "text":"Yuck, that sounds awful. Can you really eat those things? I'm grossed out, goodbye.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":106
+            }
+        ]
+    }
+]

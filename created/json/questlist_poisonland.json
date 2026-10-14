@@ -551,6 +551,26 @@
             {
                 "progress":105,
                 "logText":"checked on evelina"
+            },
+            {
+                "progress":106,
+                "logText":"anklebiter stew"
+            },
+            {
+                "progress":107,
+                "logText":"ate anklebiter stew poison"
+            },
+            {
+                "progress":108,
+                "logText":"gang cooking straight poison"
+            },
+            {
+                "progress":109,
+                "logText":"gave soup to evelina."
+            },
+            {
+                "progress":110,
+                "logText":"evelina quest ended"
             }
         ]
     },
@@ -1186,6 +1206,10 @@
                 "logText":"Milena was too preoccupied with her deer soup to make egg soup."
             },
             {
+                "progress":36,
+                "logText":"Crescenzio said soups aren't part of Brightport's cuisine, so he won't cook it for me."
+            },
+            {
                 "progress":40,
                 "logText":"Kendelow in Remgard agreed to make a pot of egg soup."
             },
@@ -1195,7 +1219,7 @@
             },
             {
                 "progress":50,
-                "logText":"I tried the anklebiter soup and the contents of my stomach came back up. I think I might have food poisoning!"
+                "logText":"I tried the anklebiter soup and later while on the road, the contents of my stomach came back up. I think I might have food poisoning!"
             },
             {
                 "progress":55,
@@ -1211,7 +1235,7 @@
             },
             {
                 "progress":70,
-                "logText":"I gave the egg soup to Evelina. She briefly awoke and gulped down half of it before stopping. The color drained from her face, and she collapsed face-first onto the table."
+                "logText":"I gave the egg soup to Evelina. She briefly awoke and gulped half of it down before stopping. The liquid drained from her mouth, and she collapsed face-first onto the table."
             },
             {
                 "progress":75,

@@ -603,6 +603,29 @@
                         "requireType":"questProgress",
                         "requireID":"brightport_nondisplay",
                         "value":224
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":55,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":60,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Wake up, sleepyhead, I have this healthy duck egg soup for you!",
+                "nextPhraseID":"poisonland_evelina",
+                "requires":[
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"poisonland_ducksoup",
+                        "value":1
                     }
                 ]
             },
@@ -1417,6 +1440,12 @@
                         "requireType":"questProgress",
                         "requireID":"brightport_nondisplay",
                         "value":224
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":5,
+                        "negate":true
                     }
                 ]
             }
@@ -1432,6 +1461,28 @@
     {
         "id":"brightport_frederich_selector",
         "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_frederich_after_evelinaquest",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":110
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_frederich_evelina1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":109
+                    }
+                ]
+            },
             {
                 "text":"N",
                 "nextPhraseID":"poisonland_frederich_evelina",
@@ -1480,6 +1531,106 @@
                         "requireID":"brightport_nondisplay",
                         "value":225,
                         "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"brightport_crescenzio15",
+        "message":"Hello child from Crossglen. Back for my cooking?",
+        "replies":[
+            {
+                "text":"Yes, I want you to cook me some stuffed peppers.",
+                "nextPhraseID":"brightport_crescenzio6"
+            },
+            {
+                "text":"Is there any chance you could cook me this egg soup? I have the recipe here.",
+                "nextPhraseID":"poisonland_crescenzio",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":15
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":36,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":55,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":60,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Do you have butter and dough?",
+                "nextPhraseID":"brightport_crescnezio16",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"feygard_delicacy",
+                        "value":5
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"brightport_crescenzio",
+        "message":"I am very busy, I hope you haven't intruded into the kitchen for some silly game.",
+        "replies":[
+            {
+                "text":"Can you cook me something?",
+                "nextPhraseID":"brightport_crescenzio_selector"
+            },
+            {
+                "text":"Is there any chance you could cook me this egg soup? I have the recipe here.",
+                "nextPhraseID":"poisonland_crescenzio1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":15
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":36,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":55,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":60,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Do you have butter or dough?",
+                "nextPhraseID":"brightport_crescenzio1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"feygard_delicacy",
+                        "value":5
                     }
                 ]
             }

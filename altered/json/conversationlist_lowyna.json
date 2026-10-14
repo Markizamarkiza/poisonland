@@ -37,7 +37,7 @@
                 ]
             },
             {
-                "text":"What's up with the egg soup.",
+                "text":"What's up with the egg soup?",
                 "nextPhraseID":"poisonland_lowyna_selector",
                 "requires":[
                     {
