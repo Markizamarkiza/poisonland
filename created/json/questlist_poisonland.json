@@ -571,6 +571,10 @@
             {
                 "progress":110,
                 "logText":"evelina quest ended"
+            },
+            {
+                "progress":111,
+                "logText":"hofala cooking start"
             }
         ]
     },

@@ -212,7 +212,7 @@
    eJxjYGBguCg2uDEDDjcSK04NQE2z0M3D5n50cVxiAx039MQApYJxsw==
   </data>
  </layer>
- <objectgroup name="Mapevents" visible="0">
+ <objectgroup name="Mapevents">
   <object name="west" type="mapchange" x="0" y="96" width="32" height="64">
    <properties>
     <property name="map" value="brightport_school"/>
@@ -231,7 +231,7 @@
     <property name="place" value="entrance"/>
    </properties>
   </object>
-  <object name="hallway" type="mapchange" x="96" y="96" width="32" height="32"/>
+  <object name="hallway" type="mapchange" x="96" y="128" width="32" height="32"/>
   <object name="lecture" type="key" x="96" y="64" width="32" height="32">
    <properties>
     <property name="phrase" value="brightport_lectureroom"/>

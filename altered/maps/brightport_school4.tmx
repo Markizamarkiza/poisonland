@@ -219,7 +219,6 @@
   <object name="basement" type="mapchange" x="32" y="128" width="32" height="32">
    <properties>
     <property name="map" value="brightport_school11"/>
-    <property name="place" value="entrance"/>
    </properties>
   </object>
   <object name="brightport_trapdoor" type="script" x="32" y="128" width="32" height="32">

@@ -264,6 +264,7 @@
   </object>
   <object name="wild_berry1" type="spawn" x="64" y="96" width="448" height="96">
    <properties>
+    <property name="active" value="false"/>
     <property name="quantity" value="3"/>
     <property name="spawngroup" value="wild_berry3"/>
    </properties>

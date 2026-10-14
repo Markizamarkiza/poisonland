@@ -3389,7 +3389,7 @@
     },
     {
         "id":"poisonland_eidenstart",
-        "message":"Why did you sit next to me? We're not friends. [The boy talks to himself.] Why is Agnese late...",
+        "message":"Why did you sit next to me? We're not friends. [The boy talks to himself.] Agnese is running late...",
         "switchToNPC":"brightportstudent6",
         "replies":[
             {
@@ -3792,7 +3792,7 @@
     },
     {
         "id":"poisonland_lecture4",
-        "message":"Good answer Aurelia. Indeed, last time we covered the Feygard entry into the war, marking the beginning of the third period of the Noble Wars. Today we will continue in much the same vein and continue from where we left off. Everyone, open your textbooks to the chapter titled \"The Taking of Brimhaven\" on page 258.",
+        "message":"Good answer Aurelia. Indeed, last time we covered the entry of the Northern coalition into the war, marking the beginning of the third period of the Noble Wars. Today we will continue in much the same vein and continue from where we left off. Everyone, open your textbooks to the chapter titled \"The Taking of Brimhaven\" on page 258.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -3887,7 +3887,7 @@
     },
     {
         "id":"poisonland_lecture_aurelia",
-        "message":"Good thing I always carry two with me. I can give one to my fellow lover of history!",
+        "message":"Good thing I always carry two with me. I can share one with my fellow lover of history!",
         "switchToNPC":"brightportstudent8",
         "replies":[
             {
@@ -21462,7 +21462,7 @@
     },
     {
         "id":"poisonland_aurelia3",
-        "message":"Hi, $playername! It's nice to have the library open again. That's my friend for you!",
+        "message":"Hi, $playername! It's nice to have the library open again. Word is that you played a part in recovering the stolen scroll, that's my friend for you!",
         "replies":[
             {
                 "text":"Thanks, I guess we're friends.",
@@ -21706,13 +21706,14 @@
                 ]
             },
             {
-                "text":"Nothing, sorry."
+                "text":"Nothing, sorry.",
+                "nextPhraseID":"X"
             }
         ]
     },
     {
         "id":"poisonland_frederich12",
-        "message":"Perhaps Milena in our academy could lend you a hand. Other than her, I heard there is a pretty good soup maker near Fallhaven, but it's from hearsay, so I don't know much. A tavern owner too, would know how to cook a good soup.",
+        "message":"Perhaps Milena in our academy could lend you a hand. Other than her, I heard there is a pretty good soup maker near Fallhaven, but it's from hearsay, so I don't know much. A tavern owner too, would know how to cook a great soup.",
         "replies":[
             {
                 "text":"OK, I'll be back when I have it.",
@@ -21775,7 +21776,7 @@
     },
     {
         "id":"poisonland_brimhaven_waitress2",
-        "message":"We don't serve duck egg soup here anymore. The former proprietor who used to make it has moved elsewhere.",
+        "message":"We don't serve duck egg soup anymore. The former proprietor who used to make it has moved elsewhere.",
         "replies":[
             {
                 "text":"N",
@@ -21806,14 +21807,14 @@
     },
     {
         "id":"poisonland_brimhaven_waitress4",
-        "message":"OK, I count a hundred. [She slips you a paper.] Although, would you really be able to cook this yourself? Buy a few eggs and better get a cook on this.",
+        "message":"OK, I count a hundred. [She slips you a paper.] Although, would you be able to cook this yourself? Buy a few duck eggs and better get a cook on this.",
         "replies":[
             {
-                "text":"A cook? I've got a few ideas.",
+                "text":"A cook? I've got some people in mind.",
                 "nextPhraseID":"X"
             },
             {
-                "text":"I'm totally clueless who but I'll manage.",
+                "text":"I'm clueless who could make it for me, but I'll manage.",
                 "nextPhraseID":"X"
             }
         ],
@@ -21830,7 +21831,7 @@
         "message":"The recipe's certainly piqued my interest as a chef, but as I've said, I have this deer soup to watch over.",
         "replies":[
             {
-                "text":"It's OK. Bye.",
+                "text":"I'll find someone else to do it hopefully.",
                 "nextPhraseID":"X"
             }
         ],
@@ -21857,7 +21858,7 @@
         "message":"I'm afraid neither Gison nor I could cook this for you. The strong flavor of the eggs would stick to the utensils, and we can't wash away the flavors built up from the forest herbs and mushrooms.",
         "replies":[
             {
-                "text":"Oh, I'll find someone else to do it hopefully.",
+                "text":"I'll find someone else to do it hopefully.",
                 "nextPhraseID":"X"
             }
         ],
@@ -22055,6 +22056,11 @@
             {
                 "rewardType":"createTimer",
                 "rewardID":"poisonland_hofala"
+            },
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":111
             }
         ]
     },
@@ -22086,7 +22092,7 @@
     },
     {
         "id":"poisonland_lowyna",
-        "message":"Uhh, duck eggs, duck eggs ... Yeah, we've got some duck eggs for this, and the herbs of course. You came just in time for lunch kid. I'll brew a pot.",
+        "message":"Uhh, duck eggs, duck eggs ... Yeah, we've got some duck eggs for this, and the spices of course. You came just in time for lunch kid. I'll brew a pot.",
         "replies":[
             {
                 "text":"Great, you don't need my eggs then?",
@@ -22207,7 +22213,7 @@
         "replies":[
             {
                 "text":"The anklebiter stew? If I steel my nerves it will be fine.",
-                "nextPhraseID":"poisonland_foaming2",
+                "nextPhraseID":"poisonland_foaming2alt",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -22218,7 +22224,7 @@
             },
             {
                 "text":"Certainly, it's no problem.",
-                "nextPhraseID":"poisonland_foaming2",
+                "nextPhraseID":"poisonland_foaming2alt",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -22232,7 +22238,6 @@
     },
     {
         "id":"poisonland_foaming2",
-        "message":"You take a sip of the stew scooped up in a ladle. The heat is making the flavor hard to grasp.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -22289,6 +22294,11 @@
                 "value":108
             },
             {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":107
+            },
+            {
                 "rewardType":"createTimer",
                 "rewardID":"poisonland_foaming"
             }
@@ -22321,7 +22331,7 @@
         "message":"We don't cook soups, it is simply not part of the local cuisine",
         "replies":[
             {
-                "text":"OK, thanks eitherway.",
+                "text":"I'll find someone else to do it hopefully.",
                 "nextPhraseID":"X"
             }
         ],
@@ -22557,7 +22567,7 @@
     },
     {
         "id":"poisonland_frederich17",
-        "message":"That was horrifying, $playename! What is it that you gave Evelina to drink?!",
+        "message":"That was horrifying, $playername! What is it that you gave Evelina to drink?!",
         "replies":[
             {
                 "text":"[Oh shoot, the cook at the Foaming Flask must have given me Anklebiter stew instead.]",
@@ -22571,7 +22581,7 @@
                 ]
             },
             {
-                "text":"[Must have been from something Lowyna put in that pot!]",
+                "text":"[Must have been something Lowyna put in that pot!]",
                 "nextPhraseID":"poisonland_frederich18",
                 "requires":[
                     {
@@ -22612,7 +22622,7 @@
     },
     {
         "id":"poisonland_frederich19",
-        "message":"His name is Eiden. He's one of the most difficult students I've ever had to work with, aside from you. He takes the cake when it comes to how long he's been doing it compared to you.",
+        "message":"His name is Eiden. He's one of the most difficult students I've ever had to work with, aside from you. When it comes to how long he's been doing it compared to you, he takes the cake.",
         "replies":[
             {
                 "text":"N",
@@ -22632,16 +22642,17 @@
     },
     {
         "id":"poisonland_frederich21",
-        "message":"That is one way to speak after making Evelina drink that vile liquid. You clearly feel no remorse.",
+        "message":"That is no way to speak after making Evelina drink that vile liquid. You clearly feel no remorse.",
         "replies":[
             {
+                "text":"N",
                 "nextPhraseID":"poisonland_frederich22"
             }
         ]
     },
     {
         "id":"poisonland_frederich22",
-        "message":"He and the rest of his Nor City brethren stick together at the bakery after school. You'll fit in with their company.",
+        "message":"after school. You'd feel right at home in their company.\n\nHe and the rest of his Nor City brethren stick together at the bakery after school. You'd feel right at home in their company.\n",
         "replies":[
             {
                 "text":"OK, you're right. Sorry about Evelina. I won't bother you anymore.",
@@ -22719,6 +22730,7 @@
         "switchToNPC":"none",
         "replies":[
             {
+                "text":"N",
                 "nextPhraseID":"poisonland_evelina3"
             }
         ]
@@ -22728,23 +22740,23 @@
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_evelina2",
-                "requires":[
-                    {
-                        "requireType":"questProgress",
-                        "requireID":"poisonland_egg",
-                        "value":55
-                    }
-                ]
-            },
-            {
-                "text":"N",
                 "nextPhraseID":"poisonland_evelina6",
                 "requires":[
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_nondisplay",
                         "value":108
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_evelina2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":55
                     }
                 ]
             }
@@ -22807,6 +22819,7 @@
     {
         "id":"poisonland_evelina6",
         "message":"Evelina opens her eyes again half sleepily and takes the bottle off your hands. She begins drinking the soup, but after a moment, she suddenly stops, and liquid pours out of her mouth like a wide waterfall.",
+        "switchToNPC":"none",
         "replies":[
             {
                 "text":"N",
@@ -22847,6 +22860,17 @@
             {
                 "text":"I'm glad shes okay.",
                 "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_foaming2alt",
+        "message":"You take a sip of the stew scooped up in a ladle. The heat is making the flavor hard to grasp.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_foaming2"
             }
         ]
     }
