@@ -1,0 +1,83 @@
+[
+    {
+        "id":"bela",
+        "message":"Welcome to Fallhaven Tavern. Have a seat anywhere.",
+        "replies":[
+            {
+                "text":"Let me see what food and drinks you have available.",
+                "nextPhraseID":"bela_select"
+            },
+            {
+                "text":"Are there any rooms available?",
+                "nextPhraseID":"bela_room_select"
+            },
+            {
+                "text":"Torilo suggested that I ask other tavern owners such as yourself about a 'business agreement' that you may have with a group of 'distributors'.",
+                "nextPhraseID":"bela_beer",
+                "requires":[
+                    {
+                        "requireType":"questLatestProgress",
+                        "requireID":"beer_bootlegging",
+                        "value":20
+                    }
+                ]
+            },
+            {
+                "text":"Is there any chance you could cook me this egg soup? I have the recipe here.",
+                "nextPhraseID":"poisonland_bela",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":15
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":31,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":55,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":60,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Do you have strawberries?",
+                "nextPhraseID":"bela_lytwing_strawberries",
+                "requires":[
+                    {
+                        "requireType":"questLatestProgress",
+                        "requireID":"fallhaven_lytwings",
+                        "value":11
+                    }
+                ]
+            },
+            {
+                "text":"Please keep these {4850} gold coins for safekeeping. Rain asked for you until he gets over his hangover, he'll come collect them when he is ready.",
+                "nextPhraseID":"bela_rain",
+                "requires":[
+                    {
+                        "requireType":"questLatestProgress",
+                        "requireID":"undertell_barricades",
+                        "value":140
+                    },
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"gold",
+                        "value":4850
+                    }
+                ]
+            }
+        ]
+    }
+]

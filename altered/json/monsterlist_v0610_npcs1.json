@@ -1,0 +1,11 @@
+[
+    {
+        "id":"gallain",
+        "name":"Gallain",
+        "iconID":"monsters_man1:0",
+        "monsterClass":"humanoid",
+        "spawnGroup":"gallain",
+        "phraseID":"gallain",
+        "droplistID":"shop_gallain"
+    }
+]

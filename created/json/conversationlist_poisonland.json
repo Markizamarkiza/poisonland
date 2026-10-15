@@ -1,43 +1,5 @@
 [
     {
-        "id":"dbg_teleport_prj_brightportdungeon",
-        "message":"  poisonland  ",
-        "replies":[
-            {
-                "text":"waytobrightport2",
-                "nextPhraseID":"dbg_teleport_prj_brightportdungeon_brightport_dungeon"
-            },
-            {
-                "text":"poisonland_cave1",
-                "nextPhraseID":"dbg_teleport_prj_brightportdungeon_brightport_dungeon86"
-            },
-            {
-                "text":"Back",
-                "nextPhraseID":"dbg_teleport"
-            }
-        ]
-    },
-    {
-        "id":"dbg_teleport_prj_brightportdungeon_brightport_dungeon",
-        "rewards":[
-            {
-                "rewardType":"mapchange",
-                "rewardID":"east",
-                "mapName":"waytobrightport2"
-            }
-        ]
-    },
-    {
-        "id":"dbg_teleport_prj_brightportdungeon_brightport_dungeon86",
-        "rewards":[
-            {
-                "rewardType":"mapchange",
-                "rewardID":"east",
-                "mapName":"poisonland_cave1"
-            }
-        ]
-    },
-    {
         "id":"brv_playing_children_10_selector",
         "replies":[
             {
@@ -22941,6 +22903,52 @@
                 "rewardType":"questProgress",
                 "rewardID":"poisonland_nondisplay",
                 "value":113
+            }
+        ]
+    },
+    {
+        "id":"poisonland_gallain",
+        "message":"I don't think so. See how many guests I have to attend to.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_egg",
+                "value":32
+            }
+        ]
+    },
+    {
+        "id":"poisonland_bela",
+        "message":"I don't think I could, sorry. I don't have much skill when it comes to cooking, but maybe Gison could help you out?",
+        "replies":[
+            {
+                "text":"I'll go visit Gison then.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":20,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I checked with Gison and Nimale and they couldn't. I'll find someone to do it hopefully.",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":20
+                    }
+                ]
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_egg",
+                "value":31
             }
         ]
     }

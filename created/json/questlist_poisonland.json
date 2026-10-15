@@ -1206,6 +1206,14 @@
                 "logText":"Hofala, the cook from Guynmart, agreed to make a pot of egg soup as long as I get some herbs from Nuik outside."
             },
             {
+                "progress":31,
+                "logText":"Bela in Fallhaven doesn't have the necessary experience to cook the egg soup for me."
+            },
+            {
+                "progress":32,
+                "logText":"Gallain at the crossroads guardhouse is too busy to cook the egg soup for me."
+            },
+            {
                 "progress":33,
                 "logText":"I received the bundle of herbs from Nuik."
             },

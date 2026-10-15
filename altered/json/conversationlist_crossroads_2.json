@@ -1,0 +1,49 @@
+[
+    {
+        "id":"gallain_1",
+        "message":"How may I help you?",
+        "replies":[
+            {
+                "text":"Do you have anything to eat around here?",
+                "nextPhraseID":"gallain_trade_1"
+            },
+            {
+                "text":"Is there any chance you could cook me this egg soup? I have the recipe here.",
+                "nextPhraseID":"poisonland_gallain",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":15
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":32,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":55,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":60,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Is there any place I can rest here?",
+                "nextPhraseID":"gallain_rest_1"
+            },
+            {
+                "text":"What is this place?",
+                "nextPhraseID":"gallain_cr_1"
+            }
+        ]
+    }
+]
