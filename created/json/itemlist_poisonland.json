@@ -5,7 +5,11 @@
         "name":"Legion shield",
         "displaytype":"ordinary",
         "category":"shld_mtl_li",
-        "description":"A standard issue shield for all Feygard garrisons across Aewhata."
+        "description":"A standard issue shield for all Feygard garrisons across Aewhata.",
+        "equipEffect":{
+            "increaseBlockChance":11,
+            "increaseDamageResistance":1
+        }
     },
     {
         "id":"brightport_feygardarmor",
