@@ -17,7 +17,13 @@
         "name":"Legion breastplate",
         "displaytype":"ordinary",
         "category":"plmail",
-        "description":"A standard issue armor for all Feygard garrisons across Aewhata."
+        "description":"A standard issue armor for all Feygard garrisons across Aewhata.",
+        "equipEffect":{
+            "increaseUseItemCost":1,
+            "increaseAttackChance":-5,
+            "increaseBlockChance":20,
+            "increaseDamageResistance":1
+        }
     },
     {
         "id":"brightport_shield2",
