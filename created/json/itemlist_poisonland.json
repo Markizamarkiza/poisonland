@@ -43,7 +43,16 @@
         "iconID":"items_armours_3:18",
         "name":"Lamellar armor",
         "displaytype":"ordinary",
-        "category":"spmail"
+        "category":"spmail",
+        "equipEffect":{
+            "increaseAttackDamage":{
+                "min":1,
+                "max":2
+            },
+            "increaseAttackChance":-4,
+            "increaseBlockChance":13,
+            "increaseDamageResistance":1
+        }
     },
     {
         "id":"poisonland_eckhartjournal",
