@@ -211,7 +211,7 @@
    eJy7KMbAcBEJUwIuDhKzYOrRzcBmHjFqCKnDpZdUPcT4mRpmUGIeNjMpMYNSM0kByPoACpJhdQ==
   </data>
  </layer>
- <objectgroup id="6" name="Mapevents">
+ <objectgroup id="6" name="Mapevents" visible="0">
   <object id="1" name="north" type="mapchange" x="128" y="0" width="448" height="32">
    <properties>
     <property name="map" value="poisonland_mountain3"/>

@@ -256,7 +256,7 @@
    eJxjYBg+4KIYKqa3fnQzRsEooDUAANHACe4=
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="south" type="mapchange" x="64" y="448" width="96" height="32">
    <properties>
     <property name="map" value="poisonland_cave6"/>

@@ -204,7 +204,7 @@
    eJzFksENACAIA53C/VdyI/8E6xU1kvBQw1Epo7c2HmcMtzZjrc4VLS4zq90FYRGe0qd6VnXSN8JS8413rj7iNQ2yP6czqMzR0ffqr6sejr6qN7f8jcwfQfc4q1Ec6oOTijUB0KSv9g==
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="nw" type="mapchange" x="0" y="64" width="32" height="128">
    <properties>
     <property name="map" value="fallhaven_se"/>

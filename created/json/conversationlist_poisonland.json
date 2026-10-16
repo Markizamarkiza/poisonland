@@ -5643,6 +5643,13 @@
                 "text":"N",
                 "nextPhraseID":"poisonland_freyja_extratrade"
             }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":44
+            }
         ]
     },
     {
@@ -22208,7 +22215,7 @@
                 "requires":[
                     {
                         "requireType":"random",
-                        "requireID":"75/100"
+                        "requireID":"75"
                     },
                     {
                         "requireType":"inventoryRemove",
@@ -22223,7 +22230,7 @@
                 "requires":[
                     {
                         "requireType":"random",
-                        "requireID":"100/100"
+                        "requireID":"100"
                     },
                     {
                         "requireType":"inventoryRemove",
@@ -22949,6 +22956,23 @@
                 "rewardType":"questProgress",
                 "rewardID":"poisonland_egg",
                 "value":31
+            }
+        ]
+    },
+    {
+        "id":"poisonland_kizzo",
+        "message":"No is my answer. Now, if I ignore you for long enough, will you leave?",
+        "replies":[
+            {
+                "text":"No need to be rude, I'll ask someone else.",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_egg",
+                "value":37
             }
         ]
     }

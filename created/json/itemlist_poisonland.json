@@ -18,10 +18,10 @@
     {
         "id":"brightport_shield2",
         "iconID":"items_reterski_1:28",
-        "name":"Remgardi steel shield",
+        "name":"Remgardian steel shield",
         "displaytype":"ordinary",
         "category":"shld_mtl_hv",
-        "description":"Forged out of expensive Remgard iron. Well designed but the wielder needs a strong arm."
+        "description":"Forged out of expensive Remgard steel. Well designed but the wielder needs a strong arm."
     },
     {
         "id":"brightport_lamellar",

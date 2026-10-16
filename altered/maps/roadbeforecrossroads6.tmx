@@ -204,7 +204,7 @@
    eJztlEsKwCAMRD1F738lb1S6KIQSMp+E0kUHgkL0ZYziPtbaf3w2Lt0jEsvL9sX9KvPpVc0hn1PMyFV6o66tpN41ujPEZ5T1hvGs1kf9Z+oyNdU3NMms5DArlsNkNHlmp57qlWF1fL7FjLls7nC7Yv+pDq/jF/FU3wqv8ze5vBPrS0Bl
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="west" type="mapchange" x="0" y="384" width="32" height="256">
    <properties>
     <property name="map" value="roadbeforecrossroads5"/>

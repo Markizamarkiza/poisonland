@@ -199,12 +199,12 @@
    eJzVUlsKgDAM8xq7/5H89SKTDdzEQi0JXcUh5sfZR5plrWk5Udq3XmeGnpe64tRa2HrNE+FblV6rDZ0jYH1aX5k4x/LLXbVPqN7jY/56cZtHOti7PfUmysHeJbKfdo7u7+d1kIv5hfRG9EQQ9cG72xv7HoXdsVH//4iv7rZNmJsb5054UQ7FkC6pyeke0/0sJ/4iXVKTAQfTgHTb2Sju8aN+9K/jiO8AlZBu/g==
   </data>
  </layer>
- <layer name="Walkable" width="25" height="20">
+ <layer name="Walkable" width="25" height="20" visible="0">
   <data encoding="base64" compression="zlib">
    eJy7KMbAcBEPBgF88uRgXIBUfdR2N7K5pLiHUv+Tq56QOaTaQ6p95PqfnPigJR5s9pAbtvj0UJJ+iHU/vvSBD5CSbqkBcPlxuAJ6+o3WYYovHRCb1olJ+5TmcWqbSywGAEAi+ts=
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="west" type="mapchange" x="0" y="320" width="32" height="256">
    <properties>
     <property name="map" value="road3"/>
@@ -234,7 +234,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="forestboar3" type="spawn" x="640" y="352" width="64" height="64">
    <properties>
     <property name="spawngroup" value="forestboar3"/>

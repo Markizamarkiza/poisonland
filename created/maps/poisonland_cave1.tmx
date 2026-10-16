@@ -240,7 +240,7 @@
    eJy7KMbAcHEUwzE2gCwOY+NSi00vNv24zMdnDzqbGDfgMpuU8CDFLlLDF5scNrWkuJVYPaSqIeRuWoYtqWYTGw+0yj+DwVxywECYSazZ1ApDSswCAABW86M=
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="south" type="mapchange" x="160" y="544" width="96" height="32">
    <properties>
     <property name="map" value="poisonland_cave3"/>

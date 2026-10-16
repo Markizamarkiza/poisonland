@@ -887,7 +887,7 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_nondisplay",
-                        "value":43
+                        "value":44
                     }
                 ]
             }
@@ -1016,12 +1016,6 @@
                         "requireType":"questProgress",
                         "requireID":"poisonland_egg",
                         "value":15
-                    },
-                    {
-                        "requireType":"questProgress",
-                        "requireID":"poisonland_egg",
-                        "value":35,
-                        "negate":true
                     },
                     {
                         "requireType":"questProgress",

@@ -220,7 +220,7 @@
    eJy7KMbAcBGIkcFFMVSMSxwmh02cGH347CKkj1S9lPgPnzw6BgCXfTNw
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="south" type="mapchange" x="96" y="320" width="32" height="32">
    <properties>
     <property name="map" value="poisonland_cave6"/>
@@ -239,7 +239,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="poisonland_crackedgargoyle" type="spawn" x="64" y="64" width="96" height="224">
    <properties>
     <property name="quantity" value="3"/>

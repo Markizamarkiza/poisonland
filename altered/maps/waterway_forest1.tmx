@@ -214,7 +214,7 @@
    eJytk1EOwDAIQnuK3f9KvdH+G8BHN5MmWxRR1P2stcVLpuIVvvVRo/EqjnKefoej+RNn0umm5hstG44T2/C475vam/qots7v/l0e5ZswU46ppy836eZDeVxc2y/hnmZDdXQ4Nacmlt5Ro6fLPdXW4FW/ru7W0gyn3EnnP+pL+6fipr2jHHSXEobsUeqB3HC7q+m9F4cKQQ==
   </data>
  </layer>
- <objectgroup id="6" name="Mapevents">
+ <objectgroup id="6" name="Mapevents" visible="0">
   <object id="1" name="west" type="mapchange" x="0" y="128" width="32" height="96">
    <properties>
     <property name="map" value="waterway10"/>

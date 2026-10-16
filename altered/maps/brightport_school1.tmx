@@ -212,7 +212,7 @@
    eJxjYGBguCg2uDEDDjcSK04NQE2z0M3D5n50cVxiAx039MQApYJxsw==
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="west" type="mapchange" x="0" y="96" width="32" height="64">
    <properties>
     <property name="map" value="brightport_school"/>

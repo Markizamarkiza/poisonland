@@ -220,7 +220,7 @@
    eJy7Kc/AcHOYY2SALobMxyWHzRxsANkcbHbiM4dY88l1Cz5/4nMHup34wocSDABsf2ep
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="basement" type="mapchange" x="96" y="96" width="32" height="32">
    <properties>
     <property name="map" value="brimhaven_oakburnmanor"/>
@@ -228,7 +228,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="poisonland_wildmazarth" type="spawn" x="160" y="96" width="352" height="160">
    <properties>
     <property name="quantity" value="3"/>

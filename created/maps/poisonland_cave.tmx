@@ -217,7 +217,7 @@
    eJy7KMbAcBENowN0eXzqCakdDuqR9ZBqPqnhSUg9NkBN9YMx/GmtHqYHmzgA8zKGdA==
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="south" type="mapchange" x="192" y="512" width="32" height="32">
    <properties>
     <property name="map" value="poisonland4"/>

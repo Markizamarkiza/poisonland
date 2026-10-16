@@ -209,7 +209,7 @@
    eJy7KMbAcHEAMAjgk8MFiFGLTw2xdpLrHnx+o4Y5AMAjQPk=
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="south" type="mapchange" x="128" y="352" width="32" height="32">
    <properties>
     <property name="map" value="brightport_school2"/>
@@ -232,7 +232,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="brightportstudent8" type="spawn" x="96" y="160" width="64" height="64">
    <properties>
     <property name="active" value="false"/>
@@ -240,7 +240,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys">
+ <objectgroup name="Keys" visible="0">
   <object name="aurelialock" type="key" x="32" y="128" width="32" height="32">
    <properties>
     <property name="phrase" value="poisonland_archive"/>

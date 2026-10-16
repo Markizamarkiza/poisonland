@@ -217,7 +217,7 @@
    eJy7KMbAcBEPxgbwqUfXSw1z8JlBiTn4zCfHPdQKM0KAFL/hch8pcUeJnyj1DynhTY20RKo5tEjnlKRJUtIFNdxEqn9xyRNrFrF2kQOoYQYMAAAghryY
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="north" type="mapchange" x="256" y="0" width="160" height="32">
    <properties>
     <property name="map" value="poisonland_mountain8"/>
