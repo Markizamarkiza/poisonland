@@ -1,7 +1,7 @@
 [
     {
         "id":"maevalia2",
-        "message":"For your sake, I urge you to leave. While we need all the help we can get, we can't take responsibility for the dangers that has befell our settlement of Charwood.",
+        "message":"For your sake, I urge you to leave. While we need all the help we can get, we can't take responsibility for the dangers that have befallen our settlement of Charwood.",
         "replies":[
             {
                 "text":"What has happened here?",
@@ -267,7 +267,7 @@
     },
     {
         "id":"maevalia_h8",
-        "message":"Though our settlement lays in ruins we are forever in your debt. Is there anything we can do to help you in return?",
+        "message":"Though our settlement lies in ruins we are forever in your debt. Is there anything we can do to help you in return?",
         "replies":[
             {
                 "text":"I'm just happy to help.",

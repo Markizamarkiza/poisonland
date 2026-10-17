@@ -108,6 +108,7 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"Stanwickquest",
+                        "value":20,
                         "negate":true
                     }
                 ]
@@ -137,7 +138,7 @@
                         "requireType":"questProgress",
                         "requireID":"Stanwickquest",
                         "value":110,
-                        "negate":true
+                        "negate":false
                     }
                 ]
             },

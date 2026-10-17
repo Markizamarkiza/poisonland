@@ -28,7 +28,8 @@
         "iconID":"items_armours_3:18",
         "name":"Lamellar armor",
         "displaytype":"ordinary",
-        "category":"spmail"
+        "category":"spmail",
+        "description":"Sturdy armor made out of several segments."
     },
     {
         "id":"poisonland_eckhartjournal",
@@ -805,7 +806,7 @@
         "name":"Especially sweet crystal berry",
         "displaytype":"ordinary",
         "category":"food",
-        "description":"A well riped crystal berry.",
+        "description":"A well ripened crystal berry.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -1237,6 +1238,7 @@
         "displaytype":"ordinary",
         "hasManualPrice":1,
         "baseMarketCost":128,
+        "category":"other",
         "description":"A small bad made of iron."
     },
     {

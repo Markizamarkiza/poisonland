@@ -1,0 +1,11 @@
+[
+    {
+        "id":"crossglen_valentina",
+        "name":"Valentina",
+        "iconID":"monsters_ld1:167",
+        "unique":1,
+        "monsterClass":"humanoid",
+        "spawnGroup":"crossglen_valentina",
+        "phraseID":"crossglen_valentina_selector"
+    }
+]

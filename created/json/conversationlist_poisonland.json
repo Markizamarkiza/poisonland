@@ -3077,7 +3077,8 @@
                 "requires":[
                     {
                         "requireType":"questProgress",
-                        "requireID":"brightport_nondisplay",
+                        "requireID":"poisonland_nondisplay",
+                        "value":114,
                         "negate":true
                     }
                 ]
@@ -4876,7 +4877,7 @@
             {
                 "rewardType":"questProgress",
                 "rewardID":"poisonland",
-                "value":25
+                "value":20
             }
         ]
     },
@@ -17764,7 +17765,7 @@
     },
     {
         "id":"poisonland_fungus_dingus1",
-        "message":"That fungus is a dingus. Dak likes it I don't, that's why it's away from my garden. You can have a bite, heh.",
+        "message":"That fungus is a dingus. Dark likes it I don't, that's why it's away from my garden. You can have a bite, heh.",
         "switchToNPC":"poisonland_oublig",
         "replies":[
             {
@@ -18269,7 +18270,7 @@
     },
     {
         "id":"poisonland_fungus_mongus1",
-        "message":"That fungus is a mongus. Have a bite then try and speak. I feed Dak it when he nags. He can't tell it apart from his favorites.",
+        "message":"That fungus is a mongus. Have a bite then try and speak. I feed Dark it when he nags. He can't tell it apart from his favorites.",
         "switchToNPC":"poisonland_oublig",
         "replies":[
             {
@@ -19321,7 +19322,7 @@
     },
     {
         "id":"poisonland_dak20",
-        "message":"Dak and the rest of the tribe grin. They drop what they're doing and line up in front of the goblin. One by one, they each give him a slap.",
+        "message":"Dark and the rest of the tribe grin. They drop what they're doing and line up in front of the goblin. One by one, they each give him a slap.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -20082,7 +20083,7 @@
             {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg1",
-                "mapName":"minerhouse1\t"
+                "mapName":"minerhouse1"
             },
             {
                 "rewardType":"removeSpawnArea",
@@ -20363,23 +20364,6 @@
             {
                 "text":"N",
                 "nextPhraseID":"poisonland_maevalia3"
-            }
-        ]
-    },
-    {
-        "id":"poisonland_deleteme4",
-        "message":"Did it work? (If you reply yes the game should crash)",
-        "replies":[
-            {
-                "text":"yes",
-                "nextPhraseID":"poisonland_deleteme5"
-            }
-        ],
-        "rewards":[
-            {
-                "rewardType":"mapchange",
-                "rewardID":"north",
-                "mapName":"waytobrightport23"
             }
         ]
     },
@@ -22827,7 +22811,7 @@
         "message":"[The girl sleeps peacefully as ever.]",
         "replies":[
             {
-                "text":"I'm glad shes okay.",
+                "text":"I'm glad she's okay.",
                 "nextPhraseID":"X"
             }
         ]

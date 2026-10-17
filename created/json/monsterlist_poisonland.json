@@ -144,6 +144,7 @@
         "iconID":"monsters_tometik10:31",
         "maxHP":230,
         "moveCost":5,
+        "monsterClass":"construct",
         "attackDamage":{
             "min":6,
             "max":14
@@ -303,6 +304,7 @@
         "maxHP":175,
         "moveCost":5,
         "monsterClass":"animal",
+        "movementAggressionType":"protectSpawn",
         "attackDamage":{
             "min":0,
             "max":22
