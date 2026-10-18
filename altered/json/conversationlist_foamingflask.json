@@ -8,6 +8,14 @@
                 "nextPhraseID":"ff_cook_3"
             },
             {
+                "text":"That smells horrible. What are you cooking?",
+                "nextPhraseID":"ff_cook_2"
+            },
+            {
+                "text":"That smells wonderful. What are you cooking?",
+                "nextPhraseID":"ff_cook_2"
+            },
+            {
                 "text":"Is there any chance you could cook me this egg soup? I have the recipe here.",
                 "nextPhraseID":"poisonland_foaming",
                 "requires":[
@@ -58,14 +66,6 @@
                         "negate":true
                     }
                 ]
-            },
-            {
-                "text":"That smells horrible. What are you cooking?",
-                "nextPhraseID":"ff_cook_2"
-            },
-            {
-                "text":"That smells wonderful. What are you cooking?",
-                "nextPhraseID":"ff_cook_2"
             }
         ]
     },

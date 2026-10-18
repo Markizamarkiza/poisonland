@@ -8,6 +8,14 @@
                 "nextPhraseID":"gallain_trade_1"
             },
             {
+                "text":"Is there any place I can rest here?",
+                "nextPhraseID":"gallain_rest_1"
+            },
+            {
+                "text":"What is this place?",
+                "nextPhraseID":"gallain_cr_1"
+            },
+            {
                 "text":"Is there any chance you could cook me this egg soup? I have the recipe here.",
                 "nextPhraseID":"poisonland_gallain",
                 "requires":[
@@ -29,14 +37,6 @@
                         "negate":true
                     }
                 ]
-            },
-            {
-                "text":"Is there any place I can rest here?",
-                "nextPhraseID":"gallain_rest_1"
-            },
-            {
-                "text":"What is this place?",
-                "nextPhraseID":"gallain_cr_1"
             }
         ]
     }

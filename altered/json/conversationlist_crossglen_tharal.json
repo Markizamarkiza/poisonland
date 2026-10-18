@@ -4,12 +4,8 @@
         "message":"Walk in the glow of the Shadow, my child. If you've come with a sickness or a stomach ache, I'm afraid I don't have any bonemeal potions anymore. Only the regular ones.",
         "replies":[
             {
-                "text":"Show me what you have to trade.",
+                "text":"Do you have anything to trade?",
                 "nextPhraseID":"S"
-            },
-            {
-                "text":"Do you have anything else for food poisoning?",
-                "nextPhraseID":"tharal_antifoodp1"
             },
             {
                 "text":"What can you tell me about bonemeal?",
@@ -22,6 +18,10 @@
                         "negate":true
                     }
                 ]
+            },
+            {
+                "text":"Do you have anything else for food poisoning?",
+                "nextPhraseID":"tharal_antifoodp1"
             },
             {
                 "text":"What can you tell me about bonemeal?",
