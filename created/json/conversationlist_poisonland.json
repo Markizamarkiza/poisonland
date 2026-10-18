@@ -16966,7 +16966,7 @@
     },
     {
         "id":"poisonland_tabeth3",
-        "message":"It's been a while since I saw someone other than my dad."
+        "message":"It's been a while since I saw someone other than my big brother."
     },
     {
         "id":"poisonland_beltran",
@@ -17234,7 +17234,7 @@
     },
     {
         "id":"poisonland_bridgebreak1",
-        "message":"You find yourself washed up beside the stream inside a cave. Everything after the fall is a hazy memory. But you are safe for now.",
+        "message":"Everything after the fall is a hazy memory. But you are safe for now.",
         "replies":[
             {
                 "text":"That was close, I can't swim!",
