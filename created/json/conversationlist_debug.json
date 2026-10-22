@@ -24,8 +24,8 @@
         "rewards":[
             {
                 "rewardType":"mapchange",
-                "rewardID":"south",
-                "mapName":"charwood_east4"
+                "rewardID":"cave",
+                "mapName":"charwood_east1"
             }
         ]
     },
