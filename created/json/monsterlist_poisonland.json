@@ -31,7 +31,6 @@
             "min":5,
             "max":14
         },
-        "spawnGroup":"",
         "horizontalFlipChance":50,
         "phraseID":"poisonland_firespirit_selector",
         "attackCost":5,
@@ -55,7 +54,6 @@
         "id":"poisonland_scientist",
         "name":"Eckhart",
         "iconID":"monsters_johny:19",
-        "spawnGroup":"",
         "phraseID":"poisonland_eckhart"
     },
     {
