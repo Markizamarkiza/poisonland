@@ -4,6 +4,30 @@
         "message":"***  poisonland  ***",
         "replies":[
             {
+                "text":"Heiter",
+                "nextPhraseID":"dbg_teleport_prj_heiter"
+            },
+            {
+                "text":"Charwood cave entry 1",
+                "nextPhraseID":"dbg_teleport_prj_charwood_cave_1"
+            },
+            {
+                "text":"Charwood cave entry 2",
+                "nextPhraseID":"dbg_teleport_prj_charwood_cave_2"
+            },
+            {
+                "text":"Charwood settlement",
+                "nextPhraseID":"dbg_teleport_prj_charwood_settlement"
+            },
+            {
+                "text":"Maevalia",
+                "nextPhraseID":"dbg_teleport_prj_charwood_maevalia"
+            },
+            {
+                "text":"Poisonland cave",
+                "nextPhraseID":"dbg_teleport_prj_charwood_poisonland_cave"
+            },
+            {
                 "text":"Back",
                 "nextPhraseID":"dbg"
             }
