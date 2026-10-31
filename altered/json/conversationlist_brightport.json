@@ -797,12 +797,7 @@
     },
     {
         "id":"brightport_frederich2",
-        "message":"It's only a matter of time before he spits out the names of his accomplices.",
-        "replies":[
-            {
-                "nextPhraseID":"X"
-            }
-        ]
+        "message":"It's only a matter of time before he spits out the names of his accomplices."
     },
     {
         "id":"brightport_lockedclass",
@@ -925,6 +920,11 @@
                         "requireID":"brightport_nondisplay",
                         "value":258,
                         "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_bakeryquest",
+                        "value":110
                     }
                 ]
             },
@@ -981,7 +981,14 @@
             },
             {
                 "text":"No reason to look at it by this point.",
-                "nextPhraseID":"X"
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"Stanwickquest",
+                        "value":110
+                    }
+                ]
             }
         ]
     },
@@ -997,13 +1004,21 @@
                         "requireType":"questProgress",
                         "requireID":"Stanwickquest",
                         "value":110,
-                        "negate":true
+                        "negate":false
                     }
                 ]
             },
             {
                 "text":"Now's not the time for reading.",
-                "nextPhraseID":"X"
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"Stanwickquest",
+                        "value":110,
+                        "negate":true
+                    }
+                ]
             }
         ]
     },
@@ -1882,6 +1897,94 @@
                 "rewardType":"questProgress",
                 "rewardID":"brightport_nondisplay",
                 "value":231
+            }
+        ]
+    },
+    {
+        "id":"brightport_franz1",
+        "message":"I am currently busy grading today's assignment papers. If you have any questions, please write them down and bring them to me.",
+        "switchToNPC":"brightportnpc4",
+        "replies":[
+            {
+                "text":"[Give written note]",
+                "nextPhraseID":"brightport_franz2",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"brightport_note",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"Could you tell me what you know about the library theft?",
+                "nextPhraseID":"brightport_franz6",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"brightport_nondisplay",
+                        "value":45,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"Stanwickquest",
+                        "value":25
+                    }
+                ]
+            },
+            {
+                "text":"Never mind, that's too much hassle.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"Stanwickquest",
+                        "value":45,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I have no more questions.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"Stanwickquest",
+                        "value":45
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"brightport_student_2",
+        "message":"I would rather work on these terrible assignments than be in that Feygard professor's history class.",
+        "switchToNPC":"brightportstudent10",
+        "replies":[
+            {
+                "text":"Can you tell me who this professor is?",
+                "nextPhraseID":"brightport_student_2_reply",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"brightport_nondisplay",
+                        "value":224,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"You must mean Frederich?",
+                "nextPhraseID":"poisonland_laurenz",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"brightport_nondisplay",
+                        "value":224
+                    }
+                ]
             }
         ]
     }

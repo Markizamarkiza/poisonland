@@ -226,7 +226,7 @@
    eJy7KMbAcBGIkcFFMVSMS5wUNbQ2H58aYvTC1BFyO7o/iBHDp4YY9djUkauPVLWE9BMTv6SkBUrinxrmk+J+YswFAFo9a2I=
   </data>
  </layer>
- <objectgroup name="Mapevents" visible="0">
+ <objectgroup name="Mapevents">
   <object name="stairs" type="mapchange" x="32" y="128" width="32" height="32">
    <properties>
     <property name="map" value="charwood_oakburnmanor"/>
@@ -269,7 +269,7 @@
     <property name="place" value="north"/>
    </properties>
   </object>
-  <object name="poisonland_leaderspawn" type="script" x="576" y="0" width="64" height="32">
+  <object name="poisonland_leaderspawn" type="script" x="576" y="32" width="64" height="32">
    <properties>
     <property name="when" value="enter"/>
    </properties>

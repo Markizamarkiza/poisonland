@@ -231,7 +231,7 @@
    eJy7KMbAcBGIYeCiGCYmVQ4XoEQOHwYAO0kWkA==
   </data>
  </layer>
- <objectgroup name="Mapevents" visible="0">
+ <objectgroup name="Mapevents">
   <object name="west" type="mapchange" x="0" y="96" width="32" height="96">
    <properties>
     <property name="map" value="charwood_manor0"/>
@@ -242,6 +242,11 @@
    <properties>
     <property name="map" value="charwood_manor9"/>
     <property name="place" value="south"/>
+   </properties>
+  </object>
+  <object name="poisonland_removekey_script" type="script" x="32" y="96" width="32" height="96">
+   <properties>
+    <property name="when" value="enter"/>
    </properties>
   </object>
  </objectgroup>
@@ -258,7 +263,7 @@
   </object>
  </objectgroup>
  <objectgroup name="Keys" visible="0">
-  <object name="Object" type="key" x="64" y="32" width="64" height="32">
+  <object name="removekey" type="key" x="64" y="32" width="64" height="32">
    <properties>
     <property name="phrase" value="poisonland_vault"/>
     <property name="requireId" value="poisonland_nondisplay"/>

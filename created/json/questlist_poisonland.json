@@ -587,6 +587,14 @@
             {
                 "progress":114,
                 "logText":"met and spoke with rubiano"
+            },
+            {
+                "progress":115,
+                "logText":"vault key delete"
+            },
+            {
+                "progress":116,
+                "logText":"rusty key delete"
             }
         ]
     },

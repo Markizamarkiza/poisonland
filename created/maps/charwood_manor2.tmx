@@ -234,7 +234,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn" visible="0">
+ <objectgroup name="Spawn">
   <object name="poisonland_shaman" type="spawn" x="96" y="128" width="96" height="64">
    <properties>
     <property name="respawnspeed" value="0"/>
@@ -251,8 +251,9 @@
     <property name="spawngroup" value="poisonland_punygoblin"/>
    </properties>
   </object>
-  <object name="poisonland_hobgoblin" type="spawn" x="64" y="96" width="160" height="160">
+  <object name="poisonland_hobgoblin" type="spawn" x="160" y="128" width="64" height="96">
    <properties>
+    <property name="quantity" value="2"/>
     <property name="spawngroup" value="poisonland_hobgoblin"/>
    </properties>
   </object>

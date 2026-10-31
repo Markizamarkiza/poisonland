@@ -230,5 +230,12 @@
         "iconID":"monsters_ld1:188",
         "unique":1,
         "phraseID":"brightport_dibella"
+    },
+    {
+        "id":"brightportstudent10",
+        "name":"Laurenz",
+        "iconID":"monsters_ld1:134",
+        "spawnGroup":"",
+        "phraseID":"brightport_student_2"
     }
 ]

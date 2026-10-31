@@ -3755,7 +3755,7 @@
     },
     {
         "id":"poisonland_lecture4",
-        "message":"Good answer Aurelia. Indeed, last time we covered the entry of the Northern coalition into the war, marking the beginning of the third period of the Noble Wars. Today we will continue in much the same vein and continue from where we left off. Everyone, open your textbooks to the chapter titled \"The Taking of Brimhaven\" on page 258.",
+        "message":"Good answer Aurelia. Indeed, last time we covered the entry of the Northern coalition into the war, marking the beginning of the 'Third period of the Noble Wars' Today we will continue in much the same vein and continue from where we left off. Everyone, turn to the textbooks on your table and find the chapter titled \"The Taking of Brimhaven\" on page 258.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -3771,7 +3771,7 @@
                 ]
             },
             {
-                "text":"I don't have a textbook...",
+                "text":"I'd rather use my own, but I don't have one...",
                 "nextPhraseID":"poisonland_lecture4_selector",
                 "requires":[
                     {
@@ -3850,7 +3850,7 @@
     },
     {
         "id":"poisonland_lecture_aurelia",
-        "message":"Good thing I always carry two with me. I can share one with my fellow lover of history!",
+        "message":"I agree, it is quite uncomfortable having to share the textbook, as I'm used to having it all to myself. Good thing I always carry mine with me! I can share it with a fellow lover of history!",
         "switchToNPC":"brightportstudent8",
         "replies":[
             {
@@ -3873,7 +3873,7 @@
     },
     {
         "id":"poisonland_lecture_regnal1",
-        "message":"Eh, I'm not giving you mine. I hide my head behind it when I sleep.",
+        "message":"Eh, I'm not letting you use the one on my table. I hide my head behind it when I sleep.",
         "switchToNPC":"brightportstudent4",
         "replies":[
             {
@@ -3889,13 +3889,13 @@
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_lecture7"
+                "nextPhraseID":"poisonland_lecture7alt"
             }
         ]
     },
     {
         "id":"poisonland_lecture7",
-        "message":"Furthermore, five years of rationing have weakened us beyond our capacity for further resistance, but we have come to tell you this. Though the Easterners remain strong, within our meager capabilities we pledge to the venerable city our utmost allegiance and strength, so that peace may return to Aewhata and the injustice done against the Shadow at the hands of those who would rather see Dhayavar burn than prosper may be corrected.\n\nOnce the forces of Feygard are within sight of the river, we shall announce this decision to the public. Undoubtedly, we shall hold until your honorable aid arrives.\n\nSigned,\n\nAlka, Oakburn, Tloni, and the Council of the Eastern Side.\"",
+        "message":"Once the forces of Feygard are within sight of the river, we shall announce this decision to the public. Undoubtedly, we shall hold until your honorable aid arrives.\n\nSigned,\n\nAlka, Oakburn, Tloni, and the Council of the Eastern Side.\"",
         "replies":[
             {
                 "text":"N",
@@ -4088,7 +4088,7 @@
     },
     {
         "id":"poisonland_lecture12",
-        "message":"Everyone, open your textbooks to the chapter titled \"Battle of Brightport\" on page 272.",
+        "message":"Everyone, turn to the textbooks on your table and find the chapter titled \"Battle of Brightport\" on page 272.",
         "replies":[
             {
                 "text":"Good thing I have my textbook from Aurelia.",
@@ -4423,7 +4423,7 @@
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_lecture23"
+                "nextPhraseID":"poisonland_lecture23alt"
             }
         ]
     },
@@ -4472,13 +4472,13 @@
         "replies":[
             {
                 "text":"Seems like it.",
-                "nextPhraseID":"poisonland_lecture23"
+                "nextPhraseID":"poisonland_lecture23alt"
             }
         ]
     },
     {
         "id":"poisonland_lecture23",
-        "message":"Tch, you and your Nor City ilk have no manners... With this, today's lecture will end. Six years of fighting and Eight of venerable rule by our King Geomyr. Today marks the fourteenth year since the death of King Luthor and the end of the Era of Prosperity. Next time you will learn about the Battle of the Duleian, the Siege of Stoutford, and the signing of the Treaty of Fallhaven. You are free to go.",
+        "message":"With this, today's lecture will end. Six years of fighting and Eight of venerable rule by our King Geomyr. Today marks the fourteenth year since the death of King Luthor and the end of the Era of Prosperity. Next time you will learn about the Battle of the Duleian, the Siege of Stoutford, and the signing of the Treaty of Fallhaven. You are free to go.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4601,7 +4601,7 @@
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_lecture23"
+                "nextPhraseID":"poisonland_lecture23alt"
             }
         ]
     },
@@ -6411,11 +6411,11 @@
     },
     {
         "id":"poisonland_ysolde6",
-        "message":"You would? Thank you! I already have an idea of what we can do. Hortensia's astronomy classes take place in the same room as the baking classes. She cleans it the day before and locks the door so no one makes a mess. I usually wouldn't mind taking a break for a day, but today is different.",
+        "message":"You would? Thank you! I already have an idea of what we can do.",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_ysolde7"
+                "nextPhraseID":"poisonland_ysolde6alt"
             }
         ]
     },
@@ -6961,7 +6961,7 @@
     },
     {
         "id":"poisonland_jalmor5",
-        "message":"Yes, I have wood to sell. I only cut large logs though. I don't sell kindling. Where I grew up in Sullengard, I had to go into the forest to gather branches for kindling. You kids should be doing that too.",
+        "message":"Yes, I have wood to sell. I only cut large logs though. I don't sell kindling. Where I grew up in Sullengard, I had to go into the forest to gather branches for kindling. You kids ought to be doing that too.",
         "replies":[
             {
                 "text":"N",
@@ -6999,7 +6999,7 @@
     },
     {
         "id":"poisonland_ysolde23",
-        "message":"Two or three logs will suffice. Make sure you don't tire yourself carrying them. We'll still have to light the oven once I have the dough ready."
+        "message":"Two or three logs will suffice. Make sure you don't tire yourself carrying them. We'll still have work to do once I have the dough ready."
     },
     {
         "id":"poisonland_ysolde24",
@@ -7059,6 +7059,10 @@
         "id":"poisonland_ysolde28",
         "message":"Teaching you is the least I can do after all your help!",
         "replies":[
+            {
+                "text":"Easy as pie!",
+                "nextPhraseID":"poisonland_ysolde_tutorial6"
+            },
             {
                 "text":"I'll give it a shot.",
                 "nextPhraseID":"X"
@@ -11333,7 +11337,7 @@
     },
     {
         "id":"poisonland_oven8",
-        "message":"Here's the kindling I brought. To start the fire, place the hay in the fireplace first, then the sticks on top. Strike at it with the flint and steel until the hay catches a spark.",
+        "message":"Here's some kindling I brought. To start the fire, place the hay in the fireplace first, then the sticks on top. Strike at it with the flint and steel until the hay catches a spark.",
         "switchToNPC":"brightportstudent2",
         "replies":[
             {
@@ -12436,7 +12440,7 @@
     },
     {
         "id":"poisonland_dough8",
-        "message":"You've seen that? Please don't tell anyone, $playername. For you I meant beetle jam, not what I used!",
+        "message":"You've seen that? Please don't tell anyone, $playername. For you I meant something simple like beetle jam, not what I used!",
         "replies":[
             {
                 "text":"N",
@@ -12832,6 +12836,12 @@
                         "requireID":"wild_berry3",
                         "value":1,
                         "negate":true
+                    },
+                    {
+                        "requireType":"questLatestProgress",
+                        "requireID":"poisonland_baking",
+                        "value":38,
+                        "negate":true
                     }
                 ]
             }
@@ -12881,7 +12891,7 @@
     },
     {
         "id":"poisonland_dough16",
-        "message":"The rolls are finished. We used two green apples, so they might be a bit sour. Sour fruits tend to overpower the flavor of sweet ones, so choose which ingredients you mix carefully, or you might waste some nice ingredients. Either way, I'm so excited! Let's put the rolls in the oven, $playername!",
+        "message":"The rolls are finished. We used two green apples, so they might turn out a bit sour. Sour fruits tend to overpower the flavor of sweet ones, so choose which ingredients you mix carefully, or you might waste some nice ingredients. Either way, I'm so excited! Let's put the rolls in the oven, $playername!",
         "switchToNPC":"brightportstudent2",
         "replies":[
             {
@@ -13512,6 +13522,12 @@
                         "requireID":"wild_berry3",
                         "value":1,
                         "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_baking",
+                        "value":38,
+                        "negate":true
                     }
                 ]
             }
@@ -13837,6 +13853,12 @@
                         "requireType":"inventoryKeep",
                         "requireID":"wild_berry3",
                         "value":1,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_baking",
+                        "value":39,
                         "negate":true
                     }
                 ]
@@ -15949,14 +15971,14 @@
     },
     {
         "id":"poisonland_oven_achievement",
-        "message":"You stand before the oven and a strange sense of realization hits, you've baked enough times to understand this feeling yourself. - You've made every possible combination of ingredients, recipes, and heat. there are no new discoveries to make.",
+        "message":"You stand before the oven and a strange sense of realization hits, you've baked enough times to understand what this feeling is. - You've use every possible combination of ingredients, recipes, and heat. there are no new discoveries to make.",
         "replies":[
             {
                 "text":"Yet the baking shall persist.",
                 "nextPhraseID":"poisonland_oven0"
             },
             {
-                "text":"Dang, I need a breath of fresh air. This revelation is too much.",
+                "text":"I need a breath of fresh air. This revelation is too much.",
                 "nextPhraseID":"X"
             }
         ],
@@ -17374,6 +17396,13 @@
                 "text":"The waters below look terrifying. It's good to know where to be careful. [Hop over the gap]",
                 "nextPhraseID":"poisonland_bridgebreak5"
             }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":70
+            }
         ]
     },
     {
@@ -17384,11 +17413,6 @@
                 "rewardType":"questProgress",
                 "rewardID":"poisonland_nondisplay",
                 "value":69
-            },
-            {
-                "rewardType":"questProgress",
-                "rewardID":"poisonland_nondisplay",
-                "value":70
             },
             {
                 "rewardType":"mapchange",
@@ -18529,7 +18553,7 @@
                     {
                         "requireType":"factionScore",
                         "requireID":"poisonland_cat",
-                        "value":3,
+                        "value":6,
                         "negate":true
                     }
                 ]
@@ -18541,7 +18565,7 @@
                     {
                         "requireType":"factionScore",
                         "requireID":"poisonland_cat",
-                        "value":3
+                        "value":6
                     }
                 ]
             }
@@ -19235,7 +19259,7 @@
     },
     {
         "id":"poisonland_dak14",
-        "message":"The shamans who received Thukuzun's powers cast a spell to force our whole clan to revere the fiery dragon as a deity. The heat became unbearable, so we began prodding the ceilings and made cracks where whispers could be heard. Soon the miners found the cracks and began digging. They opened a hole, and Thukuzun's breath escaped, burning most of them to ash.",
+        "message":"The shamans who received Thukuzun's powers cast a spell forcing our whole clan to revere the fiery dragon as a deity. The heat became unbearable, so we began prodding the ceilings and conjured symbols where whispers could be heard. Soon the miners found them and began digging. They opened a hole, and Thukuzun's breath escaped, burning most of them to ash.",
         "replies":[
             {
                 "text":"N",
@@ -19245,7 +19269,7 @@
     },
     {
         "id":"poisonland_dak15",
-        "message":"I implored my fellow shamans to discard the dragon's power and live freely once again, but they ignored me. They wanted to capture humans and offer them to Thukuzun in exchange for even more power. Taking the opportunity, I wiped the influence of their spells from the minds of my tribe, and we took refuge here.",
+        "message":"I implored my fellow shamans to discard the dragon's power and live freely once again, but they ignored me. They wanted to capture humans and offer them to Thukuzun in exchange for even more power. Taking the opportunity, I wiped the influence of their spells from the minds of a select few, and we took refuge here.",
         "replies":[
             {
                 "text":"N",
@@ -19277,7 +19301,7 @@
         "replies":[
             {
                 "text":"So the other goblins are still under the Shaman's influence?",
-                "nextPhraseID":"poisonland_dak18"
+                "nextPhraseID":"poisonland_dak18alt"
             },
             {
                 "text":"I defeated that former master of yours. It was nothing but bone.",
@@ -19294,7 +19318,7 @@
     },
     {
         "id":"poisonland_dak18",
-        "message":"Indeed, they follow Dartax and use their powers to strengthen him. If you are to face Dartax, you have to take out the shamans, else the fight would be unwinnable.",
+        "message":"The shamans follow Dartax and use their powers to strengthen him. If you are to face Dartax, you have to take out the shamans, else the fight would be unwinnable.",
         "replies":[
             {
                 "text":"Find the shamans and defeat them. Understood.",
@@ -20980,11 +21004,25 @@
         "replies":[
             {
                 "text":"[Use the vault key.]",
-                "nextPhraseID":"poisonland_box2"
+                "nextPhraseID":"poisonland_box2",
+                "requires":[
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"poisonland_key1",
+                        "value":1
+                    }
+                ]
             },
             {
                 "text":"[Use the rusty key.]",
-                "nextPhraseID":"poisonland_box3"
+                "nextPhraseID":"poisonland_box3",
+                "requires":[
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"poisonland_key2",
+                        "value":1
+                    }
+                ]
             }
         ]
     },
@@ -21443,7 +21481,7 @@
     },
     {
         "id":"poisonland_frederich4",
-        "message":"That's Evelina, the daughter of a good friend of mine. She is an earnest and diligent student, the likes of which those other dimwits could never be.",
+        "message":"That's Evelina, the daughter of a good friend of mine. She is an earnest and diligent student, the likes of which some dimwits here could never be.",
         "replies":[
             {
                 "text":"N",
@@ -21494,7 +21532,7 @@
     },
     {
         "id":"poisonland_frederich8",
-        "message":"When I first came here from Feygard, our group arrived in Brimhaven around midday, and we decided to rest for the day. We stopped at a local establishment and were served soup made mainly with duck eggs. It made our tiredness fade, and we continued travelling, covering a great distance that day.",
+        "message":"When I first travelled towards here Feygard, our group arrived in Brimhaven around midday, and we decided to rest for the day. We stopped at a local establishment and were served soup made mainly with duck eggs. It made our tiredness fade, and we continued travelling, covering a great distance that day.",
         "replies":[
             {
                 "text":"N",
@@ -21862,7 +21900,7 @@
     },
     {
         "id":"poisonland_kendelow1",
-        "message":"But those spices it uses are rarely delivered here, only once a month by shipment. If you've got 200 gold on you, that should cover the cost. I'll need the duck eggs too, 2 of them.",
+        "message":"But those spices it uses are rarely delivered here, once a month by shipment. If you've got 200 gold on you, that should cover the cost. I'll need the duck eggs too, two of them.",
         "replies":[
             {
                 "text":"Certainly, it's no problem.",
@@ -21888,6 +21926,17 @@
                         "requireType":"inventoryKeep",
                         "requireID":"gold",
                         "value":200,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"I'll be back with the eggs.",
+                "requires":[
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"eggs_duck",
+                        "value":2,
                         "negate":true
                     }
                 ]
@@ -21954,8 +22003,7 @@
     },
     {
         "id":"poisonland_hofala1",
-        "message":"I see, I see. I could cook this for you. It seems like an interesting test of my skill to get the timing right. But these spices are a real problem, I used most of them for the wedding. If you ask Nuik outside, maybe he could substitute some herbs for them.",
-        "switchToNPC":"guynmart_nuik",
+        "message":"I see, I see. I could cook this for you. It seems like an interesting test of my skill to get the timing right. But these spices are a real problem, I used up most of my supply for the wedding. If you ask Nuik outside, maybe he could substitute some herbs for them",
         "rewards":[
             {
                 "rewardType":"questProgress",
@@ -22384,10 +22432,10 @@
     },
     {
         "id":"poisonland_anklebiterstew1",
-        "message":"As you walk down the road you suddenly begin feeling dizzy, and a very bitter taste raises to your mouth from the depths of your stomach.",
+        "message":"As you walk down the road you suddenly begin feeling dizzy, and a very bitter taste raises up to your mouth from the depths of your stomach.",
         "replies":[
             {
-                "text":"Blergh! I think I have food poisoning from that anklebiter stew I tried.",
+                "text":"Blergh! I must have gotten food poisoning from that anklebiter stew I tried.",
                 "nextPhraseID":"X"
             }
         ],
@@ -22474,7 +22522,7 @@
     },
     {
         "id":"poisonland_frederich15",
-        "message":"Grrr, the Headmaster forgave you. And even though Evelina seems to be doing fine now, I haven't forgiven you for that.",
+        "message":"Grrr, the Headmaster forgave you. Even though Evelina seems to be doing fine now, I haven't forgiven you for that.",
         "replies":[
             {
                 "text":"Can we put that aside for a bit? I wish to ask about the student who stood up at the end of the lecture.",
@@ -22523,7 +22571,7 @@
         "message":"That was horrifying, $playername! What is it that you gave Evelina to drink?!",
         "replies":[
             {
-                "text":"[Oh shoot, the cook at the Foaming Flask must have given me Anklebiter stew instead.]",
+                "text":"[Oh shot! The cook at the Foaming Flask must have given me Anklebiter stew by accident!]",
                 "nextPhraseID":"poisonland_frederich18",
                 "requires":[
                     {
@@ -22575,7 +22623,7 @@
     },
     {
         "id":"poisonland_frederich19",
-        "message":"His name is Eiden. He's one of the most difficult students I've ever had to work with, aside from you. When it comes to how long he's been doing it compared to you, he takes the cake.",
+        "message":"His name is Eiden. He's one of the most difficult students I've ever had to work with, aside from you. When it comes to how long he's been at it comparatively, he takes the cake.",
         "replies":[
             {
                 "text":"N",
@@ -22605,7 +22653,7 @@
     },
     {
         "id":"poisonland_frederich22",
-        "message":"after school. You'd feel right at home in their company.\n\nHe and the rest of his Nor City brethren stick together at the bakery after school. You'd feel right at home in their company.\n",
+        "message":"after school. You'd feel right at home in their company.\n\nHe and the rest of his Nor City brethren stick together at the bakery after class. You'd feel right at home in their company.",
         "replies":[
             {
                 "text":"OK, you're right. Sorry about Evelina. I won't bother you anymore.",
@@ -22721,6 +22769,7 @@
         "switchToNPC":"brightportstudent9",
         "replies":[
             {
+                "text":"N",
                 "nextPhraseID":"poisonland_evelina4"
             }
         ]
@@ -22957,6 +23006,137 @@
                 "rewardType":"questProgress",
                 "rewardID":"poisonland_egg",
                 "value":37
+            }
+        ]
+    },
+    {
+        "id":"poisonland_lecture23alt",
+        "message":"Tch, you and your Nor City ilk have no manners...",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_lecture23"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_lecture7alt",
+        "message":"Furthermore, five years of rationing have weakened us beyond our capacity for further resistance, but we have come to tell you this. Though the Easterners remain strong, within our meager capabilities we pledge to the venerable city our utmost allegiance and strength, so that peace may return to Aewhata and the injustice done against the Shadow at the hands of those who would rather see Dhayavar burn than prosper may be corrected...",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_lecture7"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_laurenz",
+        "message":"Yes, Frederich. He was sent here as a teacher after Lord Geomyr took the throne. Though that was long before I came here. I only heard about it from my upperclassmen.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"brightport_student_2_reply1"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_ysolde6alt",
+        "message":"Hortensia's astronomy classes take place in the same room as the baking classes. She cleans it the day before and locks the door so no one makes a mess. I usually wouldn't mind taking a break for a day, but today is different.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_ysolde7"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_removekey_script",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_removekey_script1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":100
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":115,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"poisonland_key1",
+                        "value":1
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_removekey_script2",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":100
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":116,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"poisonland_key2",
+                        "value":1
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_removekey_script1",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_removekey_script"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":115
+            }
+        ]
+    },
+    {
+        "id":"poisonland_removekey_script2",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_removekey_script"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":116
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak18alt",
+        "message":"Indeed, but you can ignore that useless rabble. The ones you should focus your attention on are the shamans.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dak18"
             }
         ]
     }
