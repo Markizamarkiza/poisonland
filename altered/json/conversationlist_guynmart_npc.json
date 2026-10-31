@@ -21,6 +21,33 @@
                 ]
             },
             {
+                "text":"The steward told me you could give me some bread.",
+                "nextPhraseID":"guynmart_cook_30",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"guynmart",
+                        "value":40
+                    }
+                ]
+            },
+            {
+                "text":"I would like to see Lady Hannah.",
+                "nextPhraseID":"guynmart_cook_40",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"guynmart",
+                        "value":62,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Can I buy some provisions?",
+                "nextPhraseID":"guynmart_cook_50"
+            },
+            {
                 "text":"Is there any chance you could cook me this egg soup? I have the recipe here.",
                 "nextPhraseID":"poisonland_hofala",
                 "requires":[
@@ -49,33 +76,6 @@
                         "negate":true
                     }
                 ]
-            },
-            {
-                "text":"The steward told me you could give me some bread.",
-                "nextPhraseID":"guynmart_cook_30",
-                "requires":[
-                    {
-                        "requireType":"questProgress",
-                        "requireID":"guynmart",
-                        "value":40
-                    }
-                ]
-            },
-            {
-                "text":"I would like to see Lady Hannah.",
-                "nextPhraseID":"guynmart_cook_40",
-                "requires":[
-                    {
-                        "requireType":"questProgress",
-                        "requireID":"guynmart",
-                        "value":62,
-                        "negate":true
-                    }
-                ]
-            },
-            {
-                "text":"Can I buy some provisions?",
-                "nextPhraseID":"guynmart_cook_50"
             }
         ]
     },

@@ -16,6 +16,10 @@
                 "nextPhraseID":"kendelow_room_1"
             },
             {
+                "text":"Actually, I am wondering if it would be possible if I could cook some meat in your kitchen?",
+                "nextPhraseID":"kendelow_meat"
+            },
+            {
                 "text":"Is there any chance you could cook me this egg soup? I have the recipe here.",
                 "nextPhraseID":"poisonland_kendelow",
                 "requires":[
@@ -31,10 +35,6 @@
                         "negate":true
                     }
                 ]
-            },
-            {
-                "text":"Actually, I am wondering if it would be possible if I could cook some meat in your kitchen?",
-                "nextPhraseID":"kendelow_meat"
             }
         ]
     },

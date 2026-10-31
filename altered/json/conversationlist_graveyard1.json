@@ -8,17 +8,6 @@
                 "nextPhraseID":"X"
             },
             {
-                "text":"How about some hay?",
-                "nextPhraseID":"poisonland_hayselector",
-                "requires":[
-                    {
-                        "requireType":"questProgress",
-                        "requireID":"poisonland_bakeryquest",
-                        "value":55
-                    }
-                ]
-            },
-            {
                 "text":"How about a pitchfork?",
                 "nextPhraseID":"throthaus_4",
                 "requires":[
@@ -26,6 +15,17 @@
                         "requireType":"questLatestProgress",
                         "requireID":"deebo_orchard_ght",
                         "value":25
+                    }
+                ]
+            },
+            {
+                "text":"How about some hay?",
+                "nextPhraseID":"poisonland_hayselector",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_bakeryquest",
+                        "value":55
                     }
                 ]
             }

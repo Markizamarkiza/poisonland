@@ -4,29 +4,6 @@
         "message":"This is no place for a kid like you. I think you had better leave now.",
         "replies":[
             {
-                "text":"Is there any chance you could cook me this egg soup? I have the recipe here.",
-                "nextPhraseID":"poisonland_kizzo",
-                "requires":[
-                    {
-                        "requireType":"questProgress",
-                        "requireID":"poisonland_egg",
-                        "value":15
-                    },
-                    {
-                        "requireType":"questProgress",
-                        "requireID":"poisonland_egg",
-                        "value":55,
-                        "negate":true
-                    },
-                    {
-                        "requireType":"questProgress",
-                        "requireID":"poisonland_egg",
-                        "value":60,
-                        "negate":true
-                    }
-                ]
-            },
-            {
                 "text":"I met a man named Forlin who recommended that I speak with you in regards to a possible murder investigation that I am conducting.",
                 "nextPhraseID":"kizzo_asd_10",
                 "requires":[
@@ -62,6 +39,29 @@
                         "requireType":"questProgress",
                         "requireID":"brv_dagger",
                         "value":210,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Is there any chance you could cook me this egg soup? I have the recipe here.",
+                "nextPhraseID":"poisonland_kizzo",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":15
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":55,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":60,
                         "negate":true
                     }
                 ]

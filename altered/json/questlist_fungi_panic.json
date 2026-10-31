@@ -83,18 +83,27 @@
                 "rewardExperience":1
             },
             {
+                "progress":160,
+                "logText":"#reserved: nor_city"
+            },
+            {
                 "progress":200,
                 "logText":"Sheep in wolf's clothing: I finally found a use for the Wolfpack's hide.",
                 "rewardExperience":1000
             },
             {
                 "progress":225,
-                "logText":"New Doughe in town: I baked all of the recipes possible at the Brightport academy.",
-                "rewardExperience":1000
+                "logText":"He has a grave: I killed Unzel. Someone cared enough to bury him.",
+                "rewardExperience":300
             },
             {
                 "progress":230,
                 "logText":"Gourmet: I tasted all of Oublig's fungus.",
+                "rewardExperience":1000
+            },
+            {
+                "progress":235,
+                "logText":"New Doughe in town: I baked all of the recipes possible at the Brightport academy.",
                 "rewardExperience":1000
             }
         ]

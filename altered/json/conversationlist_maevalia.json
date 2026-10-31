@@ -65,6 +65,10 @@
         "message":"Thank you for your help, $playername. Sigh... What will we do now?",
         "replies":[
             {
+                "text":"Can I rest here?",
+                "nextPhraseID":"maevalia_d2"
+            },
+            {
                 "text":"I bring good news. The goblins are out of Charwood.",
                 "nextPhraseID":"poisonland_maevalia1",
                 "requires":[
@@ -74,10 +78,6 @@
                         "value":53
                     }
                 ]
-            },
-            {
-                "text":"Can I rest here?",
-                "nextPhraseID":"maevalia_d2"
             }
         ]
     },

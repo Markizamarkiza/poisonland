@@ -8,6 +8,25 @@
                 "nextPhraseID":"lowyna_3"
             },
             {
+                "text":"What are you people doing here?",
+                "nextPhraseID":"lowyna_2"
+            },
+            {
+                "text":"What is that smell?",
+                "nextPhraseID":"lowyna_4"
+            },
+            {
+                "text":"Can I look at your wares again?",
+                "nextPhraseID":"S",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"lowyna",
+                        "value":20
+                    }
+                ]
+            },
+            {
                 "text":"Is there any chance you could cook me this egg soup? I have the recipe here.",
                 "nextPhraseID":"poisonland_lowyna",
                 "requires":[
@@ -56,25 +75,6 @@
                         "requireID":"poisonland_egg",
                         "value":60,
                         "negate":true
-                    }
-                ]
-            },
-            {
-                "text":"What are you people doing here?",
-                "nextPhraseID":"lowyna_2"
-            },
-            {
-                "text":"What is that smell?",
-                "nextPhraseID":"lowyna_4"
-            },
-            {
-                "text":"Can I look at your wares again?",
-                "nextPhraseID":"S",
-                "requires":[
-                    {
-                        "requireType":"questProgress",
-                        "requireID":"lowyna",
-                        "value":20
                     }
                 ]
             }
