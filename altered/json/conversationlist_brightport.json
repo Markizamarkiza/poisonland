@@ -614,6 +614,18 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_egg",
+                        "value":10,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Just you wait, I'll have a serving of duck egg soup made in no time. [Leave]",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
                         "value":55,
                         "negate":true
                     },
@@ -621,6 +633,12 @@
                         "requireType":"questProgress",
                         "requireID":"poisonland_egg",
                         "value":60,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"inventoryKeep",
+                        "requireID":"poisonland_ducksoup",
+                        "value":1,
                         "negate":true
                     }
                 ]

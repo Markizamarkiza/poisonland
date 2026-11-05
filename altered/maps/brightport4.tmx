@@ -201,7 +201,7 @@
  </layer>
  <layer id="3" name="Objects" width="17" height="14">
   <data encoding="base64" compression="zlib">
-   eJyVU0FOQkEM7Wch0cQFcQNhxvwtRyDGA4j3wB/jUjiCEhKuwD1ggTFewK1gWMBSo8EDGF8zbaYMn0Re8tLfpn3TTucTEb15ojl4VyO6h+35w+zMEb2AG3AIDTKaxw2ik0aIcb7GP+pEn/UY/0XtE/jqQqwrOhY9o6fnK1pyhmrc5sHXvHZlW4v92VnUtXq2j4H08SC2lehYFLWoZzVSXDSD3Ryhj2b0J6ibSi9pHwy9uxF6uJQ+sirRFeqvwXEl5rD9Qu03+CO7YZTdK+PZbc+p8/Be1uAKzHzMszU3JZpLF94FsyP7zfxuXoqiROsRsfM8+qf57v7/A280HL77yVl2dr1HxsC86VQjzWUUe3S051RjumcOfp/6RhkL/C/v8s/8AVOzVj8=
+   eJxjYGBguCnLwHALiHMEGRhKgHSpLGn0PhkGhsNA/BGIu4BmMCCZySnJwMAlCREDqYeJv5ZgYHgjgRD/B9S7H4gvyEDE0qDmIINSJPNg9sOAJtQOZDNAAKbOkgnVLBB/nzDCXGTzkM3ogLqjDUpropmDDDIEEeahuwMZWEtD6I9sQHdII/g7gfp2Qd2CzS+wsOsFusEW6g5GdgYGT6B+byCex4RQA6LfAfW+B+JP0LgBAWzhCgIHZVD9CfMPKF4eA/EjIGaURahD1pOOxcx7MpB0AcJe0PhllMVUhw4ysJjVDhSTU0DweRUw458YIItkhgyQXYZmF7LfYeEIAh1IaRrdDHS1IJCBwxyYm9HN2IXDH6D0CUujIHAbmF/uQPMMAMb1VbU=
   </data>
  </layer>
  <layer id="4" name="Above" width="17" height="14">
@@ -257,16 +257,6 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="8" name="Keys" visible="0">
-  <object id="8" name="welcome" type="key" x="96" y="96" width="32" height="32">
-   <properties>
-    <property name="phrase" value="brightport_welcome"/>
-    <property name="requireId" value="andor"/>
-    <property name="requireNegation" value="true"/>
-    <property name="requireType" value="questProgress"/>
-    <property name="requireValue" value="1"/>
-   </properties>
-  </object>
- </objectgroup>
+ <objectgroup id="8" name="Keys"/>
  <objectgroup id="9" name="Replace" visible="0"/>
 </map>

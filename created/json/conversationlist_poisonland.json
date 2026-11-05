@@ -4203,7 +4203,7 @@
     },
     {
         "id":"poisonland_lecture14",
-        "message":"\"We passed the river and assumed a fighting position. Though tiring to our nerves, we moved at the pace of a leisurely stroll, looking to our left and right so that no movement through the crags or the forest might be missed. We passed a bog or two before a keen-eyed young man hurried toward me and said he had spotted something. We arranged ourselves in the preferred fighting position of the legions, with the heavy troops in front and the auxiliaries to our right. We watched carefully before we realized the deception we were caught in...\"",
+        "message":"\"We passed the river and assumed a fighting position. Though tiring to our nerves, we moved at the pace of a leisurely stroll, looking to our left and right so that no movement through the crags or the forest might be missed. We passed a bog or two before a keen-eyed young man hurried toward me and said he had spotted movement. We arranged ourselves in the preferred fighting position of the legions, with the heavy troops in front and the auxiliaries to our right. We watched carefully before we realized the deception we were caught in...\"",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -21532,7 +21532,7 @@
     },
     {
         "id":"poisonland_frederich8",
-        "message":"When I first travelled towards here Feygard, our group arrived in Brimhaven around midday, and we decided to rest for the day. We stopped at a local establishment and were served soup made mainly with duck eggs. It made our tiredness fade, and we continued travelling, covering a great distance that day.",
+        "message":"When I first travelled towards here from Feygard, our group arrived in Brimhaven around midday, and we decided to rest for the day. We stopped at a local establishment and were served soup made mainly with duck eggs. It made our tiredness fade, and we continued travelling, covering a great distance that day.",
         "replies":[
             {
                 "text":"N",
@@ -21593,7 +21593,7 @@
     },
     {
         "id":"poisonland_frederich_evelina",
-        "message":"How's the assignment to get a serving of duck egg soup coming along?",
+        "message":"How's the assignment to get a serving of egg soup coming along?",
         "replies":[
             {
                 "text":"I have the bottle right here.",
@@ -22346,7 +22346,7 @@
     },
     {
         "id":"poisonland_crescenzio1",
-        "message":"A question regarding cooking is not silly in any manner. I'll entertain you for a bit.",
+        "message":"A question regarding cooking is not silly in any manner. I'll entertain your presence for a bit.",
         "replies":[
             {
                 "text":"N",
@@ -22797,11 +22797,11 @@
         "switchToNPC":"none",
         "replies":[
             {
-                "text":"Did she just mistake me for Andor.",
+                "text":"Did she just mistake me for Andor?",
                 "nextPhraseID":"X"
             },
             {
-                "text":"Good night?",
+                "text":"Good night.",
                 "nextPhraseID":"X"
             }
         ],
@@ -22959,7 +22959,7 @@
     },
     {
         "id":"poisonland_bela",
-        "message":"I don't think I could, sorry. I don't have much skill when it comes to cooking, but maybe Gison could help you out?",
+        "message":"I don't think I could, sorry. I don't have much skill when it comes to gourmet cooking, but maybe Gison could help you out?",
         "replies":[
             {
                 "text":"I'll go visit Gison then.",
@@ -23012,6 +23012,7 @@
     {
         "id":"poisonland_lecture23alt",
         "message":"Tch, you and your Nor City ilk have no manners...",
+        "switchToNPC":"brightportnpc5",
         "replies":[
             {
                 "text":"N",
