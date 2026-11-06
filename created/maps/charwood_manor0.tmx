@@ -226,7 +226,7 @@
    eJy7KMbAcBGIkcFFMVSMS5wUNbQ2H58aYvTC1BFyO7o/iBHDp4YY9djUkauPVLWE9BMTv6SkBUrinxrmk+J+YswFAFo9a2I=
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="stairs" type="mapchange" x="32" y="128" width="32" height="32">
    <properties>
     <property name="map" value="charwood_oakburnmanor"/>

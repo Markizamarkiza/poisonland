@@ -229,7 +229,7 @@
    eJxjYGBguCg2eDEMYBNHV4MLoKtH5mNTh00tPjW43EeKHcT4GYQBf6VCxw==
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="south" type="mapchange" x="160" y="256" width="64" height="32">
    <properties>
     <property name="map" value="charwood_manor0"/>

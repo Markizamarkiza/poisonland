@@ -2244,7 +2244,7 @@
                 "nextPhraseID":"poisonland_isolatedman8"
             },
             {
-                "text":"It's interesting because it might be an adventure for me to solve.",
+                "text":"I'm an adventurer, It's interesting because it might be something for me to solve.",
                 "nextPhraseID":"poisonland_isolatedman3"
             }
         ]
@@ -3010,7 +3010,7 @@
     },
     {
         "id":"poisonland_heiter9",
-        "message":"I asked everyone who was well enough to speak. I found one man who was a fresh recruit and had marched east alongside my brother. When the Feygardians were caught in an ambush, Heinkel was sent to reinforce the front lines instead of that young man's battalion.",
+        "message":"I asked anyone who was well enough to speak. I found one man who was a fresh recruit and had marched east alongside my brother. When the Feygardians were caught in an ambush, Heinkel was sent to reinforce the front lines instead of that young man's battalion.",
         "replies":[
             {
                 "text":"N",
@@ -4146,7 +4146,7 @@
     },
     {
         "id":"poisonland_lecture13",
-        "message":"Though Brightport lies some distance from the river, no missive such as the one from Brimhaven arrived. And, as history proved, they were content in their fate. I quote from the memoirs of General Ahrensbach: \"It is my memory of that day, and the devils of the south that I recall...\"",
+        "message":"Though Brightport lies some distance from the river, no missive such as the one from Brimhaven arrived. And, as history proved, they were content in their fate. I quote from the memoirs of General Ahrensbach: \"It is my memory of that day, and the devils of the east that I recall...\"",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4203,7 +4203,7 @@
     },
     {
         "id":"poisonland_lecture14",
-        "message":"\"We passed the river and assumed a fighting position. Though tiring to our nerves, we moved at the pace of a leisurely stroll, looking to our left and right so that no movement through the crags or the forest might be missed. We passed a bog or two before a keen-eyed young man hurried toward me and said he had spotted movement. We arranged ourselves in the preferred fighting position of the legions, with the heavy troops in front and the auxiliaries to our right. We watched carefully before we realized the deception we were caught in...\"",
+        "message":"\"We passed the river and assumed a fighting position. Though tiring to our nerves, we moved at the pace of a leisurely stroll, looking to our left and right so that no movement through the crags or the forest might be missed. We passed a bog or two before a keen-eyed young man hurried toward me and said he had spotted movement. We arranged ourselves in the preferred fighting position of the legions, with the heavy troops in front and the auxiliaries to our left. We watched carefully before we realized the deception we were caught in...\"",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4231,7 +4231,7 @@
     },
     {
         "id":"poisonland_lecture16",
-        "message":"The Feygard legion stopped somewhere south of the bridge. General Ahrensbach would not have risked crossing the bridge to Brightport nor marching through the dense forest. Instead he intended to circle the ravine and take Brightport from the south, which lacking natural fortifications was harder to defend than Brimhaven. His plans were cut short however by the Eastern Coalition. They had maneuvered in such a way that the Feygardian heavy infantry faced south while the attack came from the north. In summary, a delayed ambush from the forest. Though the legions of Feygard were not so weak as to fall to such tricks.",
+        "message":"The Feygard legion stopped somewhere south of the bridge. General Ahrensbach would not have risked crossing the bridge to Brightport nor marching through the dense forest. Instead he intended to circle the ravine and take Brightport from the south, which lacking natural fortifications was harder to defend than Brimhaven. His plans were cut short however by the Eastern Coalition. They had maneuvered in such a way that the Feygardian heavy infantry faced south while the attack came from the north. In summary, a diversion and an ambush from the forest. Though the legions of Feygard were not so weak as to fall to such tricks.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4371,7 +4371,7 @@
     },
     {
         "id":"poisonland_lecture20_narration",
-        "message":"Before the teacher could finish speaking, a boy in the middle of the class sprang up, seemingly to ask a question.",
+        "message":"Before the teacher could finish speaking, a boy on the left side of class sprang up, seemingly to ask a question.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -4955,11 +4955,11 @@
     },
     {
         "id":"poisonland_rubiano4",
-        "message":"The most experienced adventurers we had on hand could not handle the problem, so I wrote to Lord Emerion. He is the nobleman I answer to and the Lord of Brightport. I requested that a veteran party of adventurers be sent over, especially one with an experienced alchemist, and after some time I received a positive response. But only a novice named Eckhart was sent.",
+        "message":"The most experienced adventurers we had on hand could not handle the problem, so I wrote to Lord Emerion. He is the nobleman I answer to and the Lord of Brightport.",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_rubiano5"
+                "nextPhraseID":"poisonland_rubiano5alt"
             }
         ],
         "rewards":[
@@ -4972,12 +4972,11 @@
     },
     {
         "id":"poisonland_rubiano5",
-        "message":"He himself was very optimistic about the mission. If we had tried to stop him, I'm convinced he would have gone by himself without any of the supplies we loaded him with. But it's been a week since he left, and I'm worried the worst has happened. I'm not telling you to risk your life for this town, but if you willingly came to me, I'll simply say this: find Eckhart and return. Both of you hopefully.",
-        "rewards":[
+        "message":"He himself was very optimistic about the mission. If we had tried to stop him, I'm convinced he would have gone by himself without any of the supplies we loaded him with. But it's been a week since he left, and I'm worried the worst has happened.",
+        "replies":[
             {
-                "rewardType":"questProgress",
-                "rewardID":"poisonland",
-                "value":60
+                "text":"What should I do?",
+                "nextPhraseID":"poisonland_rubiano6alt"
             }
         ]
     },
@@ -11831,7 +11830,7 @@
     },
     {
         "id":"poisonland_rubiano12",
-        "message":"The Shadow is our guide. It was the one who assisted my ancestors in settling this swampy place. The temple was built for that reason. The Shadow gives, and the Shadow takes away. The land to the north might be the price we have to pay, and until the water temple is purified of the scaled filth, we can only prevent the decay, not cure it."
+        "message":"The Shadow is our guide. It was the one who assisted my ancestors in settling this swampy place. The temple was built for that reason. The Shadow gives, and the Shadow takes away. The land to the north might be the price we have to pay, and until the water temple is purified of the scaled filth, I believe we can only prevent the decay, not cure it."
     },
     {
         "id":"poisonland_ysolde_tutorial5alt",
@@ -16315,7 +16314,7 @@
     },
     {
         "id":"poisonland_dinan2",
-        "message":"He's not with us. You could ask my friend Erina over there. I wasn't paying attention where he went off to.",
+        "message":"He's not with us. You can ask my friend Erina over there. I wasn't paying attention where he went off to.",
         "replies":[
             {
                 "text":"I see, I'll do that.",
@@ -16345,7 +16344,7 @@
     },
     {
         "id":"poisonland_erina1",
-        "message":"Eiden? No, we parted ways with him outside the academy. He went in the other direction we did.",
+        "message":"Eiden? No, we parted ways with him outside the academy. He went the other way we did.",
         "replies":[
             {
                 "text":"I see, I'll search for him in the west of town then.",
@@ -21919,7 +21918,7 @@
                 ]
             },
             {
-                "text":"I'll be back in a bit.",
+                "text":"I'll be back in a bit with the gold.",
                 "nextPhraseID":"X",
                 "requires":[
                     {
@@ -21932,6 +21931,7 @@
             },
             {
                 "text":"I'll be back with the eggs.",
+                "nextPhraseID":"X",
                 "requires":[
                     {
                         "requireType":"inventoryKeep",
@@ -23138,6 +23138,27 @@
             {
                 "text":"N",
                 "nextPhraseID":"poisonland_dak18"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_rubiano5alt",
+        "message":"I requested that a veteran party of adventurers be sent over, especially one with an experienced alchemist, and after some time I received a positive response. But only a novice named Eckhart was sent.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_rubiano5"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_rubiano6alt",
+        "message":" I'm not telling you to risk your life for this town, but if you willingly came to me, I'll simply say this: find Eckhart and return. Both of you hopefully.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland",
+                "value":60
             }
         ]
     }

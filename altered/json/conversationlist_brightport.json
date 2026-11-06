@@ -626,6 +626,11 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_egg",
+                        "value":10
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
                         "value":55,
                         "negate":true
                     },

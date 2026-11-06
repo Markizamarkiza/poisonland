@@ -234,7 +234,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="poisonland_shaman" type="spawn" x="96" y="128" width="96" height="64">
    <properties>
     <property name="respawnspeed" value="0"/>

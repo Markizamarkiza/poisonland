@@ -275,7 +275,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="8" name="Keys">
+ <objectgroup id="8" name="Keys" visible="0">
   <object id="12" name="welcome" type="key" x="864" y="288" width="32" height="32">
    <properties>
     <property name="phrase" value="brightport_welcome"/>
