@@ -855,6 +855,12 @@
                         "requireType":"questProgress",
                         "requireID":"poisonland",
                         "value":90
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland",
+                        "value":95,
+                        "negate":true
                     }
                 ]
             }
@@ -885,7 +891,7 @@
         "message":"Glass gems and rubies are near worthless, you would need too many of them for the spirits to consider of any value, and polished sapphires are only slightly better. Sharp amethyst and sparkling jade would make suitable offerings. The most perfect of all would be an Oegyth crystal, but those are the stuff of legend, perhaps it was with one of those that the spirits were bound for hundreds of years.",
         "replies":[
             {
-                "text":"That's informative, thanks.",
+                "text":"That's informative, I'll go try.",
                 "nextPhraseID":"X"
             }
         ],
@@ -958,7 +964,7 @@
     },
     {
         "id":"poisonland_eckhart23",
-        "message":"Eckhart adjusts his gear to fit snugly, then turns to you and puts his hand on your shoulder. He gives you a pat then walks off to the other side of the cave until he passes the corner and his quiet footsteps fade away.",
+        "message":"Eckhart adjusts his gear to fit snugly, then turns to you and puts his hand on your shoulder. He gives you a pat then walks off to the other side of the cave until he passes the corner, his already quiet footsteps fade away into silence.",
         "switchToNPC":"none"
     },
     {
@@ -1146,7 +1152,7 @@
         "replies":[
             {
                 "text":"[Attack it.]",
-                "nextPhraseID":"F"
+                "nextPhraseID":"poisonland_firespirit4"
             }
         ]
     },
@@ -7277,7 +7283,7 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"achievements",
-                        "value":225,
+                        "value":235,
                         "negate":true
                     },
                     {
@@ -15985,7 +15991,7 @@
             {
                 "rewardType":"questProgress",
                 "rewardID":"achievements",
-                "value":225
+                "value":235
             }
         ]
     },
@@ -23159,6 +23165,14 @@
                 "rewardType":"questProgress",
                 "rewardID":"poisonland",
                 "value":60
+            }
+        ]
+    },
+    {
+        "id":"poisonland_firespirit4",
+        "replies":[
+            {
+                "nextPhraseID":"F"
             }
         ]
     }

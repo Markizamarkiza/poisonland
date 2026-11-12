@@ -2010,5 +2010,25 @@
                 ]
             }
         ]
+    },
+    {
+        "id":"brightport_tyliad5",
+        "message":"Many, but what remains are three great tribes. Us green-tail, honorable brave warriors, the lineage of heroes. ",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"brightport_tyliad6"
+            }
+        ]
+    },
+    {
+        "id":"brightport_tyliad6",
+        "message":"Yellow-fang, greedy and cunning. Love to eat gold and steal. ",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"brightport_tyliad7"
+            }
+        ]
     }
 ]

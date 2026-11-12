@@ -88,5 +88,29 @@
                 }
             ]
         }
+    },
+    {
+        "id":"brightport_crown",
+        "iconID":"items_tometik3:14",
+        "name":"Argentscale diadem",
+        "displaytype":"extraordinary",
+        "category":"hd_mtl_li",
+        "description":"An artifact of the greenscale tribe of lizardmen. Its origin is from the time of their forefathers.",
+        "equipEffect":{
+            "increaseAttackDamage":{
+                "min":2,
+                "max":4
+            },
+            "increaseAttackChance":10,
+            "increaseCriticalSkill":0,
+            "increaseBlockChance":10,
+            "increaseDamageResistance":2,
+            "addedConditions":[
+                {
+                    "condition":"brightport_diadem",
+                    "magnitude":1
+                }
+            ]
+        }
     }
 ]
