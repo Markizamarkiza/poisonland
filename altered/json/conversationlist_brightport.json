@@ -620,7 +620,7 @@
                 ]
             },
             {
-                "text":"Just you wait, I'll have a serving of duck egg soup made in no time. [Leave]",
+                "text":"Just you wait, I'll have a serving of duck egg soup made in no time.",
                 "nextPhraseID":"X",
                 "requires":[
                     {
