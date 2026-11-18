@@ -5,7 +5,11 @@
         "name":"Legion shield",
         "displaytype":"ordinary",
         "category":"shld_mtl_li",
-        "description":"A standard issue shield for all Feygard garrisons across Aewhata."
+        "description":"A standard issue shield for all Feygard garrisons across Aewhata.",
+        "equipEffect":{
+            "increaseBlockChance":11,
+            "increaseDamageResistance":1
+        }
     },
     {
         "id":"brightport_feygardarmor",
@@ -13,7 +17,13 @@
         "name":"Legion breastplate",
         "displaytype":"ordinary",
         "category":"plmail",
-        "description":"A standard issue armor for all Feygard garrisons across Aewhata."
+        "description":"A standard issue armor for all Feygard garrisons across Aewhata.",
+        "equipEffect":{
+            "increaseUseItemCost":1,
+            "increaseAttackChance":-5,
+            "increaseBlockChance":20,
+            "increaseDamageResistance":1
+        }
     },
     {
         "id":"brightport_shield2",
@@ -21,7 +31,12 @@
         "name":"Remgardian steel shield",
         "displaytype":"ordinary",
         "category":"shld_mtl_hv",
-        "description":"Forged out of expensive Remgard steel. Well designed but the wielder needs a strong arm."
+        "description":"Forged out of expensive Remgard steel. Well designed but the wielder needs a strong arm.",
+        "equipEffect":{
+            "increaseAttackChance":-8,
+            "increaseBlockChance":17,
+            "increaseDamageResistance":1
+        }
     },
     {
         "id":"brightport_lamellar",
@@ -29,7 +44,16 @@
         "name":"Lamellar armor",
         "displaytype":"ordinary",
         "category":"spmail",
-        "description":"Sturdy armor made out of several segments."
+        "description":"Sturdy armor made out of several segments.",
+        "equipEffect":{
+            "increaseAttackDamage":{
+                "min":1,
+                "max":3
+            },
+            "increaseAttackChance":-4,
+            "increaseBlockChance":13,
+            "increaseDamageResistance":1
+        }
     },
     {
         "id":"poisonland_eckhartjournal",

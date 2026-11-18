@@ -6,6 +6,7 @@
         "description":"You feel nice and in a good mood.",
         "category":"mental",
         "isPositive":1,
+        "isStacking":1,
         "abilityEffect":{
             "increaseAttackChance":25,
             "increaseAttackDamage":{
@@ -21,6 +22,7 @@
         "name":"Depressed",
         "description":"Your mood is down. You feel terrible.",
         "category":"mental",
+        "isStacking":1,
         "abilityEffect":{
             "increaseAttackChance":-25,
             "increaseAttackDamage":{
@@ -35,6 +37,7 @@
         "name":"Amoebiasis",
         "description":"A rot spread by the spores of the poisonous amoeba.",
         "category":"blood",
+        "isStacking":1,
         "roundEffect":{
             "increaseCurrentHP":{
                 "min":-1,
@@ -53,6 +56,7 @@
         "name":"Enchained",
         "description":"The chains weigh heavily.",
         "category":"physical",
+        "isStacking":1,
         "abilityEffect":{
             "increaseAttackChance":-30,
             "increaseAttackCost":1,

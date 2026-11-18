@@ -713,6 +713,10 @@
                         "negate":true
                     }
                 ]
+            },
+            {
+                "text":"Not yet.",
+                "nextPhraseID":"X"
             }
         ]
     },
@@ -18717,14 +18721,8 @@
                     },
                     {
                         "requireType":"questProgress",
-                        "requireID":"poisonland_goblinquest",
-                        "value":51,
-                        "negate":true
-                    },
-                    {
-                        "requireType":"questProgress",
-                        "requireID":"poisonland_goblinquest",
-                        "value":50,
+                        "requireID":"poisonland_nondisplay",
+                        "value":117,
                         "negate":true
                     }
                 ]
@@ -19138,12 +19136,19 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_nondisplay",
-                        "value":97
+                        "value":97,
+                        "negate":true
                     },
                     {
                         "requireType":"questProgress",
                         "requireID":"poisonland_nondisplay",
-                        "value":98
+                        "value":98,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":117
                     }
                 ]
             },
@@ -19550,6 +19555,11 @@
             }
         ],
         "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":117
+            },
             {
                 "rewardType":"questProgress",
                 "rewardID":"poisonland_goblinquest",
@@ -20260,6 +20270,131 @@
                 "mapName":"minerhouse9"
             },
             {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1",
+                "mapName":"lostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1_1",
+                "mapName":"lostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2",
+                "mapName":"lostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_1",
+                "mapName":"lostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_2",
+                "mapName":"lostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_3",
+                "mapName":"lostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3",
+                "mapName":"lostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3_1",
+                "mapName":"lostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3_2",
+                "mapName":"lostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3_3",
+                "mapName":"lostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2",
+                "mapName":"lostmine1a"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg1",
+                "mapName":"lostmine2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2",
+                "mapName":"lostmine2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_1",
+                "mapName":"lostmine2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2_2",
+                "mapName":"lostmine2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3",
+                "mapName":"lostmine2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3_1",
+                "mapName":"lostmine2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3_2",
+                "mapName":"lostmine2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3_3",
+                "mapName":"lostmine2"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg2",
+                "mapName":"lostmine2a"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3",
+                "mapName":"lostmine2a"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3_1",
+                "mapName":"lostmine2a"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3_2",
+                "mapName":"lostmine2a"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"mazarth2",
+                "mapName":"lostmine2a"
+            },
+            {
+                "rewardType":"spawnAll",
+                "rewardID":"poisonland_lostmine_goblins",
+                "mapName":"lostmine2a"
+            },
+            {
                 "rewardType":"spawnAll",
                 "rewardID":"hardshell_beetle1",
                 "mapName":"waytolostmine2"
@@ -20567,6 +20702,13 @@
                     }
                 ]
             }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_nondisplay",
+                "value":118
+            }
         ]
     },
     {
@@ -20574,12 +20716,32 @@
         "replies":[
             {
                 "text":"N",
+                "nextPhraseID":"poisonland_retep0",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":117
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":118
+                    },
+                    {
+                        "requireType":"random",
+                        "requireID":"50"
+                    }
+                ]
+            },
+            {
+                "text":"N",
                 "nextPhraseID":"poisonland_retep1",
                 "requires":[
                     {
                         "requireType":"questProgress",
-                        "requireID":"poisonland_goblinquest",
-                        "value":53
+                        "requireID":"poisonland_nondisplay",
+                        "value":117
                     }
                 ]
             },
@@ -20849,14 +21011,14 @@
     },
     {
         "id":"poisonland_dak25",
-        "message":"Take these enchanted shackles. Now, of course, your silly mind must be thinking, \"What do I need them for?!\" Heh. Watch this. No one would willingly wear shackles, but you can put them on one arm and swing them like this. [Dark spins the chain in the air.] And then like this. [He throws the spinning end toward Retep and the chains spin around him.] See? You can bind any opponent's body or arms. How do you think we managed to escape?",
+        "message":"Take these enchanted shackles. Now, your silly mind must be thinking, \"What do I need them for?!\" Heh. Watch this. No one would willingly wear shackles, but you can put them on one arm and swing them like this. [Dark spins the chain in the air.] And then like this. [He throws the spinning end toward Retep and the chains spin around him.] See? You can bind any opponent's body or arms. We had to learn some tricks to escape.",
         "replies":[
             {
                 "text":"Umm, usefulness aside, I'd rather not receive such a morbid item.",
                 "nextPhraseID":"poisonland_dak26"
             },
             {
-                "text":"Sounds good, I'll take any reward you have!",
+                "text":"Sounds good, I'll take any reward you have.",
                 "nextPhraseID":"poisonland_dak27"
             }
         ]
@@ -22438,7 +22600,7 @@
     },
     {
         "id":"poisonland_anklebiterstew1",
-        "message":"As you walk down the road you suddenly begin feeling dizzy, and a very bitter taste raises up to your mouth from the depths of your stomach.",
+        "message":"As you walk down the road you suddenly begin feeling dizzy. A very bitter taste raises up to your mouth from the depths of your stomach.",
         "replies":[
             {
                 "text":"Blergh! I must have gotten food poisoning from that anklebiter stew I tried.",
@@ -22577,7 +22739,7 @@
         "message":"That was horrifying, $playername! What is it that you gave Evelina to drink?!",
         "replies":[
             {
-                "text":"[Oh shot! The cook at the Foaming Flask must have given me Anklebiter stew by accident!]",
+                "text":"[Oh shoot! The cook at the Foaming Flask must have given me Anklebiter stew by accident!]",
                 "nextPhraseID":"poisonland_frederich18",
                 "requires":[
                     {
@@ -22807,7 +22969,7 @@
                 "nextPhraseID":"X"
             },
             {
-                "text":"Good night.",
+                "text":"Rest well.",
                 "nextPhraseID":"X"
             }
         ],
@@ -22911,7 +23073,7 @@
     },
     {
         "id":"poisonland_fiamma2",
-        "message":"I won't take gold. What I want is a single 'garnet' gem. If I get my hands on one, the ground gemstone will make the sharpest edge that foreign weapons could never achieve.",
+        "message":"I won't take gold. What I want is a single garnet gem. If I get my hands on one, the ground gemstone dust will make the sharpest edge that foreign weapons could never achieve.",
         "replies":[
             {
                 "text":"I have one here.",
@@ -22932,10 +23094,10 @@
     },
     {
         "id":"poisonland_fiamma3",
-        "message":"[Fiamma examines the gemstone in a ray of sunlight.] Brilliant! This will make a magnificent sword, for personal use of course. Here is that second-rate foreign sword.",
+        "message":"Fiamma examines the gemstone in a ray of sunlight.] Brilliant! This will make a magnificent sword, for personal use. Here is that second-rate foreign sword.",
         "replies":[
             {
-                "text":"Time to examine it.",
+                "text":"Time to examine it!",
                 "nextPhraseID":"X"
             }
         ],
@@ -23173,6 +23335,41 @@
         "replies":[
             {
                 "nextPhraseID":"F"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_retep0",
+        "message":"I am Retep, and I am... no longer evil...",
+        "replies":[
+            {
+                "text":"You seem to be feeling better now.",
+                "nextPhraseID":"poisonland_retep3"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_brimhaven_passage",
+        "message":"Carved into the cliff wall before you is an entrance filled with rubble and debris, from which the railway extends."
+    },
+    {
+        "id":"poisonland_gael",
+        "message":"Soup?! I refuse to hear anything about that. Get out!",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_egg",
+                "value":38
+            }
+        ]
+    },
+    {
+        "id":"poisonland_lostmine_goblins",
+        "message":"Eek! Don't hurt us!",
+        "replies":[
+            {
+                "text":"These stragglers must have escaped Dartax's control after the spell was wiped out with his death.",
+                "nextPhraseID":"X"
             }
         ]
     }

@@ -706,5 +706,27 @@
         "name":"Goblin refugee",
         "iconID":"monsters_rltiles4:19",
         "phraseID":"poisonland_goblin"
+    },
+    {
+        "id":"poisonland_lostmine_goblins",
+        "name":"Charwood goblin",
+        "iconID":"monsters_rltiles4:18",
+        "maxHP":155,
+        "moveCost":5,
+        "monsterClass":"humanoid",
+        "movementAggressionType":"helpOthers",
+        "attackDamage":{
+            "min":7,
+            "max":10
+        },
+        "faction":"poisonland_goblins",
+        "horizontalFlipChance":50,
+        "phraseID":"poisonland_lostmine_goblins",
+        "attackCost":5,
+        "attackChance":178,
+        "criticalSkill":5,
+        "criticalMultiplier":3.0,
+        "blockChance":184,
+        "damageResistance":8
     }
 ]

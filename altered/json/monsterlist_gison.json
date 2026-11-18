@@ -12,5 +12,12 @@
         "iconID":"monsters_gisons:0",
         "spawnGroup":"gison",
         "phraseID":"gison"
+    },
+    {
+        "id":"gael",
+        "name":"Gael",
+        "iconID":"monsters_karvis2:2",
+        "spawnGroup":"gael",
+        "phraseID":"gael"
     }
 ]

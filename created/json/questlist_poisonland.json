@@ -123,7 +123,7 @@
             },
             {
                 "progress":115,
-                "logText":"Rubiano agreed to let Freyja sell me better equipment."
+                "logText":"Rubiano agreed to let Freya sell me better equipment."
             }
         ]
     },
@@ -595,6 +595,14 @@
             {
                 "progress":116,
                 "logText":"rusty key delete"
+            },
+            {
+                "progress":117,
+                "logText":"dartax defeated"
+            },
+            {
+                "progress":118,
+                "logText":"retep evil dialog"
             }
         ]
     },
@@ -1244,6 +1252,10 @@
             {
                 "progress":37,
                 "logText":"Kizzo in Loneford didn't care to spare me any attention when I asked about making soup."
+            },
+            {
+                "progress":38,
+                "logText":"Gael refused to hear anything about the soup and told me to get out."
             },
             {
                 "progress":40,
