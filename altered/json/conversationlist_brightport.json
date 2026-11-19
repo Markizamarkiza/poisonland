@@ -981,7 +981,7 @@
         "message":"Serves you right, $playername, don't misbehave.",
         "replies":[
             {
-                "text":"What if I just say sorry... please?",
+                "text":"What if I just say sorry, please?",
                 "nextPhraseID":"poisonland_oswald1"
             }
         ]
