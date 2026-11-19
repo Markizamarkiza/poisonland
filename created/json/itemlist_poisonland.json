@@ -5,7 +5,7 @@
         "name":"Legion shield",
         "displaytype":"ordinary",
         "category":"shld_mtl_li",
-        "description":"A standard issue shield for all Feygard garrisons across Aewhata.",
+        "description":"A standard-issue shield for all Feygard garrisons across Aewhata.",
         "equipEffect":{
             "increaseBlockChance":11,
             "increaseDamageResistance":1
@@ -31,7 +31,7 @@
         "name":"Remgardian steel shield",
         "displaytype":"ordinary",
         "category":"shld_mtl_hv",
-        "description":"Forged out of expensive Remgard steel. Well designed but the wielder needs a strong arm.",
+        "description":"Forged out of expensive Remgard steel. Well-designed, but the wielder needs a strong arm.",
         "equipEffect":{
             "increaseAttackChance":-8,
             "increaseBlockChance":17,
@@ -61,7 +61,7 @@
         "name":"Eckhart's notebook",
         "displaytype":"quest",
         "category":"other",
-        "description":"Various theories, descriptions, and observations made by Eckhart regarding the poisoned land. \"It seems to me that the most likely theory is a curse from the battle. I've seen land cursed and roamed by undead before but never to such an extent. However no undead have risen in the aftermath of the battle, nor have I seen any during my exploration...\" \"... After this rumble I had no choice but to delve deeper in to find a way out I thought the monsters from the Doughe's story could not possibly be true, but one stood there guarding what seemed like an exit to me. That's not something a summoner, or even a dozen of them could create. Not such a horribly deformed creature at that, it must be the result of some other magic.\" Further texts involve meaningless scribbles and counting down the time until rations ran out."
+        "description":"Various theories, descriptions, and observations made by Eckhart regarding the poisoned land. \"It seems to me that the most likely theory is a curse from the battle. I've seen land cursed and roamed by undead before, but never to such an extent. However, no undead have risen in the aftermath of the battle, nor have I seen any during my exploration...\" \"...After this rumble, I had no choice but to delve deeper in to find a way out. I thought the monsters from the Doughe's story could not possibly be true, but one stood there guarding what seemed like an exit to me. That's not something a summoner, or even a dozen of them, could create. Not such a horribly deformed creature at that. It must be the result of some other magic.\" Further texts involve meaningless scribbles and counting down the time until rations ran out."
     },
     {
         "id":"poisonland_key",
@@ -69,7 +69,7 @@
         "name":"Baking room key",
         "displaytype":"quest",
         "category":"other",
-        "description":"A key to the baking cum astronomy classroom."
+        "description":"A key to the combined baking and astronomy classroom."
     },
     {
         "id":"poisonland_chocolate",
@@ -79,7 +79,7 @@
         "hasManualPrice":1,
         "baseMarketCost":232,
         "category":"food",
-        "description":"An exotic ingredient from the east, can be eaten raw.",
+        "description":"An exotic ingredient from the east. Can be eaten raw.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -120,7 +120,7 @@
         "name":"Undercooked chocolate roll",
         "displaytype":"ordinary",
         "category":"food",
-        "description":"Raw outside, raw inside. A shame of the wasted chocolate.",
+        "description":"Raw outside, raw inside. A shame about the wasted chocolate.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -143,7 +143,7 @@
         "iconID":"items_johny_baking:49",
         "name":"Undercooked chocolate tart",
         "category":"food",
-        "description":"Raw outside, raw inside. A shame of the wasted chocolate.",
+        "description":"Raw outside, raw inside. A shame about the wasted chocolate.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -166,7 +166,7 @@
         "iconID":"items_johny_baking:50",
         "name":"Undercooked chocolate pie",
         "category":"food",
-        "description":"Raw outside, raw inside. A shame on the wasted chocolate.",
+        "description":"Raw outside, raw inside. A shame about the wasted chocolate.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -238,10 +238,10 @@
     {
         "id":"poisonland_chocolate7",
         "iconID":"items_johny_baking:11",
-        "name":"Well baked chocolate roll",
+        "name":"Well-baked chocolate roll",
         "displaytype":"rare",
         "category":"food",
-        "description":"A well baked pastry, each bite reveals why an obsession with chocolate exists.",
+        "description":"A well-baked pastry. Each bite reveals why an obsession with chocolate exists.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -256,10 +256,10 @@
     {
         "id":"poisonland_chocolate8",
         "iconID":"items_johny_baking:24",
-        "name":"Well baked chocolate tart",
+        "name":"Well-baked chocolate tart",
         "displaytype":"rare",
         "category":"food",
-        "description":"A well baked pastry, each bite reveals why an obsession with chocolate exists.",
+        "description":"A well-baked pastry. Each bite reveals why an obsession with chocolate exists.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -274,10 +274,10 @@
     {
         "id":"poisonland_chocolate9",
         "iconID":"items_johny_baking:37",
-        "name":"Well baked chocolate pie",
+        "name":"Well-baked chocolate pie",
         "displaytype":"rare",
         "category":"food",
-        "description":"A well baked pastry, each bite reveals why an obsession with chocolate exists.",
+        "description":"A well-baked pastry. Each bite reveals why an obsession with chocolate exists.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -397,7 +397,7 @@
         "iconID":"items_johny_baking:7",
         "name":"Baked Sweet Roll",
         "category":"food",
-        "description":"A well baked pastry, the taste is exciting.",
+        "description":"A well-baked pastry. The taste is exciting.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -412,9 +412,9 @@
     {
         "id":"poisonland_highbake1",
         "iconID":"items_johny_baking:2",
-        "name":"Well Baked Plain Roll",
+        "name":"Well-baked Plain Roll",
         "category":"food",
-        "description":"A well baked but simple pastry.",
+        "description":"A Well-baked but simple pastry.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -429,9 +429,9 @@
     {
         "id":"poisonland_highbake2",
         "iconID":"items_johny_baking:5",
-        "name":"Well Baked Fine Roll",
+        "name":"Well-baked Fine Roll",
         "category":"food",
-        "description":"A well baked pastry, something you would visit a bakery for.",
+        "description":"A Well-baked pastry, something you would visit a bakery for.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -446,10 +446,10 @@
     {
         "id":"poisonland_highbake3",
         "iconID":"items_johny_baking:8",
-        "name":"Well Baked Sweet Roll",
+        "name":"Well-baked Sweet Roll",
         "displaytype":"rare",
         "category":"food",
-        "description":"A well baked pastry, the taste is a skillfull blend of texture and flavor.",
+        "description":"A Well-baked pastry, the taste is the skillfull blend of texture and flavor.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -584,9 +584,9 @@
     {
         "id":"poisonland_highbake4",
         "iconID":"items_johny_baking:15",
-        "name":"Well Baked Plain Tart",
+        "name":"Well-baked Plain Tart",
         "category":"food",
-        "description":"A well baked but simple pastry.",
+        "description":"A Well-baked but simple pastry.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -601,9 +601,9 @@
     {
         "id":"poisonland_highbake5",
         "iconID":"items_johny_baking:18",
-        "name":"Well Baked Fine Tart",
+        "name":"Well-baked Fine Tart",
         "category":"food",
-        "description":"A well baked pastry, something you would visit a bakery for.",
+        "description":"A Well-baked pastry, something you would visit a bakery for.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -618,10 +618,10 @@
     {
         "id":"poisonland_highbake6",
         "iconID":"items_johny_baking:21",
-        "name":"Well Baked Sweet Tart",
+        "name":"Well-baked Sweet Tart",
         "displaytype":"rare",
         "category":"food",
-        "description":"A well baked pastry, the taste is a skillfull blend of texture and flavor.",
+        "description":"A Well-baked pastry, the taste is the skillfull blend of texture and flavor.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -757,9 +757,9 @@
     {
         "id":"poisonland_highbake7",
         "iconID":"items_johny_baking:28",
-        "name":"Well Baked Plain Pie",
+        "name":"Well-baked Plain Pie",
         "category":"food",
-        "description":"A well baked but simple pastry.",
+        "description":"A Well-baked but simple pastry.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -774,9 +774,9 @@
     {
         "id":"poisonland_highbake8",
         "iconID":"items_johny_baking:31",
-        "name":"Well Baked Fine Pie",
+        "name":"Well-baked Fine Pie",
         "category":"food",
-        "description":"A well baked pastry, something a bakery would be famous for.",
+        "description":"A Well-baked pastry, something a bakery would be famous for.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -791,10 +791,10 @@
     {
         "id":"poisonland_highbake9",
         "iconID":"items_johny_baking:34",
-        "name":"Well Baked Sweet Pie",
+        "name":"Well-baked Sweet Pie",
         "displaytype":"rare",
         "category":"food",
-        "description":"A well baked pastry, the skillfull blend of texture and flavor.",
+        "description":"A Well-baked pastry, the skillfull blend of texture and flavor.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -830,7 +830,7 @@
         "name":"Especially sweet crystal berry",
         "displaytype":"ordinary",
         "category":"food",
-        "description":"A well ripened crystal berry.",
+        "description":"A well-ripened crystal berry.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -1201,7 +1201,7 @@
         "hasManualPrice":1,
         "baseMarketCost":0,
         "category":"other",
-        "description":"A dingus shroom, Dak's favorite."
+        "description":"A dingus shroom, Dark's favorite."
     },
     {
         "id":"poisonland_key1",
@@ -1211,7 +1211,7 @@
         "hasManualPrice":1,
         "baseMarketCost":1,
         "category":"other",
-        "description":"A key taken from Dartax the goblin leader."
+        "description":"A key taken from Dartax, the goblin leader."
     },
     {
         "id":"poisonland_key2",
@@ -1231,7 +1231,7 @@
         "hasManualPrice":1,
         "baseMarketCost":67,
         "category":"weapon_blocking",
-        "description":"A pair of shackles and chains enchanted to burden anyone who is in touch with them. If spun around the opponent, they will nary be able to avoid attacks or remove it.",
+        "description":"A pair of shackles and chains enchanted to burden anyone who touches them. If spun around an opponent, they will hardly be able to avoid attacks or remove them.",
         "equipEffect":{
             "increaseMoveCost":2,
             "increaseUseItemCost":1,
@@ -1263,7 +1263,7 @@
         "hasManualPrice":1,
         "baseMarketCost":128,
         "category":"other",
-        "description":"A small bad made of iron."
+        "description":"A small bar made of iron."
     },
     {
         "id":"poisonland_oakburn",

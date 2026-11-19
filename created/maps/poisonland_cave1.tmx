@@ -234,7 +234,7 @@
    eJy7KMbAcHGQYhCglbm4zMYG0PWgi+ED2OzEZz4+MXzm4lOHTz8pcUAMIDbssanH5zdS3EqKW8j1Py4/kZu+qRG21MoDw8VccsBAmEms2dQKQ0rMAgACCu1S
   </data>
  </layer>
- <layer id="10" name="Walkable_lava" width="22" height="18">
+ <layer id="10" name="Walkable_lava" width="22" height="18" visible="0">
   <data encoding="base64" compression="zlib">
    eJy7KMbAcHEUwzE2gCwOY+NSi00vNv24zMdnDzqbGDfgMpuU8CDFLlLDF5scNrWkuJVYPaSqIeRuWoYtqWYTGw+0yj+DwVxywECYSazZ1ApDSswCAABW86M=
   </data>

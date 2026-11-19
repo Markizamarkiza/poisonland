@@ -99,7 +99,7 @@
     },
     {
         "id":"brightport_tree",
-        "name":" Moonwalker tree stump",
+        "name":"Moonwalker tree stump",
         "iconID":"monsters_johny:7",
         "maxHP":100,
         "maxAP":8,
