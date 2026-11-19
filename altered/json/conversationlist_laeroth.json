@@ -21,7 +21,7 @@
         "message":"What are you doing in my house?",
         "replies":[
             {
-                "text":"I've come a long distance in the pursuit of my brother Andor. So I peeked inside to see if he was in here.",
+                "text":"I've come a long distance in pursuit of my brother Andor. So I peeked inside to see if he was in here.",
                 "nextPhraseID":"waterway_forest_isolated_man_5",
                 "requires":[
                     {

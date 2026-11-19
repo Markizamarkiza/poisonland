@@ -461,7 +461,7 @@
     },
     {
         "id":"brightport_mayor",
-        "message":"Im Rubiano, the Doughe of Brightport. Speak up.",
+        "message":"I'm Rubiano, the Doughe of Brightport. Speak up.",
         "replies":[
             {
                 "text":"Have you seen my brother Andor?",
@@ -824,7 +824,7 @@
     },
     {
         "id":"brightport_lockedclass",
-        "message":"This class seems to be locked and not currently in use. ",
+        "message":"This class seems to be locked and not currently in use.",
         "replies":[
             {
                 "text":"I shouldn't poke around on my own. I should give the key to Ysolde first.",
@@ -932,7 +932,7 @@
     },
     {
         "id":"brightport_book1",
-        "message":"You pull out a book tucked in the back of the shelf titled \"The Forbidden Cookbook of Love.\" You figure the copious amounts of chocolate in the recipes is what got this book thrown away here.",
+        "message":"You pull out a book tucked in the back of the shelf titled \"The Forbidden Cookbook of Love.\" You figure the copious amounts of chocolate in the recipes are what got this book thrown away here.",
         "replies":[
             {
                 "text":"Huh, now this is quite interesting. [Examine the book for a bit.]",
@@ -981,7 +981,7 @@
         "message":"Serves you right, $playername, don't misbehave.",
         "replies":[
             {
-                "text":"What if I just say sorry, please.",
+                "text":"What if I just say sorry... please?",
                 "nextPhraseID":"poisonland_oswald1"
             }
         ]
@@ -1017,7 +1017,7 @@
     },
     {
         "id":"brightport_book",
-        "message":"You pick up an old-looking book titled \"The fate of the Lethgar.\" you shuffle a bit through it until you reach the end.",
+        "message":"You pick up an old-looking book titled \"The Fate of the Lethgar.\" you shuffle a bit through it until you reach the end.",
         "replies":[
             {
                 "text":"This might be worth reading more carefully now.",
@@ -1231,7 +1231,7 @@
                 ]
             },
             {
-                "text":"Apparantly, the merchant picked them up.",
+                "text":"Apparently, the merchant picked them up.",
                 "nextPhraseID":"brightport_storemaster12",
                 "requires":[
                     {
@@ -1465,7 +1465,7 @@
     },
     {
         "id":"brightport_lectureroom",
-        "message":"I was kicked out the lecture room. I can't go back in without the Headmaster's permission."
+        "message":"I was kicked out of the lecture room. I can't go back in without the Headmaster's permission."
     },
     {
         "id":"brightport_student_4_reply",

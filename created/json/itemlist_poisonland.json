@@ -97,7 +97,7 @@
         "name":"Charred roll",
         "displaytype":"ordinary",
         "category":"other",
-        "description":"A dark reminder 'maybe next time pay more attention?'"
+        "description":"A dark reminder: 'Maybe next time, pay more attention?'"
     },
     {
         "id":"poisonland_charred2",
@@ -105,14 +105,14 @@
         "name":"Charred tart",
         "displaytype":"ordinary",
         "category":"other",
-        "description":"A dark reminder 'maybe next time pay more attention?'"
+        "description":"A dark reminder: 'Maybe next time, pay more attention?'"
     },
     {
         "id":"poisonland_charred3",
         "iconID":"items_johny_baking:38",
         "name":"Charred pie",
         "category":"other",
-        "description":"A dark reminder 'maybe next time pay more attention?'"
+        "description":"A dark reminder: 'Maybe next time, pay more attention?'"
     },
     {
         "id":"poisonland_chocolate1",
@@ -292,7 +292,7 @@
     {
         "id":"poisonland_lowbake1",
         "iconID":"items_johny_baking:39",
-        "name":"Undercooked Plain Roll",
+        "name":"Undercooked plain roll",
         "category":"food",
         "description":"The worst of the worst. It seems the dough never baked at all.",
         "useEffect":{
@@ -340,7 +340,7 @@
         "iconID":"items_johny_baking:45",
         "name":"Undercooked Sweet Roll",
         "category":"food",
-        "description":"A waste of the fine ingredients, it seems the dough never baked at all.",
+        "description":"A waste of fine ingredients. It seems the dough never baked at all.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -397,7 +397,7 @@
         "iconID":"items_johny_baking:7",
         "name":"Baked Sweet Roll",
         "category":"food",
-        "description":"A well-baked pastry. The taste is exciting.",
+        "description":"A baked pastry. The taste is exciting.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -414,7 +414,7 @@
         "iconID":"items_johny_baking:2",
         "name":"Well-baked Plain Roll",
         "category":"food",
-        "description":"A Well-baked but simple pastry.",
+        "description":"A well-baked but simple pastry.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -431,7 +431,7 @@
         "iconID":"items_johny_baking:5",
         "name":"Well-baked Fine Roll",
         "category":"food",
-        "description":"A Well-baked pastry, something you would visit a bakery for.",
+        "description":"A well-baked pastry, something you would visit a bakery for.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -449,7 +449,7 @@
         "name":"Well-baked Sweet Roll",
         "displaytype":"rare",
         "category":"food",
-        "description":"A Well-baked pastry, the taste is the skillfull blend of texture and flavor.",
+        "description":"A well-baked pastry. The taste is a skillful blend of texture and flavor.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -512,7 +512,7 @@
         "iconID":"items_johny_baking:46",
         "name":"Undercooked Sweet Tart",
         "category":"food",
-        "description":"A waste of the fine ingredients, it seems the dough never baked at all.",
+        "description":"A waste of fine ingredients. It seems the dough never baked at all.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -569,7 +569,7 @@
         "iconID":"items_johny_baking:20",
         "name":"Baked Sweet Tart",
         "category":"food",
-        "description":"A baked pastry, the taste is exciting.",
+        "description":"A baked pastry. The taste is exciting.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -586,7 +586,7 @@
         "iconID":"items_johny_baking:15",
         "name":"Well-baked Plain Tart",
         "category":"food",
-        "description":"A Well-baked but simple pastry.",
+        "description":"A well-baked but simple pastry.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -603,7 +603,7 @@
         "iconID":"items_johny_baking:18",
         "name":"Well-baked Fine Tart",
         "category":"food",
-        "description":"A Well-baked pastry, something you would visit a bakery for.",
+        "description":"A well-baked pastry, something you would visit a bakery for.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -621,7 +621,7 @@
         "name":"Well-baked Sweet Tart",
         "displaytype":"rare",
         "category":"food",
-        "description":"A Well-baked pastry, the taste is the skillfull blend of texture and flavor.",
+        "description":"A well-baked pastry. The taste is a skillful blend of texture and flavor.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -684,7 +684,7 @@
         "iconID":"items_johny_baking:47",
         "name":"Undercooked Sweet Pie",
         "category":"food",
-        "description":"A waste of the fine ingredients, it seems the dough never baked at all.",
+        "description":"A waste of fine ingredients. It seems the dough never baked at all.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -742,7 +742,7 @@
         "name":"Baked Sweet Pie",
         "displaytype":"ordinary",
         "category":"food",
-        "description":"A baked pastry, the taste is exciting.",
+        "description":"A baked pastry. The taste is exciting.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -759,7 +759,7 @@
         "iconID":"items_johny_baking:28",
         "name":"Well-baked Plain Pie",
         "category":"food",
-        "description":"A Well-baked but simple pastry.",
+        "description":"A well-baked but simple pastry.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -776,7 +776,7 @@
         "iconID":"items_johny_baking:31",
         "name":"Well-baked Fine Pie",
         "category":"food",
-        "description":"A Well-baked pastry, something a bakery would be famous for.",
+        "description":"A well-baked pastry, something a bakery would be famous for.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -791,10 +791,10 @@
     {
         "id":"poisonland_highbake9",
         "iconID":"items_johny_baking:34",
-        "name":"Well-baked Sweet Pie",
+        "name":"Well-baked sweet pie",
         "displaytype":"rare",
         "category":"food",
-        "description":"A Well-baked pastry, the skillfull blend of texture and flavor.",
+        "description":"A well-baked pastry. The taste is a skillful blend of texture and flavor.",
         "useEffect":{
             "conditionsSource":[
                 {

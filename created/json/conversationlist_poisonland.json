@@ -277,7 +277,7 @@
     },
     {
         "id":"poisonland_eckhart6",
-        "message":"I assumed you had just found a different way, but it seems like we\u2019re both stuck here now.",
+        "message":"I assumed you had just found a different way, but it seems like we're both stuck here now.",
         "replies":[
             {
                 "text":"And what next?",
@@ -287,7 +287,7 @@
     },
     {
         "id":"poisonland_eckhart7",
-        "message":"I don't know. Go and check what happened. Maybe I\u2019m wrong, and this time it's different.",
+        "message":"I don't know. Go and check what happened. Maybe I'm wrong, and this time it's different.",
         "rewards":[
             {
                 "rewardType":"questProgress",
@@ -433,7 +433,7 @@
         "switchToNPC":"none",
         "replies":[
             {
-                "text":"It seems that Eckhart's worries became true.",
+                "text":"It seems that Eckhart's worries came true.",
                 "nextPhraseID":"X"
             }
         ],
@@ -521,7 +521,7 @@
     },
     {
         "id":"poisonland_echkart10",
-        "message":"To our right is another cave. I couldn't just idle around for days while I was stuck, so I tried finding another way out. But deeper in there is a horrific creature, its massive deformed body hunches to fit in the cave. Past it is some sort of staircase. I was too scared to investigate, but right now that seems to be our only hope of leaving this place alive.",
+        "message":"To our right is another cave. I couldn't just idle around for days while I was stuck, so I tried finding another way out. But deeper in there is a horrific creature. Its massive deformed body hunches to fit in the cave. Past it is some sort of staircase. I was too scared to investigate, but right now that seems to be our only hope of leaving this place alive.",
         "replies":[
             {
                 "text":"I'll go investigate.",
@@ -541,7 +541,7 @@
         "message":"You did...? I'm impressed. Where do those stairs lead?",
         "replies":[
             {
-                "text":"I found some fire creatures, spirits or whatever. Judging by how sudden and unnatural the rumble was, it's quite obviously their doing",
+                "text":"I found some fire creatures, spirits or whatever. Judging by how sudden and unnatural the rumble was, it's quite obviously their doing.",
                 "nextPhraseID":"poisonland_eckhart15",
                 "requires":[
                     {
@@ -664,7 +664,7 @@
                 ]
             },
             {
-                "text":"I found some fire creatures, spirits or whatever. By how sudden and unnatural the rumble was, it's quite obviously their doing",
+                "text":"I found some fire creatures, spirits or whatever. By how sudden and unnatural the rumble was, it's quite obviously their doing.",
                 "nextPhraseID":"poisonland_eckhart15",
                 "requires":[
                     {
@@ -722,7 +722,7 @@
     },
     {
         "id":"poisonland_eckhart14",
-        "message":"You have to find something $playername. After all, neither of us can climb down a sheer mountain.",
+        "message":"You have to find something, $playername. After all, neither of us can climb down a sheer mountain.",
         "replies":[
             {
                 "text":"Got it.",
@@ -872,7 +872,7 @@
     },
     {
         "id":"poisonland_eckhart17",
-        "message":"More like a glass gem you, mean. Still, I don't blame you $playername. I think I understand what they meant. ",
+        "message":"More like a glass gem you, mean. Still, I don't blame you, $playername. I think I understand what they meant.",
         "replies":[
             {
                 "text":"N",
@@ -892,7 +892,7 @@
     },
     {
         "id":"poisonland_eckhart19",
-        "message":"Glass gems and rubies are near worthless, you would need too many of them for the spirits to consider of any value.Polished sapphires are only slightly better. Sharp amethyst and sparkling jade would make suitable offerings. The most perfect of all would be an Oegyth crystal, but those are the stuff of legend. Perhaps it was with one of those that the spirits were bound for hundreds of years.",
+        "message":"Glass gems and rubies are near worthless; you would need too many of them for the spirits to consider of any value. Polished sapphires are only slightly better. Sharp amethyst and sparkling jade would make suitable offerings. The most perfect of all would be an Oegyth crystal, but those are the stuff of legend. Perhaps it was with one of those that the spirits were bound for hundreds of years.",
         "replies":[
             {
                 "text":"That's informative. I'll go try.",
@@ -931,7 +931,7 @@
     },
     {
         "id":"poisonland_eckhart21",
-        "message":"After being stuck here for days, thinking my end was near. When I saw you it felt like you were a savior sent to me by Elythara herself! I know in my my heart that I have a purpose to fulfill, which is why no one but me volunteered for this job. Now with a clear path forward, I'm convinced of it.",
+        "message":"After being stuck here for days, thinking my end was near, when I saw you it felt like you were a savior sent to me by Elythara herself! I know in my heart that I have a purpose to fulfill, which is why no one but me volunteered for this job. Now with a clear path forward, I'm convinced of it.",
         "replies":[
             {
                 "text":"You can't possibly mean to continue. The Doughe sent me to bring you back!",
@@ -1196,7 +1196,7 @@
     },
     {
         "id":"poisonland_altar1",
-        "message":"This altar stands here. Perhaps the word 'gems' the fire spirit mentioned has something to do with it.",
+        "message":"An altar stands here. Perhaps the word 'gems' the fire spirit mentioned has something to do with it.",
         "replies":[
             {
                 "text":"[Place a glass gem.]",
@@ -2060,7 +2060,7 @@
                 ]
             },
             {
-                "text":"What are you.",
+                "text":"What are you?",
                 "nextPhraseID":"poisonland_altar_fireperson_gemofwarmth",
                 "requires":[
                     {
@@ -2268,7 +2268,7 @@
                 "nextPhraseID":"poisonland_isolatedman8"
             },
             {
-                "text":"That wasn't my motivation from the beginning. I don't attend the academy, I'm traveling around in search of my brother Andor.",
+                "text":"That wasn't my motivation from the beginning. I don't attend the academy. I'm traveling around in search of my brother Andor.",
                 "nextPhraseID":"poisonland_isolatedman9_selector",
                 "requires":[
                     {
@@ -2280,7 +2280,7 @@
                 ]
             },
             {
-                "text":"That wasn't my motivation from the beginning. I traveled all over the world in search of my brother, after I had found him, I decided to continue my adventure.",
+                "text":"That wasn't my motivation from the beginning. I traveled all over the world in search of my brother. After I had found him, I decided to continue my adventure.",
                 "nextPhraseID":"poisonland_isolatedman9_selector",
                 "requires":[
                     {
@@ -2571,7 +2571,7 @@
     },
     {
         "id":"poisonland_isolatedman10",
-        "message":"Traveling you say... I'm starting to feel crazy believing the words of a child like you. Even so, that look in your eyes is convincing me you're not here to joke around.",
+        "message":"Traveling, you say... I'm starting to feel crazy believing the words of a child like you. Even so, that look in your eyes is convincing me you're not here to joke around.",
         "replies":[
             {
                 "text":"N",
@@ -2728,7 +2728,7 @@
     },
     {
         "id":"poisonland_brimhavenguard0",
-        "message":"Hi kid, I would still advise you to turn back. Beyond here lies only a dead end.",
+        "message":"Hi, kid, I would still advise you to turn back. Beyond here lies only a dead end.",
         "replies":[
             {
                 "text":"Can you tell me about Charwood again?",
@@ -2890,7 +2890,7 @@
     },
     {
         "id":"poisonland_brimhavenguard6",
-        "message":"The family of that individual opened the mines and became extremely wealthy. Once they had Feygard's backing, they wanted more and reached the bottom of the mine but... [Leans in and whispers] years Feygard wanted a bigger slice of the pie too, and the family began relentlessly exploiting the miners to dig deeper. A few ago, the miners finally had enough and kicked them out of Charwood. Cutting themselves off from Brimhaven, that's when the passage fell out of use.",
+        "message":"The family of that individual opened the mines and became extremely wealthy. Once they had Feygard's backing, they wanted more and reached the bottom of the mine but... [Leans in and whispers] Feygard wanted a bigger slice of the pie too, and the family began relentlessly exploiting the miners to dig deeper. A few years ago, the miners finally had enough and kicked them out of Charwood. Cutting themselves off from Brimhaven, that's when the passage fell out of use.",
         "replies":[
             {
                 "text":"N",
@@ -3030,7 +3030,7 @@
     },
     {
         "id":"poisonland_heiter10",
-        "message":"He fought bravely, as I knew my brother would. But as the battle began to stabilize, something horrific happened. A horde of terryfing monsters assailed the battlefield. It wasn't an attack by Nor City; no sane person should believe that. They were something far worse than that. Those creatures targeted the weaker ones first, and Nor City lost even more than Feygard. But my brother... he was torn apart by a disfigured giant. I couldn't believe what I was hearing.",
+        "message":"He fought bravely, as I knew my brother would. But as the battle began to stabilize, something horrific happened. A horde of terrifying monsters assailed the battlefield. It wasn't an attack by Nor City; no sane person should believe that. They were something far worse than that. Those creatures targeted the weaker ones first, and Nor City lost even more than Feygard. But my brother... he was torn apart by a disfigured giant. I couldn't believe what I was hearing.",
         "replies":[
             {
                 "text":"N",
@@ -3149,7 +3149,7 @@
     },
     {
         "id":"poisonland_heiter16",
-        "message":"No I don't, but it's better you stay away from it. Disturbing the dead is never wise."
+        "message":"No, I don't, but it's better you stay away from it. Disturbing the dead is never wise."
     },
     {
         "id":"brightport_lecture_aurelia",
@@ -3347,7 +3347,7 @@
     },
     {
         "id":"poisonland_regnalstart",
-        "message":"Hi kid, I'm Regnal. I hate this guy's class, so I slack off in the back. You can sit somewhere else if you don't like that. If you don't make too much noise, I'll be able to sleep through the whole lecture.",
+        "message":"Hi, kid, I'm Regnal. I hate this guy's class, so I slack off in the back. You can sit somewhere else if you don't like that. If you don't make too much noise, I'll be able to sleep through the whole lecture.",
         "switchToNPC":"brightportstudent4",
         "replies":[
             {
@@ -3705,7 +3705,7 @@
     },
     {
         "id":"poisonland_lecture2",
-        "message":"Allow me to do that, sir. Ahem, the foolish coalitions fought each other for years in vain, hurting the subjects of the kingdom and destroying the legacy of King Luthor, even burning down Fallhaven in the struggle for their own benefit. It was the magnanimous Lord Geomyr who saw this and couldn't stand by any longer, so he raised the legions of Feygard at the plea of the people of Aewhata.",
+        "message":"Allow me to do that, sir. Ahem, the foolish coalitions fought each other for years in vain, hurting the subjects of the kingdom and destroying the legacy of King Luthor, even burning down Fallhaven in the struggle for their own benefit. It was the magnanimous Lord Geomyr who saw this and couldn't stand by any longer, so he raised the legions of Feygard at the plea of the people of Aewatha.",
         "switchToNPC":"brightportstudent8",
         "replies":[
             {
@@ -3860,7 +3860,7 @@
     },
     {
         "id":"poisonland_lecture_aurelia",
-        "message":"I agree, it is quite uncomfortable having to share the textbook, as I'm used to having it all to myself. Good thing I always carry mine own me! I can share it with a fellow lover of history!",
+        "message":"I agree, it is quite uncomfortable having to share the textbook, as I'm used to having it all to myself. Good thing I always carry my own with me! I can share it with a fellow lover of history!",
         "switchToNPC":"brightportstudent8",
         "replies":[
             {
@@ -3887,7 +3887,7 @@
         "switchToNPC":"brightportstudent4",
         "replies":[
             {
-                "text":"It's fine. Suits me eitherway.",
+                "text":"It's fine. Suits me either way.",
                 "nextPhraseID":"poisonland_lecture5"
             }
         ]
@@ -3922,7 +3922,7 @@
     },
     {
         "id":"poisonland_lecture8",
-        "message":"Though their request was little more than a demand that Feygard hasten its advance and abandon its caution, it proved fortuitous. Once the tired and war-weary people of Brimhaven learned of this news, it inspired a fervor that only a wounded prey animal fighting for survival could muster. Rather than the fight they expected, a portion of the Nor City soldiers themselves renounced their allegiance to their commander. A man known to us only as Houdart Vergas, he fell in the Battle of the Duleian and, as he was adopted rather than a trueborn Houdart, no knowledge of his life remains other than the accounts of the battle.",
+        "message":"Though their request was little more than a demand that Feygard hasten its advance and abandon its caution, it proved fortuitous. Once the tired and war-weary people of Brimhaven learned of this news, it inspired a fervor that only a wounded prey animal fighting for survival could muster. Rather than the fight they expected, a portion of the Nor City soldiers themselves renounced their allegiance to their commander. A man known to us only as Vergas. He fell in the Battle of the Duleian and, as he was adopted rather than a trueborn Houdart, no knowledge of his life remains other than the accounts of the battle.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -3933,7 +3933,7 @@
     },
     {
         "id":"poisonland_lecture9",
-        "message":"The Feygard troops arrived in a friendly town, though the locals foolishly spoke of the Shadow, the light of reason they displayed was the motive the town stands unharmed to this day over the foolish Stoutforders, who dwell among ruins.",
+        "message":"The Feygard troops arrived in a friendly town. Though the locals foolishly spoke of the Shadow, the light of reason they displayed was the reason the town stands unharmed to this day over the foolish Stoutforders, who dwell among ruins.",
         "replies":[
             {
                 "text":"N",
@@ -4241,7 +4241,7 @@
     },
     {
         "id":"poisonland_lecture16",
-        "message":"The Feygard legion stopped somewhere south of the bridge. General Ahrensbach would not have risked crossing the bridge to Brightport nor marching through the dense forest. Instead he intended to circle the ravine and take Brightport from the south, which, lacking natural fortifications was harder to defend than Brimhaven. His plans were cut short, however, by the Eastern Coalition. They had maneuvered in such a way that the Feygardian heavy infantry faced south while the attack came from the north. In summary, a diversion, and an ambush from the forest. Though the legions of Feygard were not so weak as to fall to such tricks.",
+        "message":"The Feygard legion stopped somewhere south of the bridge. General Ahrensbach would not have risked crossing the bridge to Brightport nor marching through the dense forest. Instead he intended to circle the ravine and take Brightport from the south, which, lacking natural fortifications, was harder to defend than Brimhaven. His plans were cut short, however, by the Eastern Coalition. They had maneuvered in such a way that the Feygardian heavy infantry faced south while the attack came from the north. In summary, a diversion, and an ambush from the forest. Though the legions of Feygard were not so weak as to fall to such tricks.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4428,7 +4428,7 @@
     },
     {
         "id":"poisonland_lecture22",
-        "message":"The boy dejectedly sits back down in his seat, seemingly having wanted to say something",
+        "message":"The boy dejectedly sits back down in his seat, seemingly having wanted to say something.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -5219,7 +5219,7 @@
     },
     {
         "id":"poisonland_rubiano7",
-        "message":"That fool! the mission ended the moment he got stranded. This determination of his might be the end of his life.",
+        "message":"That fool! The mission ended the moment he got stranded. This determination of his might be the end of his life.",
         "replies":[
             {
                 "text":"I wouldn't discount him so soon.",
@@ -5565,17 +5565,17 @@
     },
     {
         "id":"poisonland_thaddeus7",
-        "message":"It's called that because you play it with this ball we have. It can get pretty intense.",
+        "message":"It's called that because you play with this ball we have. It can get pretty intense.",
         "replies":[
             {
-                "text":"I see. bye.",
+                "text":"I see. Bye.",
                 "nextPhraseID":"X"
             }
         ]
     },
     {
         "id":"poisonland_dinan",
-        "message":"Hi kid. Go ahead and order. I'm waiting for mine.",
+        "message":"Hi, kid. Go ahead and order. I'm waiting for mine.",
         "replies":[
             {
                 "text":"Why would you be waiting? They sell the pastries up front.",
@@ -5703,7 +5703,7 @@
     },
     {
         "id":"poisonland_oswald1",
-        "message":"A no is a no, $playername. ",
+        "message":"A no is a no, $playername.",
         "replies":[
             {
                 "text":"Please, please, please.",
@@ -6032,7 +6032,13 @@
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_apology_success1"
+                "nextPhraseID":"poisonland_apology_success1",
+                "requires":[
+                    {
+                        "requireType":"random",
+                        "requireID":"50"
+                    }
+                ]
             },
             {
                 "text":"N",
@@ -6771,7 +6777,7 @@
                 ]
             },
             {
-                "text":"I lost it actually.",
+                "text":"I lost it, actually.",
                 "nextPhraseID":"poisonland_ysolde21",
                 "requires":[
                     {
@@ -9273,7 +9279,7 @@
     },
     {
         "id":"poisonland_charredrolls",
-        "message":"You open the compartment and smoke bursts out. After coughing for a moment, the smoke clears to reveal three blackened lumps.",
+        "message":"You open the compartment and smoke bursts out. After you cough for a moment, the smoke clears to reveal three blackened lumps.",
         "rewards":[
             {
                 "rewardType":"giveItem",
@@ -9728,7 +9734,7 @@
     },
     {
         "id":"poisonland_charredpie",
-        "message":"You open the compartment and smoke bursts out. After coughing for a moment, the smoke clears to reveal the pie has been charred.",
+        "message":"You open the compartment and smoke bursts out. After you cough for a moment, the smoke clears to reveal the pie has been charred.",
         "rewards":[
             {
                 "rewardType":"giveItem",
@@ -9910,7 +9916,7 @@
                 ]
             },
             {
-                "text":"Time for a taste test!",
+                "text":"\"Time for a taste test!\"",
                 "nextPhraseID":"X"
             }
         ],
@@ -9946,7 +9952,7 @@
                 "nextPhraseID":"poisonland_oven_clean"
             },
             {
-                "text":"Time for a taste testing!",
+                "text":"Time for a taste test!",
                 "nextPhraseID":"X"
             }
         ],
@@ -9982,7 +9988,7 @@
                 "nextPhraseID":"poisonland_oven_clean"
             },
             {
-                "text":"Time for a taste testing!",
+                "text":"Time for a taste test!",
                 "nextPhraseID":"X"
             }
         ],
@@ -10018,7 +10024,7 @@
                 "nextPhraseID":"poisonland_oven_clean"
             },
             {
-                "text":"Time for a taste testing!",
+                "text":"Time for a taste test!",
                 "nextPhraseID":"X"
             }
         ],
@@ -10097,7 +10103,7 @@
                 "nextPhraseID":"poisonland_oven_clean"
             },
             {
-                "text":"Time for a taste testing.",
+                "text":"Time for a taste test.",
                 "nextPhraseID":"X"
             }
         ],
@@ -10133,7 +10139,7 @@
                 "nextPhraseID":"poisonland_oven_clean"
             },
             {
-                "text":"Time for a taste testing.",
+                "text":"Time for a taste test.",
                 "nextPhraseID":"X"
             }
         ],
@@ -10169,7 +10175,7 @@
                 "nextPhraseID":"poisonland_oven_clean"
             },
             {
-                "text":"Time for a taste testing.",
+                "text":"Time for a taste test.",
                 "nextPhraseID":"X"
             }
         ],
@@ -10341,7 +10347,7 @@
                 "nextPhraseID":"poisonland_oven_clean"
             },
             {
-                "text":"Time for a taste testing!",
+                "text":"Time for a taste test!",
                 "nextPhraseID":"X"
             }
         ],
@@ -10377,7 +10383,7 @@
                 "nextPhraseID":"poisonland_oven_clean"
             },
             {
-                "text":"Time for a taste testing!",
+                "text":"Time for a taste test!",
                 "nextPhraseID":"X"
             }
         ],
@@ -10413,7 +10419,7 @@
                 "nextPhraseID":"poisonland_oven_clean"
             },
             {
-                "text":"Time for a taste testing!",
+                "text":"Time for a taste test!",
                 "nextPhraseID":"X"
             }
         ],
@@ -10449,7 +10455,7 @@
                 "nextPhraseID":"poisonland_oven_clean"
             },
             {
-                "text":"Time for a taste testing!",
+                "text":"Time for a taste test!",
                 "nextPhraseID":"X"
             }
         ],
@@ -10485,7 +10491,7 @@
                 "nextPhraseID":"poisonland_oven_clean"
             },
             {
-                "text":"Time for a taste testing.",
+                "text":"Time for a taste test.",
                 "nextPhraseID":"X"
             }
         ],
@@ -10521,7 +10527,7 @@
                 "nextPhraseID":"poisonland_oven_clean"
             },
             {
-                "text":"Time for a taste testing.",
+                "text":"Time for a taste test.",
                 "nextPhraseID":"X"
             }
         ],
@@ -10557,7 +10563,7 @@
                 "nextPhraseID":"poisonland_oven_clean"
             },
             {
-                "text":"Time for a taste testing.",
+                "text":"Time for a taste test.",
                 "nextPhraseID":"X"
             }
         ],
@@ -10593,7 +10599,7 @@
                 "nextPhraseID":"poisonland_oven_clean"
             },
             {
-                "text":"Time for a taste testing.",
+                "text":"Time for a taste test.",
                 "nextPhraseID":"X"
             }
         ],
@@ -10622,7 +10628,7 @@
     },
     {
         "id":"poisonland_undercookedtart1",
-        "message":"You open the compartment to a disappointing sight, the tart didn't bake at all.",
+        "message":"You open the compartment to a disappointing sight: the tart didn't bake at all.",
         "replies":[
             {
                 "text":"I'll redeem myself by baking something else.",
@@ -10653,7 +10659,7 @@
     },
     {
         "id":"poisonland_undercookedtart2",
-        "message":"You open the compartment to a disappointing sight, the tart didn't bake at all.",
+        "message":"You open the compartment to a disappointing sight: the tart didn't bake at all.",
         "replies":[
             {
                 "text":"I'll redeem myself by baking something else.",
@@ -10684,7 +10690,7 @@
     },
     {
         "id":"poisonland_undercookedtart3",
-        "message":"You open the compartment to a disappointing sight, the tart didn't bake at all.",
+        "message":"You open the compartment to a disappointing sight: the tart didn't bake at all.",
         "replies":[
             {
                 "text":"I'll redeem myself by baking something else.",
@@ -10715,7 +10721,7 @@
     },
     {
         "id":"poisonland_undercookedtart4",
-        "message":"You open the compartment to a disappointing sight, the chocolate tart didn't bake at all, what a waste!",
+        "message":"You open the compartment to a disappointing the chocolate tart didn't bake at all. What a waste!",
         "replies":[
             {
                 "text":"I'll redeem myself by baking something else.",
@@ -10753,7 +10759,7 @@
                 "nextPhraseID":"poisonland_oven_clean"
             },
             {
-                "text":"Time for a taste testing!",
+                "text":"Time for a taste test!",
                 "nextPhraseID":"X"
             }
         ],
@@ -10789,7 +10795,7 @@
                 "nextPhraseID":"poisonland_oven_clean"
             },
             {
-                "text":"Time for a taste testing!",
+                "text":"Time for a taste test!",
                 "nextPhraseID":"X"
             }
         ],
@@ -10825,7 +10831,7 @@
                 "nextPhraseID":"poisonland_oven_clean"
             },
             {
-                "text":"Time for a taste testing!",
+                "text":"Time for a taste test!",
                 "nextPhraseID":"X"
             }
         ],
@@ -10861,7 +10867,7 @@
                 "nextPhraseID":"poisonland_oven_clean"
             },
             {
-                "text":"Time for a taste testing!",
+                "text":"Time for a taste test!",
                 "nextPhraseID":"X"
             }
         ],
@@ -10897,7 +10903,7 @@
                 "nextPhraseID":"poisonland_oven_clean"
             },
             {
-                "text":"Time for a taste testing.",
+                "text":"Time for a taste test.",
                 "nextPhraseID":"X"
             }
         ],
@@ -10933,7 +10939,7 @@
                 "nextPhraseID":"poisonland_oven_clean"
             },
             {
-                "text":"Time for a taste testing.",
+                "text":"Time for a taste test.",
                 "nextPhraseID":"X"
             }
         ],
@@ -10964,7 +10970,7 @@
                 "nextPhraseID":"poisonland_oven_clean"
             },
             {
-                "text":"Time for a taste testing.",
+                "text":"Time for a taste test.",
                 "nextPhraseID":"X"
             }
         ],
@@ -11000,7 +11006,7 @@
                 "nextPhraseID":"poisonland_oven_clean"
             },
             {
-                "text":"Time for a taste testing.",
+                "text":"Time for a taste test.",
                 "nextPhraseID":"X"
             }
         ],
@@ -11844,7 +11850,7 @@
     },
     {
         "id":"poisonland_ysolde_tutorial5alt",
-        "message":"At some point, Ysolde noticed you hadn't added firewood and refueled the oven herself.",
+        "message":"At some point, Ysolde noticed you hadn't added firewood and she refueled the oven herself.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -15664,7 +15670,7 @@
     },
     {
         "id":"poisonland_ysolde41",
-        "message":"Sorry $playername. You need to have more experience baking before I can teach you that.",
+        "message":"Sorry, $playername. You need to have more experience baking before I can teach you that.",
         "replies":[
             {
                 "text":"I see. Then I'll go get that experience.",
@@ -15980,7 +15986,7 @@
     },
     {
         "id":"poisonland_oven_achievement",
-        "message":"You stand before the oven and a strange sense of realization hits, you've baked enough times to understand what this feeling is. - You've used every possible combination of ingredients, recipes, and heat. There are no new discoveries to make.",
+        "message":"You stand before the oven and a strange sense of realization hits: you've baked enough times to understand what this feeling is. - You've used every possible combination of ingredients, recipes, and heat. There are no new discoveries to make.",
         "replies":[
             {
                 "text":"Yet the baking shall persist.",
@@ -16146,7 +16152,7 @@
     },
     {
         "id":"poisonland_agnese5",
-        "message":"it was a fluke! The embers do not choose whom to bless.",
+        "message":"It was a fluke! The embers do not choose whom to bless.",
         "switchToNPC":"brightportstudent2",
         "replies":[
             {
@@ -16344,7 +16350,7 @@
     },
     {
         "id":"poisonland_dinan4",
-        "message":"She shuts herself in her room too often. I gave her a piece of cake to cheer up the other day, and she hasn't talked to me since.",
+        "message":"She shuts herself in her room too often. I gave her a piece of cake to cheer her up the other day, and she hasn't talked to me since.",
         "replies":[
             {
                 "text":"Oh, I guess that's how things are.",
@@ -17102,7 +17108,7 @@
     },
     {
         "id":"poisonland_beltran5",
-        "message":"Many others were similarly on alert. I didn't wait long, grabbed my brother Tabeth and ran from those foul creatures. But in the darkness of night. I stumbled down and hit a rock, injuring my leg badly.",
+        "message":"Many others were similarly on alert. I didn't wait long, grabbed my brother Tabeth and ran from those foul creatures. But in the darkness of night, I stumbled down and hit a rock, injuring my leg badly.",
         "replies":[
             {
                 "text":"N",
@@ -18395,7 +18401,7 @@
     },
     {
         "id":"poisonland_fungus_chonker1",
-        "message":"That fungus is a chonker. A really nice donker. A really good splonker. Let's go $playername! have a bite!",
+        "message":"That fungus is a chonker. A really nice donker. A really good splonker. Let's go $playername! Have a bite!",
         "switchToNPC":"poisonland_oublig",
         "replies":[
             {
@@ -18693,7 +18699,7 @@
                 "nextPhraseID":"poisonland_kitty1"
             },
             {
-                "text":"Bye-bye kitty.",
+                "text":"Bye-bye, kitty.",
                 "nextPhraseID":"X"
             }
         ]
@@ -19038,7 +19044,7 @@
     },
     {
         "id":"poisonland_dak3",
-        "message":"What brings you before the great Dark, he who grasped the chains and broke the shackles!",
+        "message":"What brings you before the great Dark, he who grasped the chains and broke the shackles!?",
         "replies":[
             {
                 "text":"I just stumbled upon this place and decided not to slaughter you like I did those pests in Charwood.",
@@ -19310,7 +19316,7 @@
         "switchToNPC":"poisonland_dak",
         "replies":[
             {
-                "text":"So the other goblins are still under the Shamans' influence?",
+                "text":"So the other goblins are still under the shamans' influence?",
                 "nextPhraseID":"poisonland_dak18alt"
             },
             {
@@ -20504,7 +20510,7 @@
     },
     {
         "id":"poisonland_maevalia3",
-        "message":"Indeed. You had no reason to help us, yet you went above and beyond. You not only helped find our missing people but also dealt with those hordes of monsters... If Morenavia was still around... she would've carved a statue in your honor.",
+        "message":"Indeed. You had no reason to help us, yet you went above and beyond. You not only helped find our missing people but also dealt with those hordes of monsters... If Morenavia were still around... she would've carved a statue in your honor.",
         "switchToNPC":"maevalia",
         "replies":[
             {
@@ -20588,7 +20594,7 @@
     },
     {
         "id":"poisonland_charwood_empty2",
-        "message":"It's true that signal before was rung by the goblins. Charwood is devoid of them now.",
+        "message":"So that signal before was rung by the goblins. Charwood is devoid of them now.",
         "replies":[
             {
                 "text":"I should tell Maevalia about this.",
@@ -20763,7 +20769,7 @@
     },
     {
         "id":"poisonland_retep2",
-        "message":"D-dont make me do that again, you fool! The water is r-really cold!",
+        "message":"D-don't make me do that again, you fool! The water is r-really cold!",
         "replies":[
             {
                 "text":"Thanks a lot. I couldn't have swum out.",
@@ -20856,7 +20862,7 @@
     },
     {
         "id":"poisonland_dartaxfight_narration2",
-        "message":"You...! You killed those who carry the power of Thukuzun! prepare to die!",
+        "message":"You...! You killed those who carry the power of Thukuzun! Prepare to die!",
         "switchToNPC":"poisonland_goblinking_display",
         "replies":[
             {
@@ -20910,7 +20916,7 @@
         "message":"You stand at the edge of the massive gash stretching before you.",
         "replies":[
             {
-                "text":"[Peer into the depths]",
+                "text":"[Peer into the depths.]",
                 "nextPhraseID":"poisonland_gash0"
             }
         ]
@@ -21579,7 +21585,7 @@
         "message":"I'll turn a blind eye to your presence as long as you do the same with mine.",
         "replies":[
             {
-                "text":"Hold your horses, might you be the culprit?",
+                "text":"Hold your horses. Might you be the culprit?",
                 "nextPhraseID":"poisonland_aurelia_after_norest1_2",
                 "requires":[
                     {
@@ -21641,7 +21647,7 @@
                 "nextPhraseID":"X"
             },
             {
-                "text":"Move aside you're blocking the space.",
+                "text":"Move aside. You're blocking the way.",
                 "nextPhraseID":"X"
             }
         ]
@@ -21699,7 +21705,7 @@
     },
     {
         "id":"poisonland_frederich8",
-        "message":"When I first traveled here from Feygard, our group arrived in Brimhaven around midday, and we decided to rest for the day. We stopped at a local establishment and were served soup made mainly with duck eggs. It made our tiredness fade, and we continued travelling, covering a great distance that day.",
+        "message":"When I first traveled here from Feygard, our group arrived in Brimhaven around midday, and we decided to rest for the day. We stopped at a local establishment and were served soup made mainly with duck eggs. It made our tiredness fade, and we continued traveling, covering a great distance that day.",
         "replies":[
             {
                 "text":"N",
@@ -21972,7 +21978,7 @@
                 "nextPhraseID":"X"
             },
             {
-                "text":"I'm clueless who could make it for me, but I'll manage.",
+                "text":"I'm clueless as to who could make it for me, but I'll manage.",
                 "nextPhraseID":"X"
             }
         ],
@@ -22318,7 +22324,7 @@
     },
     {
         "id":"poisonland_lowyna2",
-        "message":"Here it is. turned out pretty well, eh? I really love the tingle.",
+        "message":"Here it is. Turned out pretty well, eh? I really love the tingle.",
         "replies":[
             {
                 "text":"I'm not sure it's supposed to tingle... Well, thanks anyway.",
@@ -22497,7 +22503,7 @@
     },
     {
         "id":"poisonland_crescenzio",
-        "message":"We don't cook soups. It is simply not part of the local cuisine",
+        "message":"We don't cook soups. It is simply not part of the local cuisine.",
         "replies":[
             {
                 "text":"I'll find someone else to do it, hopefully.",
@@ -22842,7 +22848,7 @@
     },
     {
         "id":"poisonland_evelina",
-        "message":"You talk to the girl but she won't wake up.",
+        "message":"You talk to the girl, but she won't wake up.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -23066,7 +23072,7 @@
         "message":"I have this rare sword that I would be willing to sell you. It's called 'Klingenlied'.",
         "replies":[
             {
-                "text":"Sounds interesting, how much does it cost?",
+                "text":"Sounds interesting. How much does it cost?",
                 "nextPhraseID":"poisonland_fiamma2"
             }
         ]
@@ -23094,7 +23100,7 @@
     },
     {
         "id":"poisonland_fiamma3",
-        "message":"Fiamma examines the gemstone in a ray of sunlight.] Brilliant! This will make a magnificent sword, for personal use. Here is that second-rate foreign sword.",
+        "message":"[Fiamma examines the gemstone in a ray of sunlight.] Brilliant! This will make a magnificent sword, for personal use. Here is that second-rate foreign sword.",
         "replies":[
             {
                 "text":"Time to examine it!",
@@ -23143,6 +23149,7 @@
             },
             {
                 "text":"I checked with Gison and Nimael and they couldn't. I'll find someone else to do it, hopefully.",
+                "nextPhraseID":"X",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -23190,7 +23197,7 @@
     },
     {
         "id":"poisonland_lecture7alt",
-        "message":"Furthermore, five years of rationing have weakened us beyond our capacity for further resistance, but we have come to tell you this. Though the Easterners remain strong, within our meager capabilities we pledge to the venerable city our utmost allegiance and strength, so that peace may return to Aewhata and the injustice done against the Shadow at the hands of those who would rather see Dhayavar burn than prosper may be corrected...",
+        "message":"Furthermore, five years of rationing have weakened us beyond our capacity for further resistance, but we have come to tell you this. Though the Easterners remain strong, within our meager capabilities we pledge to the venerable city our utmost allegiance and strength, so that peace may return to Aewatha and the injustice done against the Shadow at the hands of those who would rather see Dhayavar burn than prosper may be corrected...",
         "replies":[
             {
                 "text":"N",
@@ -23350,7 +23357,7 @@
     },
     {
         "id":"poisonland_brimhaven_passage",
-        "message":"Carved into the cliff wall before you, is an entrance filled with rubble and debris, from which the railway extends."
+        "message":"Carved into the cliff wall before you is an entrance filled with rubble and debris, from which the railway extends."
     },
     {
         "id":"poisonland_gael",

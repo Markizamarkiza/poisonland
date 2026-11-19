@@ -250,14 +250,14 @@
                 "nextPhraseID":"maevalia_d7"
             },
             {
-                "text":"This all sounds too dangerous for me. I better not get involved.",
+                "text":"This all sounds too dangerous for me. I'd better not get involved.",
                 "nextPhraseID":"maevalia_d6"
             }
         ]
     },
     {
         "id":"maevalia_h7",
-        "message":"You manage to find our missing people and also freed us from the creature that caused all this trouble.",
+        "message":"You manage to find our missing people, and freed us from the creature that caused all this trouble.",
         "replies":[
             {
                 "text":"N",
