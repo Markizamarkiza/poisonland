@@ -5,7 +5,7 @@
         "name":"Legion shield",
         "displaytype":"ordinary",
         "category":"shld_mtl_li",
-        "description":"A standard-issue shield for all Feygard garrisons across Aewhata.",
+        "description":"A standard-issue shield for all Feygard garrisons across Aewatha.",
         "equipEffect":{
             "increaseBlockChance":11,
             "increaseDamageResistance":1
@@ -17,7 +17,7 @@
         "name":"Legion breastplate",
         "displaytype":"ordinary",
         "category":"plmail",
-        "description":"A standard-issue armor for all Feygard garrisons across Aewhata.",
+        "description":"A standard-issue armor for all Feygard garrisons across Aewatha.",
         "equipEffect":{
             "increaseUseItemCost":1,
             "increaseAttackChance":-5,
@@ -134,6 +134,12 @@
                     "magnitude":5,
                     "duration":4,
                     "chance":"15"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
+                    "duration":4,
+                    "chance":"100"
                 }
             ]
         }
@@ -157,6 +163,12 @@
                     "magnitude":6,
                     "duration":4,
                     "chance":"15"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
+                    "duration":4,
+                    "chance":"100"
                 }
             ]
         }
@@ -180,6 +192,12 @@
                     "magnitude":7,
                     "duration":4,
                     "chance":"15"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
+                    "duration":4,
+                    "chance":"100"
                 }
             ]
         }
@@ -195,6 +213,12 @@
                 {
                     "condition":"food",
                     "magnitude":6,
+                    "duration":6,
+                    "chance":"100"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
                     "duration":6,
                     "chance":"100"
                 }
@@ -214,6 +238,12 @@
                     "magnitude":10,
                     "duration":8,
                     "chance":"100"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
+                    "duration":8,
+                    "chance":"100"
                 }
             ]
         }
@@ -229,6 +259,12 @@
                 {
                     "condition":"food",
                     "magnitude":12,
+                    "duration":8,
+                    "chance":"100"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
                     "duration":8,
                     "chance":"100"
                 }
@@ -249,6 +285,12 @@
                     "magnitude":6,
                     "duration":8,
                     "chance":"100"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
+                    "duration":8,
+                    "chance":"100"
                 }
             ]
         }
@@ -267,6 +309,12 @@
                     "magnitude":10,
                     "duration":10,
                     "chance":"100"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
+                    "duration":10,
+                    "chance":"100"
                 }
             ]
         }
@@ -283,6 +331,12 @@
                 {
                     "condition":"food",
                     "magnitude":12,
+                    "duration":10,
+                    "chance":"100"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
                     "duration":10,
                     "chance":"100"
                 }
@@ -315,7 +369,7 @@
     {
         "id":"poisonland_lowbake2",
         "iconID":"items_johny_baking:42",
-        "name":"Undercooked Fine Roll",
+        "name":"Undercooked fine roll",
         "category":"food",
         "description":"It seems the dough never baked at all.",
         "useEffect":{
@@ -331,6 +385,12 @@
                     "magnitude":3,
                     "duration":4,
                     "chance":"15"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
+                    "duration":4,
+                    "chance":"100"
                 }
             ]
         }
@@ -338,7 +398,7 @@
     {
         "id":"poisonland_lowbake3",
         "iconID":"items_johny_baking:45",
-        "name":"Undercooked Sweet Roll",
+        "name":"Undercooked sweet roll",
         "category":"food",
         "description":"A waste of fine ingredients. It seems the dough never baked at all.",
         "useEffect":{
@@ -354,6 +414,12 @@
                     "magnitude":4,
                     "duration":4,
                     "chance":"15"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
+                    "duration":4,
+                    "chance":"100"
                 }
             ]
         }
@@ -361,7 +427,7 @@
     {
         "id":"poisonland_midbake1",
         "iconID":"items_johny_baking:1",
-        "name":"Baked Plain Roll",
+        "name":"Baked plain roll",
         "category":"food",
         "description":"A properly baked pastry, but the taste leaves a lot to be desired.",
         "useEffect":{
@@ -378,7 +444,7 @@
     {
         "id":"poisonland_midbake2",
         "iconID":"items_johny_baking:4",
-        "name":"Baked Fine Roll",
+        "name":"Baked fine roll",
         "category":"food",
         "description":"A baked pastry, something you would feel good sharing with others.",
         "useEffect":{
@@ -388,6 +454,12 @@
                     "magnitude":4,
                     "duration":6,
                     "chance":"100"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
+                    "duration":6,
+                    "chance":"100"
                 }
             ]
         }
@@ -395,7 +467,7 @@
     {
         "id":"poisonland_midbake3",
         "iconID":"items_johny_baking:7",
-        "name":"Baked Sweet Roll",
+        "name":"Baked sweet roll",
         "category":"food",
         "description":"A baked pastry. The taste is exciting.",
         "useEffect":{
@@ -405,6 +477,12 @@
                     "magnitude":5,
                     "duration":6,
                     "chance":"100"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
+                    "duration":6,
+                    "chance":"100"
                 }
             ]
         }
@@ -412,7 +490,7 @@
     {
         "id":"poisonland_highbake1",
         "iconID":"items_johny_baking:2",
-        "name":"Well-baked Plain Roll",
+        "name":"Well-baked plain roll",
         "category":"food",
         "description":"A well-baked but simple pastry.",
         "useEffect":{
@@ -429,7 +507,7 @@
     {
         "id":"poisonland_highbake2",
         "iconID":"items_johny_baking:5",
-        "name":"Well-baked Fine Roll",
+        "name":"Well-baked fine roll",
         "category":"food",
         "description":"A well-baked pastry, something you would visit a bakery for.",
         "useEffect":{
@@ -439,6 +517,12 @@
                     "magnitude":4,
                     "duration":8,
                     "chance":"100"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
+                    "duration":8,
+                    "chance":"100"
                 }
             ]
         }
@@ -446,7 +530,7 @@
     {
         "id":"poisonland_highbake3",
         "iconID":"items_johny_baking:8",
-        "name":"Well-baked Sweet Roll",
+        "name":"Well-baked sweet roll",
         "displaytype":"rare",
         "category":"food",
         "description":"A well-baked pastry. The taste is a skillful blend of texture and flavor.",
@@ -457,6 +541,12 @@
                     "magnitude":5,
                     "duration":8,
                     "chance":"100"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
+                    "duration":8,
+                    "chance":"100"
                 }
             ]
         }
@@ -464,7 +554,7 @@
     {
         "id":"poisonland_lowbake4",
         "iconID":"items_johny_baking:40",
-        "name":"Undercooked Plain Tart",
+        "name":"Undercooked plain tart",
         "category":"food",
         "description":"The worst of the worst. It seems the dough never baked at all.",
         "useEffect":{
@@ -487,7 +577,7 @@
     {
         "id":"poisonland_lowbake5",
         "iconID":"items_johny_baking:43",
-        "name":"Undercooked Fine Tart",
+        "name":"Undercooked fine tart",
         "category":"food",
         "description":"It seems the dough never baked at all.",
         "useEffect":{
@@ -503,6 +593,12 @@
                     "magnitude":4,
                     "duration":4,
                     "chance":"15"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
+                    "duration":4,
+                    "chance":"100"
                 }
             ]
         }
@@ -510,7 +606,7 @@
     {
         "id":"poisonland_lowbake6",
         "iconID":"items_johny_baking:46",
-        "name":"Undercooked Sweet Tart",
+        "name":"Undercooked sweet tart",
         "category":"food",
         "description":"A waste of fine ingredients. It seems the dough never baked at all.",
         "useEffect":{
@@ -526,6 +622,12 @@
                     "magnitude":5,
                     "duration":4,
                     "chance":"15"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
+                    "duration":4,
+                    "chance":"100"
                 }
             ]
         }
@@ -533,7 +635,7 @@
     {
         "id":"poisonland_midbake4",
         "iconID":"items_johny_baking:14",
-        "name":"Baked Plain Tart",
+        "name":"Baked plain tart",
         "category":"food",
         "description":"A properly baked pastry, but the taste leaves a lot to be desired.",
         "useEffect":{
@@ -550,7 +652,7 @@
     {
         "id":"poisonland_midbake5",
         "iconID":"items_johny_baking:17",
-        "name":"Baked Fine Tart",
+        "name":"Baked fine tart",
         "category":"food",
         "description":"A properly baked pastry, something you would feel good sharing with others.",
         "useEffect":{
@@ -560,6 +662,12 @@
                     "magnitude":6,
                     "duration":8,
                     "chance":"100"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
+                    "duration":8,
+                    "chance":"100"
                 }
             ]
         }
@@ -567,7 +675,7 @@
     {
         "id":"poisonland_midbake6",
         "iconID":"items_johny_baking:20",
-        "name":"Baked Sweet Tart",
+        "name":"Baked sweet tart",
         "category":"food",
         "description":"A baked pastry. The taste is exciting.",
         "useEffect":{
@@ -577,6 +685,12 @@
                     "magnitude":7,
                     "duration":8,
                     "chance":"100"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
+                    "duration":8,
+                    "chance":"100"
                 }
             ]
         }
@@ -584,7 +698,7 @@
     {
         "id":"poisonland_highbake4",
         "iconID":"items_johny_baking:15",
-        "name":"Well-baked Plain Tart",
+        "name":"Well-baked plain tart",
         "category":"food",
         "description":"A well-baked but simple pastry.",
         "useEffect":{
@@ -601,7 +715,7 @@
     {
         "id":"poisonland_highbake5",
         "iconID":"items_johny_baking:18",
-        "name":"Well-baked Fine Tart",
+        "name":"Well-baked fine tart",
         "category":"food",
         "description":"A well-baked pastry, something you would visit a bakery for.",
         "useEffect":{
@@ -611,6 +725,12 @@
                     "magnitude":6,
                     "duration":10,
                     "chance":"100"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
+                    "duration":10,
+                    "chance":"100"
                 }
             ]
         }
@@ -618,7 +738,7 @@
     {
         "id":"poisonland_highbake6",
         "iconID":"items_johny_baking:21",
-        "name":"Well-baked Sweet Tart",
+        "name":"Well-baked sweet tart",
         "displaytype":"rare",
         "category":"food",
         "description":"A well-baked pastry. The taste is a skillful blend of texture and flavor.",
@@ -629,6 +749,12 @@
                     "magnitude":7,
                     "duration":10,
                     "chance":"100"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
+                    "duration":10,
+                    "chance":"100"
                 }
             ]
         }
@@ -636,7 +762,7 @@
     {
         "id":"poisonland_lowbake7",
         "iconID":"items_johny_baking:41",
-        "name":"Undercooked Plain Pie",
+        "name":"Undercooked plain pie",
         "category":"food",
         "description":"The worst of the worst. It seems the dough never baked at all.",
         "useEffect":{
@@ -659,7 +785,7 @@
     {
         "id":"poisonland_lowbake8",
         "iconID":"items_johny_baking:44",
-        "name":"Undercooked Fine Pie",
+        "name":"Undercooked fine pie",
         "category":"food",
         "description":"It seems the dough never baked at all.",
         "useEffect":{
@@ -675,6 +801,12 @@
                     "magnitude":5,
                     "duration":4,
                     "chance":"15"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
+                    "duration":4,
+                    "chance":"100"
                 }
             ]
         }
@@ -682,7 +814,7 @@
     {
         "id":"poisonland_lowbake9",
         "iconID":"items_johny_baking:47",
-        "name":"Undercooked Sweet Pie",
+        "name":"Undercooked sweet pie",
         "category":"food",
         "description":"A waste of fine ingredients. It seems the dough never baked at all.",
         "useEffect":{
@@ -698,6 +830,12 @@
                     "magnitude":7,
                     "duration":4,
                     "chance":"15"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
+                    "duration":4,
+                    "chance":"100"
                 }
             ]
         }
@@ -705,7 +843,7 @@
     {
         "id":"poisonland_midbake7",
         "iconID":"items_johny_baking:27",
-        "name":"Baked Plain Pie",
+        "name":"Baked plain pie",
         "category":"food",
         "description":"A properly baked pastry, but the taste leaves a lot to be desired.",
         "useEffect":{
@@ -722,7 +860,7 @@
     {
         "id":"poisonland_midbake8",
         "iconID":"items_johny_baking:30",
-        "name":"Baked Fine Pie",
+        "name":"Baked fine pie",
         "category":"food",
         "description":"A properly baked pastry, something you would feel good sharing with others.",
         "useEffect":{
@@ -732,6 +870,12 @@
                     "magnitude":8,
                     "duration":8,
                     "chance":"100"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
+                    "duration":8,
+                    "chance":"100"
                 }
             ]
         }
@@ -739,7 +883,7 @@
     {
         "id":"poisonland_midbake9",
         "iconID":"items_johny_baking:33",
-        "name":"Baked Sweet Pie",
+        "name":"Baked sweet pie",
         "displaytype":"ordinary",
         "category":"food",
         "description":"A baked pastry. The taste is exciting.",
@@ -750,6 +894,12 @@
                     "magnitude":10,
                     "duration":8,
                     "chance":"100"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
+                    "duration":8,
+                    "chance":"100"
                 }
             ]
         }
@@ -757,7 +907,7 @@
     {
         "id":"poisonland_highbake7",
         "iconID":"items_johny_baking:28",
-        "name":"Well-baked Plain Pie",
+        "name":"Well-baked plain pie",
         "category":"food",
         "description":"A well-baked but simple pastry.",
         "useEffect":{
@@ -774,7 +924,7 @@
     {
         "id":"poisonland_highbake8",
         "iconID":"items_johny_baking:31",
-        "name":"Well-baked Fine Pie",
+        "name":"Well-baked fine pie",
         "category":"food",
         "description":"A well-baked pastry, something a bakery would be famous for.",
         "useEffect":{
@@ -782,6 +932,12 @@
                 {
                     "condition":"food",
                     "magnitude":8,
+                    "duration":10,
+                    "chance":"100"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
                     "duration":10,
                     "chance":"100"
                 }
@@ -800,6 +956,12 @@
                 {
                     "condition":"food",
                     "magnitude":10,
+                    "duration":10,
+                    "chance":"100"
+                },
+                {
+                    "condition":"sweet_tooth",
+                    "magnitude":1,
                     "duration":10,
                     "chance":"100"
                 }
@@ -1233,10 +1395,16 @@
         "category":"weapon_blocking",
         "description":"A pair of shackles and chains enchanted to burden anyone who touches them. If spun around an opponent, they will hardly be able to avoid attacks or remove them.",
         "equipEffect":{
+            "increaseAttackDamage":{
+                "min":0,
+                "max":3
+            },
             "increaseMoveCost":2,
             "increaseUseItemCost":1,
+            "increaseAttackCost":1,
             "increaseBlockChance":-10,
-            "increaseDamageResistance":1
+            "increaseDamageResistance":1,
+            "setNonWeaponDamageModifier":98
         },
         "hitEffect":{
             "conditionsTarget":[
