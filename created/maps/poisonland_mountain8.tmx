@@ -214,7 +214,7 @@
    eJxjYKANeCzGwFCqgF9NiQJhNdQG1LCTGL+RCwYiTIYSGA2fUTAKyAcAAIMHwQ==
   </data>
  </layer>
- <layer id="6" name="Walkable" width="19" height="20">
+ <layer id="6" name="Walkable" width="19" height="20" visible="0">
   <data encoding="base64" compression="zlib">
    eJytlMsNACAMQp3C/VdyI08mpoEWqk16UXzgJ645xgqN6p6L+qpdXuURGWwt0jG/LJeT+9YxRicXq2zv7MwUjlrRD40j7+oukU/GZrnUN9jN9eJ/dD84nUzsTNU3w7Tun6DyXW5nvcN196zc32uuirUBJ2avDw==
   </data>
@@ -261,7 +261,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="8" name="Spawn">
+ <objectgroup id="8" name="Spawn" visible="0">
   <object id="8" name="poisonland_gargoyle" type="spawn" x="256" y="96" width="64" height="64">
    <properties>
     <property name="spawngroup" value="poisonland_gargoyle"/>

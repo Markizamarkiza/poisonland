@@ -2890,11 +2890,11 @@
     },
     {
         "id":"poisonland_brimhavenguard6",
-        "message":"The family of that individual opened the mines and became extremely wealthy. Once they had Feygard's backing, they wanted more and reached the bottom of the mine but... [Leans in and whispers] Feygard wanted a bigger slice of the pie too, and the family began relentlessly exploiting the miners to dig deeper. A few years ago, the miners finally had enough and kicked them out of Charwood. Cutting themselves off from Brimhaven, that's when the passage fell out of use.",
+        "message":"The family of that individual opened the mines and became extremely wealthy. Once they had Feygard's backing, they wanted more and reached the bottom of the mine but... [Leans in and whispers]",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_brimhavenguard6_alt"
+                "nextPhraseID":"poisonland_brimhavenguard6alt"
             }
         ],
         "rewards":[
@@ -2907,7 +2907,7 @@
     },
     {
         "id":"poisonland_brimhavenguard7",
-        "message":"Since the family ran away to Nor City, Feygard just accepted that and started dealing with the people directly. I heard they hit a new vein too. Good for them. But that is what you get for dealing with those treacherous Feygardians. You grow up into a fine Brimhavener, kid.",
+        "message":"But that is what you get for dealing with those treacherous Feygardians. You grow up into a fine Brimhavener, kid.",
         "replies":[
             {
                 "text":"I'm not from here, but sure.",
@@ -2931,7 +2931,7 @@
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_brimhavenguard7",
+                "nextPhraseID":"poisonland_brimhavenguard7alt",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -4224,7 +4224,7 @@
     },
     {
         "id":"poisonland_lecture15",
-        "message":"The memoir goes into detail here, but I will cut my reading short and continue the lecture to better capture the historical nuance of the situation. The leader of the Eastern Coalition in this battle was Commander Vergas, but alongside him were a number of paladins of the Shadow, along with their organization's leader. I believe this might explain much of the context surrounding the battle that the firsthand accounts in the memoirs lack.",
+        "message":"The account of the battle goes into detail here, but I will cut my reading short and continue the lecture to better capture the historical nuance of the situation. The leader of the Eastern Coalition in this battle was Commander Vergas, but alongside him were a number of paladins of the Shadow, along with their organization's leader. I believe this might explain much of the context surrounding the battle that the firsthand accounts in the memoirs lack.",
         "replies":[
             {
                 "text":"N",
@@ -4392,7 +4392,7 @@
     },
     {
         "id":"poisonland_lecture20",
-        "message":"Excuse me sir! There must be something you've confused, that's not entirely what-",
+        "message":"Excuse me, sir! There must be something you've confused, that's not entirely what-",
         "switchToNPC":"brightportstudent6",
         "replies":[
             {
@@ -19376,8 +19376,27 @@
         "message":"The goblin shamans use their powers to strengthen him. If you are to face Dartax, you have to take out the shamans, or else the fight would be unwinnable.",
         "replies":[
             {
+                "text":"What if I faced Dartax after the shamans had strengthened him?",
+                "nextPhraseID":"poisonland_dak28",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":92
+                    }
+                ]
+            },
+            {
                 "text":"Find the shamans and defeat them. Understood.",
-                "nextPhraseID":"X"
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":92,
+                        "negate":true
+                    }
+                ]
             }
         ],
         "rewards":[
@@ -21011,13 +21030,13 @@
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_dak25"
+                "nextPhraseID":"poisonland_dak25alt"
             }
         ]
     },
     {
         "id":"poisonland_dak25",
-        "message":"Take these enchanted shackles. Now, your silly mind must be thinking, \"What do I need them for?!\" Heh. Watch this. No one would willingly wear shackles, but you can put them on one arm and swing them like this. [Dark spins the chain in the air.] And then like this. [He throws the spinning end toward Retep and the chains spin around him.] See? You can bind any opponent's body or arms. We had to learn some tricks to escape.",
+        "message":"And then like this. [He throws the spinning end toward Retep and the chains spin around him.] See? You can bind any opponent's body or arms. We had to learn some tricks to escape.",
         "replies":[
             {
                 "text":"Umm, usefulness aside, I'd rather not receive such a morbid item.",
@@ -23375,8 +23394,48 @@
         "message":"Eek! Don't hurt us!",
         "replies":[
             {
-                "text":"These stragglers must have escaped Dartax's control after the spell was wiped out with his death.",
+                "text":"[These stragglers must have escaped Dartax's control after his spells were undone by his death.]",
                 "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak28",
+        "message":"Then twiddle and suckle your finger, little child. And return when you're stronger.",
+        "replies":[
+            {
+                "text":"I have no other choice, I guess.",
+                "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dak25alt",
+        "message":"There are these enchanted shackles. Now, your silly mind must be thinking, \"What do I need them for?!\" Heh. Watch this. No one would willingly wear shackles, but you can put them on one arm and swing them like this. [Dark spins the chain in the air.]",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dak25"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_brimhavenguard6alt",
+        "message":" Feygard wanted a bigger slice of the pie too, and the family began relentlessly exploiting the miners to dig deeper. A few years ago, the miners finally had enough and kicked them out of Charwood. Cutting themselves off from Brimhaven, that's when the passage fell out of use.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_brimhavenguard6_alt"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_brimhavenguard7alt",
+        "message":"Since the family ran away to Nor City, Feygard just accepted that and started dealing with the people directly. I heard they hit a new vein too. Good for them.  ",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_brimhavenguard7"
             }
         ]
     }

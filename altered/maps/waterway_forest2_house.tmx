@@ -192,7 +192,7 @@
  </layer>
  <layer id="3" name="Above" width="9" height="7">
   <data encoding="base64" compression="zlib">
-   eJy7yslAFHgsRr6am3zUMQcZfCJCDSEAABE7BrI=
+   eJy7yslAFHgsRr6am3zUMYdUNYQAAA0/BqM=
   </data>
  </layer>
  <layer id="4" name="Walkable" width="9" height="7" visible="0">
