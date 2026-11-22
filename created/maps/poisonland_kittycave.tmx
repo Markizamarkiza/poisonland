@@ -244,19 +244,27 @@
    eJxjYGBg8FQZOMyAx350QEieGHWE3EJIDTYMADqyG0E=
   </data>
  </layer>
- <objectgroup name="Mapevents" visible="0">
-  <object name="poisonland_cat" type="spawn" x="0" y="0" width="288" height="288">
-   <properties>
-    <property name="quantity" value="3"/>
-    <property name="spawngroup" value="poisonland_cat"/>
-   </properties>
-  </object>
- </objectgroup>
- <objectgroup name="Spawn" visible="0">
+ <objectgroup name="Mapevents" visible="0"/>
+ <objectgroup name="Spawn">
   <object name="kitty" type="mapchange" x="128" y="160" width="64" height="64"/>
   <object name="poisonland_oublig" type="spawn" x="0" y="0" width="32" height="32">
    <properties>
     <property name="spawngroup" value="poisonland_oublig"/>
+   </properties>
+  </object>
+  <object name="poisonland_cat1" type="spawn" x="64" y="96" width="192" height="160">
+   <properties>
+    <property name="spawngroup" value="poisonland_cat1"/>
+   </properties>
+  </object>
+  <object name="poisonland_cat2" type="spawn" x="64" y="96" width="192" height="160">
+   <properties>
+    <property name="spawngroup" value="poisonland_cat2"/>
+   </properties>
+  </object>
+  <object name="poisonland_cat" type="spawn" x="64" y="96" width="192" height="160">
+   <properties>
+    <property name="spawngroup" value="poisonland_cat"/>
    </properties>
   </object>
  </objectgroup>

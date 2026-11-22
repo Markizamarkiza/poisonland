@@ -261,7 +261,7 @@
         "name":"Charwood hob warrior",
         "iconID":"monsters_newb_1:91",
         "maxHP":170,
-        "moveCost":5,
+        "moveCost":3,
         "monsterClass":"humanoid",
         "movementAggressionType":"helpOthers",
         "attackDamage":{
@@ -681,7 +681,6 @@
         "id":"poisonland_cat",
         "name":"Kitty",
         "iconID":"monsters_cats:0",
-        "spawnGroup":"poisonland_cat",
         "horizontalFlipChance":50,
         "phraseID":"poisonland_kitty"
     },
@@ -689,7 +688,6 @@
         "id":"poisonland_cat1",
         "name":"Kitty",
         "iconID":"monsters_cats:4",
-        "spawnGroup":"poisonland_cat",
         "horizontalFlipChance":50,
         "phraseID":"poisonland_kitty"
     },
@@ -697,7 +695,6 @@
         "id":"poisonland_cat2",
         "name":"Kitty",
         "iconID":"monsters_cats:5",
-        "spawnGroup":"poisonland_cat",
         "horizontalFlipChance":50,
         "phraseID":"poisonland_kitty"
     },
@@ -713,6 +710,7 @@
         "iconID":"monsters_rltiles4:18",
         "maxHP":155,
         "moveCost":5,
+        "unique":1,
         "monsterClass":"humanoid",
         "movementAggressionType":"helpOthers",
         "attackDamage":{

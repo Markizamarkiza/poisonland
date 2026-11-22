@@ -220,7 +220,7 @@
    eJy7KMbAcHEUDxiGAVL1INOE1JFqH7L56IAYv5CiB91N5IYHKXpIcRs+vyHLAwB8HJ+4
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="south" type="mapchange" x="192" y="448" width="96" height="32">
    <properties>
     <property name="map" value="poisonland_mountain2"/>

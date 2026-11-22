@@ -222,7 +222,7 @@
    eJy7KMbAcBELhgFscsjyxKjBJU9IDUycEnegA2qoIeQfYtxKa/eSGv6UuptWZiGLAQDtWGfG
   </data>
  </layer>
- <objectgroup id="7" name="Mapevents">
+ <objectgroup id="7" name="Mapevents" visible="0">
   <object id="1" name="north" type="mapchange" x="192" y="0" width="64" height="32">
    <properties>
     <property name="map" value="poisonland_goblincave2"/>

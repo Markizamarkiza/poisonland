@@ -214,7 +214,7 @@
  </layer>
  <layer id="5" name="Walkable" width="25" height="18" visible="0">
   <data encoding="base64" compression="zlib">
-   eJy1VQEKwCAI9BWD/f9F+0+DESFE6Hm6OhCS9C6bORGR5xrGQGM9s2IRz+xHmugsfxBxzPuMHsOH+DNc2bhdeR6XtfY0T2l7WlF+5pt5GtV6qv1f5T/R0xnO6j29996+sdC5VUf9tbeZd8rcV7uHlqKR9aF5OPsrXzSv0VnRnmVaWzS/UW3RvwbNThY97wP+I3eq
+   eJy1VQEKgDAI9BXB/v+i/rMgxhDG0PO0dSC00rvdMhMRua8ZDDTXCysX8azrSBPt5QsijvU5o8fwIf4MVzbvVJ3HZV17mn9pe1pRfeadeRpVP9X+r/L/0dMZzuo5Pe1s31gY3Kqj6723me+UOa/eppaik/7QPNz5rfuZ/SK/KNRbNL+Rt+hfg2Yni1H3AoQiel8=
   </data>
  </layer>
  <objectgroup id="6" name="Mapevents" visible="0">

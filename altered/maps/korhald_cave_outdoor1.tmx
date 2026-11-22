@@ -323,8 +323,8 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn" visible="0">
-  <object name="izthiel_2" type="spawn" x="544" y="96" width="160" height="32">
+ <objectgroup name="Spawn">
+  <object name="poisonland_tree2_2" type="spawn" x="544" y="96" width="160" height="32">
    <properties>
     <property name="spawngroup" value="poisonland_tree2"/>
    </properties>
@@ -335,8 +335,9 @@
     <property name="spawngroup" value="poisonland_tree2"/>
    </properties>
   </object>
-  <object name="izthiel_1" type="spawn" x="384" y="192" width="320" height="96">
+  <object name="poisonland_tree2_1" type="spawn" x="544" y="192" width="128" height="256">
    <properties>
+    <property name="quantity" value="2"/>
     <property name="spawngroup" value="poisonland_tree2"/>
    </properties>
   </object>

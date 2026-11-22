@@ -214,7 +214,7 @@
    eJxjYKA+eC0/PM35RSVzRgEmAAB+GQQ4
   </data>
  </layer>
- <layer id="6" name="Walkable" width="18" height="9">
+ <layer id="6" name="Walkable" width="18" height="9" visible="0">
   <data encoding="base64" compression="zlib">
    eJy7Kc/AcHOYYxjAJ4bORlePLI4LIJuDLk7IHGLNJ9ct+PyJzx3oduILH0owAPuPaKE=
   </data>

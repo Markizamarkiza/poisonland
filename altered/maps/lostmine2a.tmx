@@ -248,6 +248,7 @@
    <properties>
     <property name="active" value="false"/>
     <property name="quantity" value="6"/>
+    <property name="respawnspeed" value="0"/>
     <property name="spawngroup" value="poisonland_lostmine_goblins"/>
    </properties>
   </object>
