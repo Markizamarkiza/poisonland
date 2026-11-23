@@ -23474,7 +23474,7 @@
             {
                 "rewardType":"questProgress",
                 "rewardID":"poisonland_nondisplay",
-                "value":119
+                "value":120
             }
         ]
     },
@@ -23508,7 +23508,7 @@
     },
     {
         "id":"poisonland_valentina1",
-        "message":"I think you should be going to Nor City now. The way there isn't quite so dangerous, and with the insignia, you'll easily be let in.",
+        "message":"I think you should be going to Nor City now. The way there isn't quite so dangerous, and with the insignia ring, you'll easily be let in.",
         "replies":[
             {
                 "text":"Thanks, mother. I will go to Nor City next.",
@@ -23532,8 +23532,8 @@
                 "requires":[
                     {
                         "requireType":"questProgress",
-                        "requireID":"Stanwickquest",
-                        "value":110
+                        "requireID":"poisonland_nondisplay",
+                        "value":120
                     }
                 ]
             },

@@ -224,13 +224,6 @@
                 "text":"Not much. [I can't tell our poor mother what Andor's been up to.]",
                 "nextPhraseID":"crossglen_valentina_andor_60"
             }
-        ],
-        "rewards":[
-            {
-                "rewardType":"questProgress",
-                "rewardID":"poisonland_nondisplay",
-                "value":119
-            }
         ]
     },
     {
@@ -400,6 +393,16 @@
                         "negate":true
                     }
                 ]
+            }
+        ]
+    },
+    {
+        "id":"parents_argue_10",
+        "message":"[You walk into the house just in time to hear the argument between Mikhail and Valentina]",
+        "replies":[
+            {
+                "text":"[You think to yourself: 'Stay brave my father']",
+                "nextPhraseID":"parents_argue_20"
             }
         ]
     }
