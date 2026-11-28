@@ -92,15 +92,7 @@
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_valentina_selector",
-                "requires":[
-                    {
-                        "requireType":"questProgress",
-                        "requireID":"Stanwickquest",
-                        "value":110,
-                        "negate":true
-                    }
-                ]
+                "nextPhraseID":"poisonland_valentina_selector"
             }
         ]
     },

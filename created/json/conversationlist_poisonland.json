@@ -2792,7 +2792,7 @@
     },
     {
         "id":"poisonland_isolatedman14",
-        "message":"Ah, that hit the spot. Thank you, kid. I should introduce myself first. My name is Heiter.",
+        "message":"Ah, that hit the spot. Thank you, kid. I should introduce myself first. My name is Hellmut.",
         "switchToNPC":"isolated_man",
         "replies":[
             {
@@ -3067,7 +3067,7 @@
     },
     {
         "id":"poisonland_heiter12",
-        "message":"Heiter puts the bottle of Charwood sap back on the table. Before you noticed, he had already drunk the whole bottle.",
+        "message":"Hellmut puts the bottle of Charwood sap back on the table. Before you noticed, he had already drunk the whole bottle.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -3078,7 +3078,7 @@
     },
     {
         "id":"poisonland_heiter13",
-        "message":"Sorry, $playername, that was a lot to put on you so suddenly. The Doughe and I have been monitoring this situation for the past few years, but it has never been this bad before. If you wish to assist directly, you should go and talk with Rubiano. Tell him Heiter sent you.",
+        "message":"Sorry, $playername, that was a lot to put on you so suddenly. The Doughe and I have been monitoring this situation for the past few years, but it has never been this bad before. If you wish to assist directly, you should go and talk with Rubiano. Tell him Hellmut sent you.",
         "switchToNPC":"poisonland_heiter",
         "replies":[
             {
@@ -4928,7 +4928,7 @@
     },
     {
         "id":"poisonland_rubiano1",
-        "message":"Heiter did? I suppose you must be a capable individual if Heiter trusted you enough to reveal his name and send you my way.",
+        "message":"Hellmut did? I suppose you must be a capable individual if Hellmut trusted you enough to reveal his name and send you my way.",
         "replies":[
             {
                 "text":"N",
@@ -4948,7 +4948,7 @@
     },
     {
         "id":"poisonland_rubiano3",
-        "message":"They said they witnessed monsters in the depths of the twisted forest, where there used to be nothing but deer and mountain cats. Monsters mutated into many forms, much like those Heiter knows about.",
+        "message":"They said they witnessed monsters in the depths of the twisted forest, where there used to be nothing but deer and mountain cats. Monsters mutated into many forms, much like those Hellmut knows about.",
         "replies":[
             {
                 "text":"N",
@@ -17274,7 +17274,7 @@
         "message":"Everything after the fall is a hazy memory. But you are safe for now.",
         "replies":[
             {
-                "text":"That was close, I can't swim!",
+                "text":"*Cough* That was close, I can't swim!",
                 "nextPhraseID":"X"
             }
         ],
