@@ -219,9 +219,9 @@
     <property name="spawngroup" value="isolated_man"/>
    </properties>
   </object>
-  <object id="4" name="poisonland_heiter" type="spawn" x="0" y="0" width="32" height="32">
+  <object id="4" name="poisonland_hellmut" type="spawn" x="0" y="0" width="32" height="32">
    <properties>
-    <property name="spawngroup" value="poisonland_heiter"/>
+    <property name="spawngroup" value="poisonland_hellmut"/>
    </properties>
   </object>
  </objectgroup>

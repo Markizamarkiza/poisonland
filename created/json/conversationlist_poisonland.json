@@ -2179,7 +2179,7 @@
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_heiter_greeting",
+                "nextPhraseID":"poisonland_hellmut_greeting",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -2797,7 +2797,7 @@
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_heiter"
+                "nextPhraseID":"poisonland_hellmut"
             }
         ],
         "rewards":[
@@ -2809,33 +2809,33 @@
         ]
     },
     {
-        "id":"poisonland_heiter",
+        "id":"poisonland_hellmut",
         "message":"It's the Battle of Brightport you wanted to know about? Take a seat.",
-        "switchToNPC":"poisonland_heiter",
+        "switchToNPC":"poisonland_hellmut",
         "replies":[
             {
                 "text":"[Sit and listen.]",
-                "nextPhraseID":"poisonland_heiter0"
+                "nextPhraseID":"poisonland_hellmut0"
             }
         ]
     },
     {
-        "id":"poisonland_heiter1",
+        "id":"poisonland_hellmut1",
         "message":"I suppose I shall start from the very beginning. I grew up in Charwood. We were three brothers in our family. My father was a miner, like many in Charwood, but none of us wanted that kind of life for ourselves.",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_heiter2"
+                "nextPhraseID":"poisonland_hellmut2"
             }
         ]
     },
     {
-        "id":"poisonland_heiter2",
+        "id":"poisonland_hellmut2",
         "message":"The eldest of us went to Nor City, but me and my older brother Heinkel stayed. Once I came of age, I moved to neighboring Brimhaven and began work as a forest ranger, but Heinkel stayed in Charwood, working for the Oakburn family, who were the wealthiest in Charwood.",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_heiter3"
+                "nextPhraseID":"poisonland_hellmut3"
             }
         ]
     },
@@ -2959,92 +2959,92 @@
         "message":"Since the family ran away to Nor City, Feygard just accepted that and started dealing with the people directly. I heard they hit a new vein too. Good for them."
     },
     {
-        "id":"poisonland_heiter3",
+        "id":"poisonland_hellmut3",
         "message":"Soon the Noble Wars began. Brimhaven stood with Nor City, but the Oakburns refused to follow at first. Eventually they joined, but the other wealthy families held a grudge against them for it. When the troops of Nor City arrived, I worked for them as a scout, keeping note of enemy positions in the area and reporting any movements. I came close to being gravely hurt many times, but thanks to the Shadow I came out relatively unscathed through those years.",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_heiter4"
+                "nextPhraseID":"poisonland_hellmut4"
             }
         ]
     },
     {
-        "id":"poisonland_heiter4",
+        "id":"poisonland_hellmut4",
         "message":"As you might have heard at the academy, those rich folk who held all the influence in our town quickly switched sides when Feygard was at our doorstep. So did my patron, and so did Heinkel's.",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_heiter5"
+                "nextPhraseID":"poisonland_hellmut5"
             }
         ]
     },
     {
-        "id":"poisonland_heiter5",
+        "id":"poisonland_hellmut5",
         "message":"They feared that Feygard would punish them once the war was over, so they conceded to every demand in the hope it would bring them into Feygard's good graces. Food, even as we hungered, labor, and our meager troops as auxiliaries. Charwood had little to spare save for iron from its mine, which was beginning to be depleted. So the Oakburns sent men from their household's employ, among them my brother. I myself then had to work as a scout for the Feygardians.",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_heiter6"
+                "nextPhraseID":"poisonland_hellmut6"
             }
         ]
     },
     {
-        "id":"poisonland_heiter6",
+        "id":"poisonland_hellmut6",
         "message":"As I was heading west with a group of Feygard soldiers, the main force was preparing to march east to take Brightport from the Eastern Coalition, my brother among them. I had faith the Shadow would watch over him, as it had over me in those years.",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_heiter7"
+                "nextPhraseID":"poisonland_hellmut7"
             }
         ]
     },
     {
-        "id":"poisonland_heiter7",
+        "id":"poisonland_hellmut7",
         "message":"When I returned, it was a horrific sight. Much of the main square had been turned into a makeshift hospital. Rows were filled with Feygard knights I had only ever seen as mighty and prideful men. Some were missing limbs, others were beyond healing. Not even bonemeal potions could save them. I searched frantically for my brother, but I couldn't find him anywhere.",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_heiter8"
+                "nextPhraseID":"poisonland_hellmut8"
             }
         ]
     },
     {
-        "id":"poisonland_heiter8",
+        "id":"poisonland_hellmut8",
         "message":"The men from Brimhaven who were sent alongside them stood as auxiliaries in the back ranks and were left relatively unscathed, save for those in Oakburn's employ. The other families conspired with a commander and arranged for the men from Charwood to be sent to the front lines, lightly armored as they were.",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_heiter9"
+                "nextPhraseID":"poisonland_hellmut9"
             }
         ]
     },
     {
-        "id":"poisonland_heiter9",
+        "id":"poisonland_hellmut9",
         "message":"I asked anyone who was well enough to speak. I found one man who was a fresh recruit and had marched east alongside my brother. When the Feygardians were caught in an ambush, Heinkel was sent to reinforce the front lines instead of that young man's battalion.",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_heiter10"
+                "nextPhraseID":"poisonland_hellmut10"
             }
         ]
     },
     {
-        "id":"poisonland_heiter10",
+        "id":"poisonland_hellmut10",
         "message":"He fought bravely, as I knew my brother would. But as the battle began to stabilize, something horrific happened. A horde of terrifying monsters assailed the battlefield. It wasn't an attack by Nor City; no sane person should believe that. They were something far worse than that. Those creatures targeted the weaker ones first, and Nor City lost even more than Feygard. But my brother... he was torn apart by a disfigured giant. I couldn't believe what I was hearing.",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_heiter11"
+                "nextPhraseID":"poisonland_hellmut11"
             }
         ]
     },
     {
-        "id":"poisonland_heiter0",
+        "id":"poisonland_hellmut0",
         "message":"West of this cabin, built on land I received for my service in the war, was the battleground. I didn't witness the battle firsthand. My brother did, and he lost his life there. I only heard about it from those who were present.",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_heiter1"
+                "nextPhraseID":"poisonland_hellmut1"
             }
         ],
         "rewards":[
@@ -3056,34 +3056,34 @@
         ]
     },
     {
-        "id":"poisonland_heiter11",
+        "id":"poisonland_hellmut11",
         "message":"A fate as horrible as this for my brother. The Shadow had forsaken us in those needless wars. I've long wondered whether my brother died with any regrets... Since then, I've witnessed the land west of here be poisoned by this curse before my own eyes.",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_heiter12"
+                "nextPhraseID":"poisonland_hellmut12"
             }
         ]
     },
     {
-        "id":"poisonland_heiter12",
+        "id":"poisonland_hellmut12",
         "message":"Hellmut puts the bottle of Charwood sap back on the table. Before you noticed, he had already drunk the whole bottle.",
         "switchToNPC":"none",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_heiter13"
+                "nextPhraseID":"poisonland_hellmut13"
             }
         ]
     },
     {
-        "id":"poisonland_heiter13",
+        "id":"poisonland_hellmut13",
         "message":"Sorry, $playername, that was a lot to put on you so suddenly. The Doughe and I have been monitoring this situation for the past few years, but it has never been this bad before. If you wish to assist directly, you should go and talk with Rubiano. Tell him Hellmut sent you.",
-        "switchToNPC":"poisonland_heiter",
+        "switchToNPC":"poisonland_hellmut",
         "replies":[
             {
                 "text":"Where can I find Rubiano?",
-                "nextPhraseID":"poisonland_heiter_rubiano",
+                "nextPhraseID":"poisonland_hellmut_rubiano",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -3111,17 +3111,17 @@
         ]
     },
     {
-        "id":"poisonland_heiter_greeting",
+        "id":"poisonland_hellmut_greeting",
         "message":"Good to see you in good health once again, $playername.",
-        "switchToNPC":"poisonland_heiter",
+        "switchToNPC":"poisonland_hellmut",
         "replies":[
             {
                 "text":"Can you tell me your story again?",
-                "nextPhraseID":"poisonland_heiter14"
+                "nextPhraseID":"poisonland_hellmut14"
             },
             {
                 "text":"I was looking for help in getting into that cave just west of here.",
-                "nextPhraseID":"poisonland_heiter15",
+                "nextPhraseID":"poisonland_hellmut15",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -3134,21 +3134,21 @@
         ]
     },
     {
-        "id":"poisonland_heiter14",
+        "id":"poisonland_hellmut14",
         "message":"Some things are better left unrepeated. I hope you'll understand that."
     },
     {
-        "id":"poisonland_heiter15",
+        "id":"poisonland_hellmut15",
         "message":"That is the old Laeroth reliquary. It's where Korhald, the founder of Remgard, is entombed.",
         "replies":[
             {
                 "text":"Do you know how I can get inside?",
-                "nextPhraseID":"poisonland_heiter16"
+                "nextPhraseID":"poisonland_hellmut16"
             }
         ]
     },
     {
-        "id":"poisonland_heiter16",
+        "id":"poisonland_hellmut16",
         "message":"No, I don't, but it's better you stay away from it. Disturbing the dead is never wise."
     },
     {
@@ -5367,7 +5367,7 @@
         "message":"The pool of lava blocks the passage, emanating intense heat."
     },
     {
-        "id":"poisonland_heiter_rubiano",
+        "id":"poisonland_hellmut_rubiano",
         "message":"He is the Doughe. You can find him in his office on the bakery's second floor.",
         "replies":[
             {
