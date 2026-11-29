@@ -872,7 +872,7 @@
     },
     {
         "id":"poisonland_eckhart17",
-        "message":"More like a glass gem you, mean. Still, I don't blame you, $playername. I think I understand what they meant.",
+        "message":"More like a glass gem, you mean. Still, I don't blame you, $playername. I think I understand what they meant.",
         "replies":[
             {
                 "text":"N",
@@ -3992,7 +3992,7 @@
     },
     {
         "id":"poisonland_lecture_aurelia3",
-        "message":"Having lost no lives and with the burden on their supply lines lessened, General Ahrensbach decided no respite would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. In turn, by securing the waterway infrastructure, Remgard would be able to support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
+        "message":"Having lost no lives and with the burden on their supply lines lessened, General Ahrensbach decided no respite would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. And in turn, by securing the waterway infrastructure, Remgard would be able to support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -17237,7 +17237,12 @@
             {
                 "rewardType":"actorCondition",
                 "rewardID":"concussion",
-                "value":6
+                "value":13
+            },
+            {
+                "rewardType":"actorCondition",
+                "rewardID":"poisonland_drowning",
+                "value":1
             },
             {
                 "rewardType":"questProgress",
@@ -19262,7 +19267,7 @@
     },
     {
         "id":"poisonland_dak11",
-        "message":"Straying further from our fellow spirits, we made it a tradition to ordain shamans to carry our words to them. Our tribe had five such shamans.",
+        "message":"Straying further from our fellow spirits, we made it a tradition to ordain shamans to carry our words to them. Our tribes had five such shamans.",
         "replies":[
             {
                 "text":"N",
@@ -19302,7 +19307,7 @@
     },
     {
         "id":"poisonland_dak15",
-        "message":"I implored my fellow shamans to discard the dragon's power and live freely once again, but they ignored me. They wanted to capture humans and offer them to Thukuzun in exchange for even more power. Taking the opportunity, I wiped the influence of their spells from the minds of a select few, and we took refuge here.",
+        "message":"I implored my fellow shamans to discard the dragon's power and live freely once again, but they ignored me. They wanted to capture humans and offer them to Thukuzun in exchange for even more power. Taking the opportunity, I wiped the influence of their spells from the minds of my tribe, and we took refuge here.",
         "replies":[
             {
                 "text":"N",
@@ -20359,6 +20364,11 @@
             {
                 "rewardType":"removeSpawnArea",
                 "rewardID":"charwdg3_3",
+                "mapName":"lostmine1"
+            },
+            {
+                "rewardType":"removeSpawnArea",
+                "rewardID":"charwdg3_4",
                 "mapName":"lostmine1"
             },
             {
@@ -21828,6 +21838,18 @@
                         "requireType":"questProgress",
                         "requireID":"poisonland_egg",
                         "value":15
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":55,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_egg",
+                        "value":60,
+                        "negate":true
                     }
                 ]
             },
