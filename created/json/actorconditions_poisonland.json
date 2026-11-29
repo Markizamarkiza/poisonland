@@ -62,5 +62,17 @@
             "increaseAttackCost":1,
             "increaseBlockChance":-15
         }
+    },
+    {
+        "id":"poisonland_drowning",
+        "iconID":"actorconditions_1:68",
+        "name":"Drowning",
+        "category":"physical",
+        "roundEffect":{
+            "increaseCurrentHP":{
+                "min":-20,
+                "max":-40
+            }
+        }
     }
 ]
