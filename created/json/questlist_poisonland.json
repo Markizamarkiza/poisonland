@@ -34,7 +34,7 @@
             },
             {
                 "progress":20,
-                "logText":"He told me he had heard a different version of the Battle of Brightport, the monsters that emerged did not differentiate between Feygard and Nor City in their carnage."
+                "logText":"He told me he had heard a different version of the Battle of Brightport. The monsters that emerged did not differentiate between Feygard and Nor City in their carnage."
             },
             {
                 "progress":25,
@@ -757,7 +757,7 @@
             },
             {
                 "progress":31,
-                "logText":"I brought Dark a dingus shroom from Oublig, he seems to speak fine now."
+                "logText":"I brought Dark a dingus shroom from Oublig. He seems to speak fine now."
             },
             {
                 "progress":35,
@@ -785,7 +785,7 @@
             },
             {
                 "progress":53,
-                "logText":"The goblins of Charwood are all gone, I should tell Maevalia what happened."
+                "logText":"The goblins of Charwood are all gone. I should tell Maevalia what happened."
             },
             {
                 "progress":100,
@@ -1231,7 +1231,7 @@
             },
             {
                 "progress":31,
-                "logText":"Bela in Fallhaven doesn't have the necessary experience to cook the egg soup for me."
+                "logText":"Bela in Fallhaven said she doesn't have the necessary experience to cook the egg soup for me."
             },
             {
                 "progress":32,

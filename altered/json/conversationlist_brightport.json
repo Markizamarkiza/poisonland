@@ -1472,7 +1472,7 @@
         "message":"[Upon closer inspection, you notice the girl is fast asleep.]",
         "replies":[
             {
-                "text":"The lecture is over. I wonder if she's okay. I should check in with Frederich.",
+                "text":"I wonder if she's okay. I should check in with Frederich.",
                 "nextPhraseID":"X",
                 "requires":[
                     {
@@ -2028,6 +2028,34 @@
             {
                 "text":"N",
                 "nextPhraseID":"brightport_tyliad7"
+            }
+        ]
+    },
+    {
+        "id":"brightport_silvear4",
+        "message":"Rest assured, I would not risk my contingency on shoddy information, with that in mind {1500} gold sounds like a better price.",
+        "replies":[
+            {
+                "text":"Fine, have your price. [Give him the gold.]",
+                "nextPhraseID":"brightport_silvear2",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"gold",
+                        "value":1500
+                    }
+                ]
+            },
+            {
+                "text":"I'll be back when I have the gold. [Leave.]",
+                "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"brightport_nondisplay",
+                "value":133
             }
         ]
     }

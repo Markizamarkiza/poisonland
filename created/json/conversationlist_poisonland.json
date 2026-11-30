@@ -2760,7 +2760,7 @@
         "message":"I'd still advise you to turn back. Going this way leads out of Brimhaven, and further in is just a dead end.",
         "replies":[
             {
-                "text":"Then why are you guarding a dead end?",
+                "text":"Why are you guarding a dead end, then?",
                 "nextPhraseID":"poisonland_brimhavenguard3"
             }
         ],
@@ -11035,7 +11035,7 @@
     },
     {
         "id":"poisonland_undercookedpie1",
-        "message":"You open the compartment to a disappointing sight, the pie didn't bake at all.",
+        "message":"You open the compartment to a disappointing sight: the pie didn't bake at all.",
         "replies":[
             {
                 "text":"I'll redeem myself by baking something else.",
@@ -11066,7 +11066,7 @@
     },
     {
         "id":"poisonland_undercookedpie2",
-        "message":"You open the compartment to a disappointing sight, the pie didn't bake at all.",
+        "message":"You open the compartment to a disappointing sight: the pie didn't bake at all.",
         "replies":[
             {
                 "text":"I'll redeem myself by baking something else.",
@@ -11128,7 +11128,7 @@
     },
     {
         "id":"poisonland_undercookedpie4",
-        "message":"You open the compartment to a disappointing sight, the chocolate pie didn't bake at all, what a waste!",
+        "message":"You open the compartment to a disappointing sight: the chocolate pie didn't bake at all, what a waste!",
         "replies":[
             {
                 "text":"I'll redeem myself by baking something else.",
@@ -15759,119 +15759,6 @@
         ]
     },
     {
-        "id":"poisonland_remove",
-        "message":"REMOVE THIS WHEN DONE WITH TESTING",
-        "replies":[
-            {
-                "text":"give me ingredients",
-                "nextPhraseID":"poisonland_remove1"
-            },
-            {
-                "text":"give kindling",
-                "nextPhraseID":"poisonland_remove2"
-            },
-            {
-                "text":"give knowledge.",
-                "nextPhraseID":"poisonland_remove3"
-            },
-            {
-                "text":"give timescooked to learn new recipes",
-                "nextPhraseID":"poisonland_remove4"
-            }
-        ]
-    },
-    {
-        "id":"poisonland_remove1",
-        "rewards":[
-            {
-                "rewardType":"giveItem",
-                "rewardID":"deebo_apples",
-                "value":10
-            },
-            {
-                "rewardType":"giveItem",
-                "rewardID":"fig_fruit",
-                "value":10
-            },
-            {
-                "rewardType":"giveItem",
-                "rewardID":"butter",
-                "value":10
-            },
-            {
-                "rewardType":"giveItem",
-                "rewardID":"honey",
-                "value":10
-            },
-            {
-                "rewardType":"giveItem",
-                "rewardID":"poisonland_chocolate",
-                "value":10
-            },
-            {
-                "rewardType":"giveItem",
-                "rewardID":"bonemeal_potion",
-                "value":10
-            },
-            {
-                "rewardType":"giveItem",
-                "rewardID":"wild_berry2a",
-                "value":10
-            },
-            {
-                "rewardType":"giveItem",
-                "rewardID":"wild_berry1",
-                "value":10
-            }
-        ]
-    },
-    {
-        "id":"poisonland_remove2",
-        "rewards":[
-            {
-                "rewardType":"giveItem",
-                "rewardID":"poisonland_firewood",
-                "value":50
-            },
-            {
-                "rewardType":"giveItem",
-                "rewardID":"poisonland_hay",
-                "value":50
-            },
-            {
-                "rewardType":"giveItem",
-                "rewardID":"small_tree_branch",
-                "value":50
-            }
-        ]
-    },
-    {
-        "id":"poisonland_remove3",
-        "message":"you learn how to use bonemeal and chocolate",
-        "rewards":[
-            {
-                "rewardType":"questProgress",
-                "rewardID":"brightport_nondisplay",
-                "value":257
-            },
-            {
-                "rewardType":"questProgress",
-                "rewardID":"brightport_nondisplay",
-                "value":257
-            }
-        ]
-    },
-    {
-        "id":"poisonland_remove4",
-        "rewards":[
-            {
-                "rewardType":"alignmentChange",
-                "rewardID":"poisonland_timescooked",
-                "value":25
-            }
-        ]
-    },
-    {
         "id":"poisonland_oven_recipe",
         "replies":[
             {
@@ -16340,7 +16227,7 @@
     },
     {
         "id":"poisonland_dinan3",
-        "message":"No? We have a break until evening. There's nothing especially in need of my presence.",
+        "message":"No? We have a break until evening. There's nothing in need of my presence.",
         "replies":[
             {
                 "text":"What about Ysolde?",
@@ -16350,20 +16237,20 @@
     },
     {
         "id":"poisonland_dinan4",
-        "message":"She shuts herself in her room too often. I gave her a piece of cake to cheer her up the other day, and she hasn't talked to me since.",
+        "message":"She shuts herself in her room too often. I gave her a piece of cake to cheer up the other day, and she hasn't talked to me since.",
         "replies":[
             {
-                "text":"Oh, I guess that's how things are.",
-                "nextPhraseID":"X"
+                "text":"N",
+                "nextPhraseID":"poisonland_dinan5"
             }
         ]
     },
     {
         "id":"poisonland_erina1",
-        "message":"Eiden? No, we parted ways with him outside the academy. He went the opposite way from us.",
+        "message":"Eiden? We parted ways with him outside the academy. He went the opposite way from us.",
         "replies":[
             {
-                "text":"I see. I'll search for him in the west of town, then.",
+                "text":"I see. I'll search for him in that part of town, then.",
                 "nextPhraseID":"X"
             }
         ]
@@ -17213,7 +17100,7 @@
     },
     {
         "id":"poisonland_beltran12",
-        "message":"Yes. With their help, I'll recover until I can walk again. The moment I can, I'll go to the cabin to help the others move forward."
+        "message":"Indeed. And with their help, I'll recover until I can walk again. The moment I can, I'll go to the cabin to help the others moving forward."
     },
     {
         "id":"poisonland_beltran13",
@@ -23606,6 +23493,16 @@
             {
                 "text":"No, I haven't been there yet.",
                 "nextPhraseID":"poisonland_valentina1"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dinan5",
+        "message":"What about her?",
+        "replies":[
+            {
+                "text":"Oh, nothing. (I guess that's how things are.)",
+                "nextPhraseID":"X"
             }
         ]
     }
