@@ -23406,6 +23406,13 @@
             {
                 "nextPhraseID":"F"
             }
+        ],
+        "rewards":[
+            {
+                "rewardType":"alignmentSet",
+                "rewardID":"poisonland_firespirit",
+                "value":-999
+            }
         ]
     },
     {

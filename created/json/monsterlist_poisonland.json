@@ -31,6 +31,7 @@
             "min":5,
             "max":14
         },
+        "faction":"poisonland_firespirit",
         "horizontalFlipChance":50,
         "phraseID":"poisonland_firespirit_selector",
         "attackCost":5,
