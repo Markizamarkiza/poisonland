@@ -715,7 +715,8 @@
                     {
                         "requireType":"questProgress",
                         "requireID":"Stanwickquest",
-                        "value":85
+                        "value":85,
+                        "negate":false
                     }
                 ]
             }
@@ -2056,6 +2057,45 @@
                 "rewardType":"questProgress",
                 "rewardID":"brightport_nondisplay",
                 "value":133
+            }
+        ]
+    },
+    {
+        "id":"brightport_charwood_shortcut",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"brightport_charwood_shortcut1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"brightport_nondisplay",
+                        "value":233
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"brightport_nondisplay",
+                        "value":126,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"N",
+                "nextPhraseID":"brightport_charwood_shortcut1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"Stanwickquest",
+                        "value":65
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"Stanwickquest",
+                        "value":85,
+                        "negate":true
+                    }
+                ]
             }
         ]
     }

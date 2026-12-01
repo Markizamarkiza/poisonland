@@ -7736,6 +7736,11 @@
                         "requireID":"poisonland_baking",
                         "value":16,
                         "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_bakeryquest",
+                        "value":80
                     }
                 ]
             },
@@ -12455,7 +12460,7 @@
     },
     {
         "id":"poisonland_dough8",
-        "message":"You've seen that? Please don't tell anyone, $playername. For you, I meant something else, not what I used!",
+        "message":"You've seen that? Please don't tell anyone, $playername. I meant something else, not what I used!",
         "replies":[
             {
                 "text":"N",
@@ -13897,7 +13902,7 @@
     },
     {
         "id":"poisonland_dough_honey",
-        "message":"You add some honey to the filling and drizzle some extra on top.",
+        "message":"You add honey to the filling and drizzle some extra on top.",
         "replies":[
             {
                 "text":"N",
