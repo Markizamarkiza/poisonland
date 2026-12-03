@@ -237,7 +237,7 @@
    eJzNU9sJADEI6xTdsPuvcF8HRYzGR0uFclwfJtG45hhrWzLWPL9ewNTiNvYN3WzN0XmFK6NXnnfVSea86QM29vvZWndHtq+aHoZjd20932Z5sLhMHxEvD5+dqeycRHsu96tcIrhVz5zA9eKEXuZul15LU1RnR38zbzr7G61xBRfpZfNouGiP1ZvFlZqsviLObK00XEaT9vVwUXjzg+5Z3kLvvZwWR+3f8kTEzwhTy8nwtfJFfYj0sHWLzEBmflCOysz/dz4rNwfX
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="north" type="mapchange" x="128" y="0" width="128" height="32">
    <properties>
     <property name="map" value="flagstone0"/>
@@ -326,7 +326,7 @@
   <object name="fix_stn_skeletons_50" type="script" x="640" y="512" width="288" height="192"/>
   <object name="fix_stn_skeletons_60" type="script" x="672" y="704" width="64" height="32"/>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="stn_colonel" type="spawn" x="480" y="672" width="32" height="32">
    <properties>
     <property name="spawngroup" value="stn_colonel"/>
@@ -479,7 +479,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Replace">
+ <objectgroup name="Replace" visible="0">
   <object name="stn_northgate" type="replace" x="256" y="576" width="640" height="192">
    <properties>
     <property name="Top" value="Top2"/>

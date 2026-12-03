@@ -209,12 +209,12 @@
    eJxjYGBgeCzGMCBg1N5Re0ftHbV31F7a2PuZQvcONf+CACV+JsXeT1QMm6EYzqP2jtpLjL0vmAfGXkrLPnLtFRGHYHrbS08wau/wtRcAV9Eikw==
   </data>
  </layer>
- <layer name="Walkable" width="30" height="30">
+ <layer name="Walkable" width="30" height="30" visible="0">
   <data encoding="base64" compression="zlib">
    eJzdk1EOgDAIQz2F97/SbmT8JXa00DkjyT5mBo8WHOdxjM3njl3ct0LtyaHra/6ib91ZRJ0zvbN8hza011VOxma8c+w+4nZ3M3u7kot8mnlWYaH+HVwUyEemvw436ny6M36xXKZfB5epj3xAb7rc6s6zM0S+MdxKv4wWd69OLVkPasSaam5nJpGr7jvDZbSzeareiqYV3Kw2und9VjQ5/keGre5mzEF1Kgx1fn85F1QLDjA=
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="east1" type="mapchange" x="928" y="64" width="32" height="32">
    <properties>
     <property name="map" value="island_underground2"/>
@@ -243,7 +243,7 @@
   <object name="island_underground2_set2" type="script" x="864" y="64" width="64" height="64"/>
   <object name="island_underground2_set2" type="script" x="864" y="640" width="64" height="160"/>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="poison_vine_top_spawn1" type="spawn" x="608" y="352" width="32" height="32">
    <properties>
     <property name="spawngroup" value="poison_vine_top"/>
@@ -335,5 +335,5 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys"/>
+ <objectgroup name="Keys" visible="0"/>
 </map>

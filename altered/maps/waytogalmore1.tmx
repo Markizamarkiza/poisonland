@@ -250,7 +250,7 @@
    eJztxSEBAAAIA7CnoCH9K6DxCMRmlgAAAFe69vDZAJ9KAPc=
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="north1" type="mapchange" x="256" y="0" width="96" height="32">
    <properties>
     <property name="map" value="waytogalmore0"/>
@@ -340,7 +340,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="erwyn_soldier" type="spawn" x="448" y="736" width="416" height="32">
    <properties>
     <property name="spawngroup" value="erwyn_soldier"/>

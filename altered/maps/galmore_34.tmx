@@ -222,7 +222,7 @@
    eJy9lEsKwCAMRHuK3v9K3qibLoro/JIqSBGDb5JMOu7rGu9Ga3U/7vpmrG8civ9DA9M3a6vw1DW/01nrVIfLPe23HRdpYHdJzkm+8/e0x04w0bx3clXfJdyd35Scu7kKr8pV3q2y2EwovU9rys7V/4NT01XO1X4iHtLU0Vdndc5r4tXduYvt5LzS4+bJZgppcvjOXHf62q296/2Uq8wcm80On6EepLmzpfQgmfOVxjlWYaL4bi8xtlpn5AtF147xAFBXjRg=
   </data>
  </layer>
- <objectgroup id="7" name="mapevents">
+ <objectgroup id="7" name="mapevents" visible="0">
   <object id="1" name="north" type="mapchange" x="32" y="0" width="896" height="32">
    <properties>
     <property name="map" value="galmore_24"/>
@@ -258,7 +258,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="8" name="Spawn">
+ <objectgroup id="8" name="Spawn" visible="0">
   <object id="7" name="harrowback_spawn" type="spawn" x="160" y="64" width="384" height="32">
    <properties>
     <property name="quantity" value="2"/>
@@ -299,6 +299,6 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="9" name="Keys"/>
- <objectgroup id="10" name="Replace"/>
+ <objectgroup id="9" name="Keys" visible="0"/>
+ <objectgroup id="10" name="Replace" visible="0"/>
 </map>

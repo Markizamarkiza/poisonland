@@ -199,12 +199,12 @@
    eJxjYCAOPBZD5VcJ45YjFuDSBxIn18xPeMzEJUcuIMc8cv2FzyxamEnNsEI2i5puBYHPFKQVfOZR0//EmvcZjxp0PxLrZ3zqaGEmuj+JDUdS4/CyJGE11M7v9Ab40gO5+vcyUWYmtfMvupkAkWMoFQ==
   </data>
  </layer>
- <layer name="Walkable" width="21" height="20">
+ <layer name="Walkable" width="21" height="20" visible="0">
   <data encoding="base64" compression="zlib">
    eJy1k1EKwDAIQ3uK3v9KvdHYXxmavAgTBqWzzxj07LUO+O4g+X8xXa5iunsS7p3i0X5IvYlH9D3p4XtOekx8UtHVINpTppsl1VN1X3GmGhwz3UenpfrXzULnx4RJeI6pItmFZF9ITafBzV+So3Q6H1OdiT/v+QHzQdJA
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="north" type="mapchange" x="320" y="0" width="96" height="32">
    <properties>
     <property name="map" value="blackwater_mountain16"/>
@@ -224,7 +224,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="gornaud_2" type="spawn" x="416" y="192" width="192" height="224">
    <properties>
     <property name="quantity" value="2"/>
@@ -243,5 +243,5 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys"/>
+ <objectgroup name="Keys" visible="0"/>
 </map>

@@ -235,7 +235,7 @@
    eJztzaERACAQBLHr48uDDqD/AYfBgkrMyk0A3miV9Dr9ZezXrFMAAO4WotEENQ==
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="guynmart_sign_flowers_1" type="sign" x="864" y="352" width="32" height="32"/>
   <object name="guynmart_sign_flowers_2" type="sign" x="896" y="512" width="32" height="32"/>
   <object name="guynmart_sign_flowers_3" type="sign" x="896" y="448" width="32" height="32"/>
@@ -334,7 +334,7 @@
   <object name="guynmart_sign_gatenodoor" type="sign" x="480" y="672" width="32" height="32"/>
   <object name="guynmart_s_clearing_10" type="script" x="0" y="416" width="32" height="64"/>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="guynmart_player" type="spawn" x="576" y="576" width="96" height="96">
    <properties>
     <property name="quantity" value="2"/>

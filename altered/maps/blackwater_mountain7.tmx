@@ -211,7 +211,7 @@
    eJzNllEOgDAIQ3cD739Vv/wnUCh0RJJFzaCPRrd5zr/jffzB5Ho1kUY2P9HJcrMc5B/5rXIreWy/Uw1U0/WbfUdsHwxXFR7X+sqelVzvGuUpuNbXBjeau8HNekJ72i0u6sf21RmeLspVr9+Oz01up1bB3fTLnlusnuLfoMNla6r5aE3c5Np7xGXW/JQ70a9yldpV7mYo3lWmy9QouBs1nobiHNyMD1Ogx8o=
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="west" type="mapchange" x="64" y="448" width="32" height="32">
    <properties>
     <property name="map" value="blackwater_mountain6"/>
@@ -237,7 +237,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="gornaud_1" type="spawn" x="32" y="96" width="192" height="128">
    <properties>
     <property name="spawngroup" value="gornaud_1"/>
@@ -264,7 +264,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys"/>
+ <objectgroup name="Keys" visible="0"/>
  <objectgroup name="Replace" visible="0">
   <object name="blackwater_mountain7_2" type="replace" x="32" y="32" width="896" height="896">
    <properties>

@@ -199,12 +199,12 @@
    eJxjYICAdFkGhkxZBjjIQmJjA+my+PkggGweMeopAejmwezGZw9IDT75bUKUuwsZaDJR1zxaAmrHDzXAYHTTcAbUSK/XRCk3AxnQIg+Ra2YFUnqE+ZMaZUa7GCofvWzGB8qR9CK7Bd1MQnrRxQm5oQ2PXnQQimZOOA5z0fWC/IArrtDLBnS9uPwG0wcA13oXsg==
   </data>
  </layer>
- <layer name="Walkable" width="15" height="30">
+ <layer name="Walkable" width="15" height="30" visible="0">
   <data encoding="base64" compression="zlib">
    eJzdlMENACEIBK3iOrT/FvwSw7C7Ps/EaNBZEIj7W2v/ZNZx21OetBRT/bkak+9b85UlXr2Z7MS6eXdYJx7ikxwpNumPaqurYulMsXS3i532XcxOHZNBmi8a6kz9B1N9u/iSHFAfJO9Lc+zUy+EdPfI72ZNeemFVLZ15ANbQeB8=
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="south" type="mapchange" x="96" y="928" width="32" height="32">
    <properties>
     <property name="map" value="blackwater_mountain14"/>
@@ -242,7 +242,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="gornaud_2" type="spawn" x="96" y="864" width="32" height="32">
    <properties>
     <property name="spawngroup" value="gornaud_2"/>

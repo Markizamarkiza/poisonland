@@ -219,7 +219,7 @@
    eJy7KMrAcHEUUx0TAtQ0C5uZyHxqAVzmo4shq8elDpv78PmfkL2E1GBzHyF1hNyHzU5S/IvuDlIBoXAnxRxk80hJi4TUAwAsLKKf
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="south" type="mapchange" x="256" y="416" width="128" height="32">
    <properties>
     <property name="map" value="undertell_archive1"/>
@@ -232,8 +232,8 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn"/>
- <objectgroup name="Keys">
+ <objectgroup name="Spawn" visible="0"/>
+ <objectgroup name="Keys" visible="0">
   <object name="FoldedCoinKey" type="key" x="576" y="160" width="32" height="32">
    <properties>
     <property name="phrase" value="folded_coin_selector"/>
@@ -253,7 +253,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Replace">
+ <objectgroup name="Replace" visible="0">
   <object name="CrownTaken" type="replace" x="352" y="288" width="32" height="32">
    <properties>
     <property name="Objects" value="Ground"/>

@@ -220,7 +220,7 @@
    eJxjYBgFo2AUjIJRMFgBAAWkAAE=
   </data>
  </layer>
- <objectgroup id="9" name="Mapevents">
+ <objectgroup id="9" name="Mapevents" visible="0">
   <object id="1" name="South" type="mapchange" x="288" y="576" width="32" height="32">
    <properties>
     <property name="map" value="crackshot_hideout2"/>
@@ -246,7 +246,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="10" name="Spawn">
+ <objectgroup id="10" name="Spawn" visible="0">
   <object id="6" name="g03_sergeant" type="spawn" x="192" y="480" width="32" height="32">
    <properties>
     <property name="spawngroup" value="g03_sergeant"/>
@@ -258,7 +258,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="11" name="Keys">
+ <objectgroup id="11" name="Keys" visible="0">
   <object id="9" name="Object" type="key" x="288" y="32" width="32" height="64">
    <properties>
     <property name="phrase" value="tt_guild03_hideout3_lock"/>
@@ -268,7 +268,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="12" name="Replace">
+ <objectgroup id="12" name="Replace" visible="0">
   <object id="10" name="thieves_hidden:60" type="replace" x="512" y="512" width="32" height="32">
    <properties>
     <property name="Objects" value="Objects_replace"/>
@@ -314,7 +314,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="14" name="Spawn2">
+ <objectgroup id="14" name="Spawn2" visible="0">
   <object id="8" name="tt_seraphina2" type="spawn" x="288" y="96" width="32" height="32">
    <properties>
     <property name="active" value="false"/>

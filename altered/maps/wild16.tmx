@@ -208,7 +208,7 @@
    eJzNk0sOACEIQz2F97+SN5q4M4RPi40ZEjZankJ1zTHWT3KHkpXxmLMqVqTxahDWqTu16JqC2fEsi06NMhRnoYxM5+1Vs2Dmjniu+ltqpoql4KE+vGR5DJaXMTr39HQRB+FHPOup5Sp9QHtHtOw8s35s/zf3izzpMG9Y1fvr9Mz6zSbD+QD9MmOW
   </data>
  </layer>
- <objectgroup id="5" name="Mapevents">
+ <objectgroup id="5" name="Mapevents" visible="0">
   <object id="1" name="east" type="mapchange" x="608" y="256" width="32" height="96">
    <properties>
     <property name="map" value="flagstone0"/>
@@ -240,7 +240,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="6" name="Spawn">
+ <objectgroup id="6" name="Spawn" visible="0">
   <object id="12" name="forestboar2" type="spawn" x="32" y="576" width="96" height="128">
    <properties>
     <property name="quantity" value="1"/>
@@ -282,7 +282,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="7" name="Keys">
+ <objectgroup id="7" name="Keys" visible="0">
   <object id="7" name="kaverin:90" type="key" x="480" y="32" width="32" height="32">
    <properties>
     <property name="phrase" value="wild16_cave"/>

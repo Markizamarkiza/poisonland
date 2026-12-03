@@ -227,7 +227,7 @@
    eJy9lEEOgCAMBHmF//8SPzIevJDd7ZSITRoBaWdR2nmNMYM/5savrWsp3447rjIVq3S6/LvcxHZaXHyXW+lxvFP2ByvdOfX+pAbC+rom0h1P80pjiiP8DrfiJTbJ2dFCmKme1FlS7ZFzkPpVdaDGLrbiUr00f9pLe+Su0TutYsg//UpTR1/aR3sH7V/rk+ai2ul64qu4Tg/d/Y7Ob3Cd1PU=
   </data>
  </layer>
- <objectgroup id="8" name="Mapevents">
+ <objectgroup id="8" name="Mapevents" visible="0">
   <object id="1" name="vilegard" type="mapchange" x="928" y="480" width="32" height="32">
    <properties>
     <property name="map" value="vilegard_s"/>

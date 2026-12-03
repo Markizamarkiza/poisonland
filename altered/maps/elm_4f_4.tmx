@@ -220,7 +220,7 @@
    eJytU8kNACAIcxD3X801fPlp6AGRxMQo9ABdK4uzZ0thvT3LUbxOV4Wd6kp9MXzno8up+ob4yOt8d+ZW1TIcd1ZpVrrYHepQeUw74+y87e5csWb6v9Iep7NVOn94cpHmOO4LWsqxDg==
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="south1" type="mapchange" x="160" y="288" width="256" height="32">
    <properties>
     <property name="map" value="elm_4f_3"/>
@@ -241,7 +241,7 @@
   </object>
   <object name="elm4f5_herbs" type="container" x="480" y="32" width="32" height="32"/>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="elm4f4_monster1" type="spawn" x="352" y="128" width="32" height="32">
    <properties>
     <property name="spawngroup" value="elm_mine5"/>
@@ -298,6 +298,6 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys"/>
- <objectgroup name="Replace"/>
+ <objectgroup name="Keys" visible="0"/>
+ <objectgroup name="Replace" visible="0"/>
 </map>

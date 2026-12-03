@@ -206,7 +206,7 @@
    eJzbKMbAsBENwwC6ODnq0AGl6pDVU8N9lPoZmx5Kwg8XINf9+AAl7iPWbFLsJKSXWHfjs5ccs6gRlqSYRY678JlLrJ3UDA9yw4VcTIld2NyKLIZPHlf4Ehs+QxmA/AgApuiskw==
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="east1" type="mapchange" x="608" y="384" width="32" height="64">
    <properties>
     <property name="map" value="wild18"/>
@@ -253,7 +253,7 @@
   <object name="stn_gyra_100" type="script" x="224" y="512" width="32" height="128"/>
   <object name="stn_gyra_60" type="script" x="192" y="480" width="32" height="160"/>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="forestwolf1" type="spawn" x="64" y="64" width="544" height="288">
    <properties>
     <property name="quantity" value="4"/>
@@ -299,7 +299,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Keys">
+ <objectgroup name="Keys" visible="0">
   <object name="base_nondisplay:2" type="key" x="256" y="544" width="32" height="96">
    <properties>
     <property name="phrase" value="stn_gyra_52"/>
@@ -310,5 +310,5 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Replace"/>
+ <objectgroup name="Replace" visible="0"/>
 </map>

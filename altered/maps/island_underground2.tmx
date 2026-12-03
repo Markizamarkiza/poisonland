@@ -254,7 +254,7 @@
    eJy7KMbAcHEEYVIBrcygxFxizSHHXkrMI9VeasfpqL2j9g5We4nNv8TmRVLzJD61xJhJD0BJuJESb8TYC1NH7fRErPtG7R2a9qKnK3yAmnbj8vtA20tMPFAa3iPRXnriUXtHDgYAMcuQIA==
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="up" type="mapchange" x="800" y="0" width="32" height="32">
    <properties>
     <property name="map" value="island_underground1"/>
@@ -280,7 +280,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="adult_church_dweller_spawn1" type="spawn" x="768" y="224" width="32" height="32">
    <properties>
     <property name="spawngroup" value="adult_church_dweller"/>

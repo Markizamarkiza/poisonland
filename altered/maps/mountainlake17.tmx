@@ -201,12 +201,12 @@
    eJz7JstANvhGgd5R/UNLP0gtunps+rGpI0U/pfaTAgaDfgD6mBi2
   </data>
  </layer>
- <layer id="4" name="Walkable" width="16" height="14">
+ <layer id="4" name="Walkable" width="16" height="14" visible="0">
   <data encoding="base64" compression="zlib">
    eJy7KMaAFVwUQ2BcAJ8cMWBU/+DTj8tMYtXiSjPYxElxP6X6cZlJqX5KzADpBQBotRhe
   </data>
  </layer>
- <objectgroup id="5" name="Mapevents">
+ <objectgroup id="5" name="Mapevents" visible="0">
   <object id="2" name="south" type="mapchange" x="32" y="416" width="448" height="32">
    <properties>
     <property name="map" value="remgard1"/>
@@ -233,7 +233,7 @@
   </object>
   <object id="14" name="ll2_maps_17" type="script" x="0" y="384" width="480" height="32"/>
  </objectgroup>
- <objectgroup id="9" name="Spawn">
+ <objectgroup id="9" name="Spawn" visible="0">
   <object id="17" name="ll2_sealife" type="spawn" x="64" y="64" width="416" height="320">
    <properties>
     <property name="quantity" value="6"/>
@@ -241,5 +241,5 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="8" name="Keys"/>
+ <objectgroup id="8" name="Keys" visible="0"/>
 </map>

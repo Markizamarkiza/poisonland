@@ -236,7 +236,7 @@
   <object id="24" name="ll2_sirene_x" type="script" x="512" y="0" width="32" height="128"/>
   <object id="1" name="ll2_maps_21" type="script" x="32" y="32" width="96" height="448"/>
  </objectgroup>
- <objectgroup id="6" name="Spawn">
+ <objectgroup id="6" name="Spawn" visible="0">
   <object id="15" name="sirene1" type="spawn" x="416" y="96" width="64" height="32">
    <properties>
     <property name="spawngroup" value="sirene1"/>

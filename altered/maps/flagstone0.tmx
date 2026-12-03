@@ -192,7 +192,7 @@
  <layer id="3" name="Above" width="30" height="30">
   <data encoding="base64" compression="zlib">eJy9VjkOgzAQdFLxgkiU4f9PossP6EwVRWSV1WhPH5kK8DKzl+0t5YfXowwDcUU4Z+geAc6ITRSHE++5+hx7wEYD6Uocdb30e/g1aDmMxEt+taL3f4SVH9KqzIbePR9a816D/3k+WOs8LoyvB5gnbU2D5gvn4nkd3QsSUKMqz2ST8Qlj0TTRH0RPH8xASx9k6oi9G+kba03LkcQZ3de8HyTe08iRxDWrVv+CtocJI+NDLqkH8RvP8W3J6d2T9uQD4pnk2b72mM/Z+53PO16uLWTPbtLN3JESrPpKtYzOqtrZQHFa9d06dAnZM1DS+LzjfOfdLy1AXdQkXu9cluYzC9b8L/Vy5j7P9PPo2Uu6z6zZheMNbQGWHA==</data>
  </layer>
- <layer id="4" name="Walkable" width="30" height="30">
+ <layer id="4" name="Walkable" width="30" height="30" visible="0">
   <data encoding="base64" compression="zlib">eJztU0EOwDAI2iv2/y/1R0t2WhpFUOtpJjvNgiCu+7rW/701wcHUNLfVl/EOaZgqRW8nRxUv4sruNTODei/R7BbPqRtCb7ruKMJk51L7VR37rB5PlxbEUcXychNxehnM3lM1s2q+u/LK/I+87vKMqUzGGCzUX/VauSWmvyNjqDr0oqyc5FS8ntSLdpHZ97eX2S/iULgtLRY+6zHzD3GgLGfygfCsdywni61qiTyMMrPje1gP/IrxQQ==</data>
  </layer>
  <objectgroup id="5" name="Mapevents" visible="0">

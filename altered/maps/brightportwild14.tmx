@@ -211,7 +211,7 @@
    eJy7KMbAcJEIjAsQo5dYjA/Q0x5q2zeQ4Ucrf1Db3JGMAcIIrFo=
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="north" type="mapchange" x="320" y="0" width="192" height="32">
    <properties>
     <property name="map" value="brightportwild13"/>
@@ -225,7 +225,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="duleian_panteras" type="spawn" x="352" y="64" width="192" height="96">
    <properties>
     <property name="quantity" value="2"/>

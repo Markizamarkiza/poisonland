@@ -206,7 +206,7 @@
    eJy1lcENgzAMRf8C7REJDrAII3SZdtN2Bc70wAI0OVhyLRvsJHwJpCDyn+3ECQAsHbClJ+s5AK8Bl2jp/sd7n14Kax2B73juR/Olj+S0kBbrdgEnqneK69PbY1lLa335HC+rJFavrL1hfddYMtbZmCdr5GXUiDM0Ho9pL6g5zzWST65Z7Tp7uC0Y3P/IL8qyzp/ovijJMVKz2h7RRLlbsXuZrXvI6l0uz73hvVu4vOtIfXrEOONH6nabgPvk+zfqTZqV+7VWmt/D0cdR5djJj5g/DzFZww==
   </data>
  </layer>
- <layer id="5" name="Walkable" width="26" height="22">
+ <layer id="5" name="Walkable" width="26" height="22" visible="0">
   <data encoding="base64" compression="zlib">
    eJytVEEKwDAI6yv2/y/1RzsNhhiTqMIYrWk01nqfc27xMVOxn///V/hdyzhRrI7GmP+mjowvxtyMU+0hvQxfxch4kW+ilfEofb7V/1UsRyd7n+p+de+dObChxz2LuByfq1HJE9UXrae918WzM2wWTOJmnE4NOm/IraWCYTN5+04ijuGr+nXzU22ifTOnjO8FOnSd6g==
   </data>
@@ -266,7 +266,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="7" name="Spawn">
+ <objectgroup id="7" name="Spawn" visible="0">
   <object id="10" name="amoeba" type="spawn" x="96" y="192" width="128" height="96">
    <properties>
     <property name="active" value="false"/>

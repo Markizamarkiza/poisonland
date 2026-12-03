@@ -199,12 +199,12 @@
    eJxjYCAMPovhl388wPKf8MgXSuHXCwBUOwaB
   </data>
  </layer>
- <layer id="4" name="Walkable" width="8" height="8">
+ <layer id="4" name="Walkable" width="8" height="8" visible="0">
   <data encoding="base64" compression="zlib">
    eJy7KMbAcJHKGATQ+dgAJfLY7MSmBptaZAwAxvQkGQ==
   </data>
  </layer>
- <objectgroup id="5" name="Mapevents">
+ <objectgroup id="5" name="Mapevents" visible="0">
   <object id="3" name="up" type="mapchange" x="96" y="128" width="32" height="32"/>
   <object id="5" name="north" type="mapchange" x="160" y="64" width="32" height="32">
    <properties>
@@ -214,7 +214,7 @@
   </object>
   <object id="13" name="guynmart_s_tower_rest" type="script" x="32" y="96" width="32" height="32"/>
  </objectgroup>
- <objectgroup id="6" name="Spawn">
+ <objectgroup id="6" name="Spawn" visible="0">
   <object id="15" name="guynmart_mare" type="spawn" x="160" y="128" width="64" height="96">
    <properties>
     <property name="active" value="false"/>
@@ -242,7 +242,7 @@
   </object>
   <object id="19" name="guynmart_mare0" type="spawn" x="0" y="224" width="32" height="32"/>
  </objectgroup>
- <objectgroup id="7" name="Keys">
+ <objectgroup id="7" name="Keys" visible="0">
   <object id="8" name="dummy_key" type="key" x="96" y="128" width="32" height="32">
    <properties>
     <property name="phrase" value="dummy_key_noPhrase"/>
@@ -261,5 +261,5 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="8" name="Replace"/>
+ <objectgroup id="8" name="Replace" visible="0"/>
 </map>
