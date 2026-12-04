@@ -1,0 +1,40 @@
+[
+    {
+        "id":"ambelie_guild02_16a",
+        "message":"Then get out of my sight now!",
+        "replies":[
+            {
+                "text":"I can't. Things are not that easy! Other people will get you instead of me.",
+                "nextPhraseID":"ambelie_guild02_17a"
+            },
+            {
+                "text":"They will probably kill me if I go back without you.",
+                "nextPhraseID":"ambelie_guild02_17b"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"Thieves02",
+                "value":21
+            }
+        ]
+    },
+    {
+        "id":"umar_guild02_30",
+        "message":"I expect more of you. That was your first mission inside the guild and you failed it!",
+        "replies":[
+            {
+                "text":"I brought a valuable necklace from the noblewoman.",
+                "nextPhraseID":"umar_guild02_31",
+                "requires":[
+                    {
+                        "requireType":"inventoryRemove",
+                        "requireID":"g02_ambelie",
+                        "value":1
+                    }
+                ]
+            }
+        ]
+    }
+]
