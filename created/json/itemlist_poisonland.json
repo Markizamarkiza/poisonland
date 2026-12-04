@@ -17,7 +17,7 @@
         "name":"Legion breastplate",
         "displaytype":"ordinary",
         "category":"plmail",
-        "description":"A standard-issue armor for all Feygard garrisons across Aewatha.",
+        "description":"Standard-issue armor for all Feygard garrisons across Aewatha.",
         "equipEffect":{
             "increaseUseItemCost":1,
             "increaseAttackChance":-5,
@@ -446,7 +446,7 @@
         "iconID":"items_johny_baking:4",
         "name":"Baked fine roll",
         "category":"food",
-        "description":"A baked pastry, something you would feel good sharing with others.",
+        "description":"A properly baked pastry, something you would feel good sharing with others.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -1439,7 +1439,7 @@
         "name":"Oakburn insignia",
         "displaytype":"rare",
         "category":"neck",
-        "description":"A symbol of Charwood's founding. This insignia pairs its shape with the famed trees the settlement takes its name from, forming Oakburn's heraldry."
+        "description":"A symbol of Charwood's founding. This insignia pairs its shape with the famed trees the settlement takes its name from, forming the Oakburns' heraldry."
     },
     {
         "id":"poisonland_ducksoup",

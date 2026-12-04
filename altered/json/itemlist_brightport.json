@@ -64,7 +64,7 @@
         "hasManualPrice":1,
         "baseMarketCost":1884,
         "category":"lsword",
-        "description":"An exotic weapon from a far away land.",
+        "description":"An exotic weapon from a faraway land.",
         "equipEffect":{
             "increaseAttackDamage":{
                 "min":4,
