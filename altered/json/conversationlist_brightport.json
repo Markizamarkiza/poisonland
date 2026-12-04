@@ -1018,7 +1018,7 @@
     },
     {
         "id":"brightport_book",
-        "message":"You pick up an old-looking book titled \"The Fate of the Lethgar.\" you shuffle a bit through it until you reach the end.",
+        "message":"You pick up an old-looking book titled \"The Fate of the Lethgar.\" You shuffle through it a bit until you reach the end.",
         "replies":[
             {
                 "text":"This might be worth reading more carefully now.",

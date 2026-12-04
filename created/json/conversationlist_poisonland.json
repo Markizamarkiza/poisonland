@@ -217,7 +217,7 @@
         "message":"I took refuge in this cave and applied a special reagent at the entrance to keep the monsters away. I've used it all up, and I was about to run out of supplies too. I'm glad the Doughe sent you!",
         "replies":[
             {
-                "text":"How come you didn't just leave and remained stuck here for so long?",
+                "text":"How come you didn't just leave instead of staying stuck here for so long?",
                 "nextPhraseID":"poisonland_eckhart3"
             }
         ],
@@ -664,7 +664,7 @@
                 ]
             },
             {
-                "text":"I found some fire creatures, spirits or whatever. By how sudden and unnatural the rumble was, it's quite obviously their doing.",
+                "text":"I found some fire creatures, spirits or whatever. Judging by how sudden and unnatural the rumble was, it's quite obviously their doing.",
                 "nextPhraseID":"poisonland_eckhart15",
                 "requires":[
                     {
@@ -841,7 +841,7 @@
                 ]
             },
             {
-                "text":"After enough gems, one of the human-shaped fire spirits spoke to me. They found the offerings fitting and said their arrangement here is over, and they will stop the lava.",
+                "text":"After I offered enough gems, one of the human-shaped fire spirits spoke to me. They found the offerings fitting and said their arrangement here is over, and they will stop the lava.",
                 "nextPhraseID":"poisonland_eckhart20",
                 "requires":[
                     {
@@ -1541,7 +1541,7 @@
     },
     {
         "id":"poisonland_altar_rubygem2",
-        "message":"The ruby gem burns with a flame...",
+        "message":"The ruby gem burns with a small flame...",
         "replies":[
             {
                 "text":"[Place a glass gem.]",
@@ -1678,7 +1678,7 @@
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonedland_altar_polishedgem2",
+                "nextPhraseID":"poisonland_altar_polishedgem2",
                 "requires":[
                     {
                         "requireType":"factionScore",
@@ -1702,7 +1702,7 @@
         ]
     },
     {
-        "id":"poisonedland_altar_polishedgem2",
+        "id":"poisonland_altar_polishedgem2",
         "message":"The polished gem burns with a medium flame...",
         "replies":[
             {
@@ -3010,7 +3010,7 @@
     },
     {
         "id":"poisonland_hellmut8",
-        "message":"The men from Brimhaven who were sent alongside them stood as auxiliaries in the back ranks and were left relatively unscathed, save for those in Oakburn's employ. The other families conspired with a commander and arranged for the men from Charwood to be sent to the front lines, lightly armored as they were.",
+        "message":"The men from Brimhaven who were sent alongside them stood as auxiliaries in the back ranks and were left relatively unscathed, save for those in the Oakburns' employ. The other families conspired with a commander and arranged for the men from Charwood to be sent to the front lines, lightly armored as they were.",
         "replies":[
             {
                 "text":"N",
@@ -3666,7 +3666,7 @@
     },
     {
         "id":"poisonland_regnalshh1",
-        "message":"Don't bother me kid. Go back to your seat."
+        "message":"Don't bother me, kid. Go back to your seat."
     },
     {
         "id":"poisonland_aureliashh1",
@@ -3765,7 +3765,7 @@
     },
     {
         "id":"poisonland_lecture4",
-        "message":"Good answer, Aurelia. Indeed, last time we covered the entry of the Northern coalition into the war, marking the beginning of the 'Third period of the Noble Wars.' Today we will continue in much the same vein, picking up from where we left off. Everyone, turn to the textbooks on your table and find the chapter titled \"The Taking of Brimhaven\" on page 258.",
+        "message":"Good answer, Aurelia. Indeed, last time we covered the entry of the Northern Coalition into the war, marking the beginning of the 'Third period of the Noble Wars.' Today we will continue in much the same vein, picking up from where we left off. Everyone, turn to the textbooks on your table and find the chapter titled \"The Taking of Brimhaven\" on page 258.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4262,7 +4262,7 @@
     },
     {
         "id":"poisonland_lecture18",
-        "message":"The Easterners summoned a horde of monsters to attack the Feygardians after they had barely recovered from the dirty tricks they were subjected to. It was a slaughter, not a battle, and to this day, none of the cultists responsible were held accountable for this crime! As unbelievable as it sounds, this is our history.",
+        "message":"The Easterners summoned a horde of monsters to attack the Feygardians after they had barely recovered from the dirty tricks they were subjected to. It was a slaughter, not a battle, and to this day, none of the cultists responsible have been held accountable for this crime! As unbelievable as it sounds, this is our history.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -6865,7 +6865,7 @@
     },
     {
         "id":"poisonland_milena6",
-        "message":"I understand Ysolde's reason very well, but I promised my friend Hortensia that the key would be safe with me while she's away. I would have lent it to you, if it didn't mean breaking that promise.",
+        "message":"I understand Ysolde's reason very well, but I promised my friend Hortensia that the key would be safe with me while she's away. I would lend it to you if it didn't mean breaking that promise.",
         "switchToNPC":"brightportnpc1",
         "replies":[
             {
@@ -9921,7 +9921,7 @@
                 ]
             },
             {
-                "text":"\"Time for a taste test!\"",
+                "text":"Time for a taste test!",
                 "nextPhraseID":"X"
             }
         ],
@@ -10726,7 +10726,7 @@
     },
     {
         "id":"poisonland_undercookedtart4",
-        "message":"You open the compartment to a disappointing the chocolate tart didn't bake at all. What a waste!",
+        "message":"You open the compartment to a disappointing sight: the chocolate tart didn't bake at all. What a waste!",
         "replies":[
             {
                 "text":"I'll redeem myself by baking something else.",
@@ -11102,7 +11102,7 @@
     },
     {
         "id":"poisonland_undercookedpie3",
-        "message":"You open the compartment to a disappointing sight, the pie didn't bake at all.",
+        "message":"You open the compartment to a disappointing sight: the pie didn't bake at all.",
         "replies":[
             {
                 "text":"I'll redeem myself by baking something else.",
@@ -11133,7 +11133,7 @@
     },
     {
         "id":"poisonland_undercookedpie4",
-        "message":"You open the compartment to a disappointing sight: the chocolate pie didn't bake at all, what a waste!",
+        "message":"You open the compartment to a disappointing sight: the chocolate pie didn't bake at all. What a waste!",
         "replies":[
             {
                 "text":"I'll redeem myself by baking something else.",
@@ -12911,7 +12911,7 @@
     },
     {
         "id":"poisonland_dough16",
-        "message":"The rolls are finished. We used two green apples, so they might turn out a bit sour. Sour fruits tend to overpower the flavor of sweet ones, so choose which ingredients you mix carefully, or you might waste some nice ingredients. Either way, I'm so excited! Let's put the rolls in the oven, $playername!",
+        "message":"The rolls are finished. We used two green apples, so they might turn out a bit sour. Sour fruits tend to overpower the flavor of sweet ones, so choose carefully which ingredients you mix, or you might waste some nice ingredients. Either way, I'm so excited! Let's put the rolls in the oven, $playername!",
         "switchToNPC":"brightportstudent2",
         "replies":[
             {
@@ -17105,7 +17105,7 @@
     },
     {
         "id":"poisonland_beltran12",
-        "message":"Indeed. And with their help, I'll recover until I can walk again. The moment I can, I'll go to the cabin to help the others moving forward."
+        "message":"Indeed. And with their help, I'll recover until I can walk again. The moment I can, I'll go to the cabin to help the others move forward."
     },
     {
         "id":"poisonland_beltran13",
@@ -20950,7 +20950,7 @@
     },
     {
         "id":"poisonland_dak24",
-        "message":"Do we look like we have something to give you? Yeah OK, maybe we do.",
+        "message":"Do we look like we have something to give you? Yeah, OK, maybe we do.",
         "replies":[
             {
                 "text":"N",
@@ -23432,7 +23432,7 @@
         "message":"I think you should be going to Nor City now. The way there isn't quite so dangerous, and with the insignia ring, you'll easily be let in.",
         "replies":[
             {
-                "text":"Thanks, mother. I will go to Nor City next.",
+                "text":"Thanks, Mother. I will go to Nor City next.",
                 "nextPhraseID":"X"
             }
         ],
