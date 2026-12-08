@@ -15442,7 +15442,15 @@
         "replies":[
             {
                 "text":"I don't have time to bake. I must find my brother Andor.",
-                "nextPhraseID":"brightport_hortensia1"
+                "nextPhraseID":"brightport_hortensia1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"andor_ending",
+                        "value":900,
+                        "negate":true
+                    }
+                ]
             },
             {
                 "text":"Could you tell me what you know about the library theft?",
@@ -15458,6 +15466,18 @@
                         "requireID":"Stanwickquest",
                         "value":96,
                         "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Thanks miss. With Andor found I have a lot of time to bake.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"andor_ending",
+                        "value":900,
+                        "negate":false
                     }
                 ]
             }
@@ -22644,8 +22664,27 @@
                 "nextPhraseID":"poisonland_frederich11"
             },
             {
-                "text":"Still on Andor's trail...",
-                "nextPhraseID":"X"
+                "text":"Still on Andor's trail.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"andor_ending",
+                        "value":900,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Andor's found, everything's great.",
+                "nextPhraseID":"X",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"andor_ending",
+                        "value":900
+                    }
+                ]
             }
         ]
     },
@@ -22675,10 +22714,10 @@
     },
     {
         "id":"poisonland_frederich16",
-        "message":"I see Evelina liked the soup. Thanks for the assistance, $playername. You are a very diligent student; you will surely go far on your trail.",
+        "message":"I see Evelina liked the soup. Thanks for your assistance, $playername. You are a very diligent student. You will surely go far on your path.",
         "replies":[
             {
-                "text":"Trail. Like on Andor's trail...",
+                "text":"On my path of walking down Andor's trail...",
                 "nextPhraseID":"X"
             }
         ],

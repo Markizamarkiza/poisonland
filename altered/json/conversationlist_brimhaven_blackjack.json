@@ -34,7 +34,15 @@
             },
             {
                 "text":"I am looking for my brother, Andor. He looks a bit like me.",
-                "nextPhraseID":"brv_tavern_west_waitress_11"
+                "nextPhraseID":"brv_tavern_west_waitress_11",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"andor_ending",
+                        "value":900,
+                        "negate":true
+                    }
+                ]
             }
         ]
     }

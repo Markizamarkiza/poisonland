@@ -2098,5 +2098,92 @@
                 ]
             }
         ]
+    },
+    {
+        "id":"brightport_priest_1",
+        "message":"Hello there, child. Are you perhaps interested in following the Shadow?",
+        "switchToNPC":"brightportpriest1",
+        "replies":[
+            {
+                "text":"I'm searching for my brother, Andor. Have you seen him?",
+                "nextPhraseID":"brightport_priest_1_reply1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"andor_ending",
+                        "value":900,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"How do I follow the Shadow?",
+                "nextPhraseID":"brightport_priest_1_reply2"
+            },
+            {
+                "text":"Could you provide me with supplies?",
+                "nextPhraseID":"S"
+            },
+            {
+                "text":"I've visited the chapel, and for a town of this size, it's surprisingly small.",
+                "nextPhraseID":"brightport_priest_story",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"brightport_nondisplay",
+                        "value":5,
+                        "negate":false
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"brightport_nondisplay",
+                        "value":10,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"Can you tell me the story about the temple again?",
+                "nextPhraseID":"brightport_priest_story1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"brightport_nondisplay",
+                        "value":10
+                    }
+                ]
+            },
+            {
+                "text":"I heard a rumor from one of the guards about a place called the Water Temple.",
+                "nextPhraseID":"brightport_priest_story1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"brightport_nondisplay",
+                        "value":251
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"brightport_nondisplay",
+                        "value":10,
+                        "negate":true
+                    }
+                ]
+            },
+            {
+                "text":"All this Shadow stuff. What a bunch of nonsense.",
+                "nextPhraseID":"brightport_priest_1_reply"
+            }
+        ]
+    },
+    {
+        "id":"brightport_priest",
+        "message":"Unless you could travel to Feygard and speak with Lord Emerion, the Lord of Brightport. I'm afraid not, my child.",
+        "replies":[
+            {
+                "text":"Thanks for telling me this story. I'll go now.",
+                "nextPhraseID":"X"
+            }
+        ]
     }
 ]
