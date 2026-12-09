@@ -541,7 +541,7 @@
     <map id="charwood_east2" x="457" y="352"/>
     <map id="charwood_east3" x="474" y="348"/>
     <map id="charwood_east4" x="457" y="332"/>
-    <map id="charwood_east5" x="457" y="317"/>
+    <map area="charwoodh" id="charwood_east5" x="457" y="317"/>
     <map id="poisonland2" x="523" y="316"/>
     <map id="poisonland1" x="523" y="297"/>
     <map id="poisonland3" x="503" y="326"/>
