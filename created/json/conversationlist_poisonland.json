@@ -17020,7 +17020,7 @@
     },
     {
         "id":"poisonland_beltran5",
-        "message":"Many others were similarly on alert. I didn't wait long, grabbed my brother Tabeth and ran from those foul creatures. But in the darkness of night, I stumbled down and hit a rock, injuring my leg badly.",
+        "message":"Many others were similarly on alert. I didn't wait long. I grabbed my brother Tabeth and ran from those foul creatures. But in the darkness of night, I stumbled and hit a rock, injuring my leg badly.",
         "replies":[
             {
                 "text":"N",
@@ -18318,7 +18318,7 @@
     },
     {
         "id":"poisonland_fungus_chonker1",
-        "message":"That fungus is a chonker. A really nice donker. A really good splonker. Let's go $playername! Have a bite!",
+        "message":"That fungus is a chonker. A really nice donker. A really good splonker. Let's go, $playername! Have a bite!",
         "switchToNPC":"poisonland_oublig",
         "replies":[
             {
@@ -18682,7 +18682,7 @@
     },
     {
         "id":"poisonland_goblin4",
-        "message":"Speak with Dark if you wanna hear our grudges. Hehe 'Grudges' funny word."
+        "message":"Speak with Dark if you wanna hear our grudges. Hehe, 'grudges.' Funny word."
     },
     {
         "id":"poisonland_dak_selector",
@@ -19159,7 +19159,7 @@
     },
     {
         "id":"poisonland_dak9",
-        "message":"You were right to not attack us. Neither I nor my friends want to harm you. There are a lot of things to explain.",
+        "message":"You were right not to attack us. Neither I nor my friends want to harm you. There are a lot of things to explain.",
         "replies":[
             {
                 "text":"N",
@@ -19169,7 +19169,7 @@
     },
     {
         "id":"poisonland_dak10",
-        "message":"Going back to time immemorial, we goblins rose from spirits inhabiting the bodies of mushrooms.",
+        "message":"In time immemorial, we goblins rose from spirits inhabiting the bodies of mushrooms.",
         "replies":[
             {
                 "text":"N",
@@ -19209,7 +19209,7 @@
     },
     {
         "id":"poisonland_dak14",
-        "message":"The shamans who received Thukuzun's powers cast a spell forcing our whole clan to revere the fiery dragon as a deity. The heat became unbearable, so we began prodding the ceilings and conjured symbols where whispers could be heard. Soon the miners found them and began digging. They opened a hole, and Thukuzun's breath escaped, burning most of them to ash.",
+        "message":"The shamans who received Thukuzun's powers cast a spell forcing our whole clan to revere the fiery dragon as a deity. The heat became unbearable, so we began prodding the ceilings and conjuring symbols where whispers could be heard. Soon the miners found them and began digging. They opened a hole, and Thukuzun's breath escaped, burning most of them to ash.",
         "replies":[
             {
                 "text":"N",
@@ -19268,7 +19268,7 @@
     },
     {
         "id":"poisonland_dak18",
-        "message":"The shamans follow Dartax and use their powers to strengthen him. If you are to face Dartax, you have to take out the shamans, or else the fight would be unwinnable.",
+        "message":"The shamans follow Dartax and use their powers to strengthen him. If you are to face Dartax, you have to take out the shamans, or else the fight will be unwinnable.",
         "replies":[
             {
                 "text":"Find the shamans and defeat them. Understood.",
@@ -19307,7 +19307,7 @@
     },
     {
         "id":"poisonland_dak21",
-        "message":"The goblin shamans use their powers to strengthen him. If you are to face Dartax, you have to take out the shamans, or else the fight would be unwinnable.",
+        "message":"The goblin shamans use their powers to strengthen him. If you are to face Dartax, you have to take out the shamans, or else the fight will be unwinnable.",
         "replies":[
             {
                 "text":"What if I faced Dartax after the shamans had strengthened him?",
@@ -19487,7 +19487,7 @@
     },
     {
         "id":"poisonland_dartaxdefeat1",
-        "message":"As you step outside, a horn suddenly rings, and a sound of great clamor rises. You spot some hobgoblins convulsing, while another goblin in the distance falls off a cliff. Many others flee in every direction.",
+        "message":"As you step outside, a horn suddenly sounds, and a great clamor rises. You spot some hobgoblins convulsing, while another goblin in the distance falls off a cliff. Many others flee in every direction.",
         "replies":[
             {
                 "text":"I should check what's happening in Charwood.",
@@ -20552,7 +20552,7 @@
     },
     {
         "id":"poisonland_charwood_empty2",
-        "message":"So that signal before was rung by the goblins. Charwood is devoid of them now.",
+        "message":"So that signal before was sounded by the goblins. Charwood is devoid of them now.",
         "replies":[
             {
                 "text":"I should tell Maevalia about this.",
@@ -21100,7 +21100,7 @@
     },
     {
         "id":"poisonland_vault1",
-        "message":"You insert and turn the key you took from the goblin leader. The lock clicks, and the grates open.",
+        "message":"You insert and turn the key you took from the goblin leader. The lock clicks, and the grate opens.",
         "rewards":[
             {
                 "rewardType":"questProgress",
