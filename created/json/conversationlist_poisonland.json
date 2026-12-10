@@ -2499,7 +2499,7 @@
     },
     {
         "id":"poisonland_bagame_ball_fell1",
-        "message":"*Sigh* It fell in the river. We're about to head home.",
+        "message":"[Sigh] It fell in the river. We're about to head home.",
         "replies":[
             {
                 "text":"Here's 5 gold. Get a new one.",
@@ -3974,7 +3974,7 @@
     },
     {
         "id":"poisonland_lecture_aurelia2",
-        "message":"*Sheds a tear* The light shines over the Shadow. What a beautiful parallel!",
+        "message":"[Sheds a tear] The light shines over the Shadow. What a beautiful parallel!",
         "switchToNPC":"brightportstudent8",
         "replies":[
             {
@@ -15086,7 +15086,7 @@
     },
     {
         "id":"poisonland_ysolde_tutorial8",
-        "message":"*Cough* How could you mess up this badly... *Cough* $playername.",
+        "message":"[Cough] How could you mess up this badly... [Cough] $playername.",
         "switchToNPC":"brightportstudent2",
         "replies":[
             {
@@ -16136,7 +16136,7 @@
     },
     {
         "id":"poisonland_agnese8",
-        "message":"I appreciate you helping Ysolde. Though you could use some help with baking yourself. *Giggle*",
+        "message":"I appreciate you helping Ysolde. Though you could use some help with baking yourself. [Giggle]",
         "replies":[
             {
                 "text":"I can always try again.",
@@ -17191,7 +17191,7 @@
         "message":"Everything after the fall is a hazy memory. But you are safe for now.",
         "replies":[
             {
-                "text":"*Cough* That was close, I can't swim!",
+                "text":"[Cough] That was close, I can't swim!",
                 "nextPhraseID":"X"
             }
         ],
@@ -22326,7 +22326,7 @@
     },
     {
         "id":"poisonland_lowyna3",
-        "message":"It's not done yet. *Burp* Could you catch that rat in the corner for me? I might need the tail."
+        "message":"It's not done yet. [Burp] Could you catch that rat in the corner for me? I might need the tail."
     },
     {
         "id":"poisonland_foaming",
@@ -23413,7 +23413,7 @@
     },
     {
         "id":"poisonland_brimhavenguard7alt",
-        "message":"Since the family ran away to Nor City, Feygard just accepted that and started dealing with the people directly. I heard they hit a new vein too. Good for them.  ",
+        "message":"Since the family ran away to Nor City, Feygard just accepted that and started dealing with the people directly. I heard they hit a new vein too. Good for them.",
         "replies":[
             {
                 "text":"N",
@@ -23545,7 +23545,7 @@
         "message":"What about her?",
         "replies":[
             {
-                "text":"Oh, nothing. (I guess that's how things are.)",
+                "text":"Oh, nothing. [I guess that's how things are.]",
                 "nextPhraseID":"X"
             }
         ]

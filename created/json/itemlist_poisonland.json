@@ -989,10 +989,10 @@
     {
         "id":"poisonland_crystalberry2",
         "iconID":"items_newb:817",
-        "name":"Especially sweet crystal berry",
+        "name":"Especially sweet crystal berries",
         "displaytype":"ordinary",
         "category":"food",
-        "description":"A well-ripened crystal berry.",
+        "description":"A well-ripened crystal berries.",
         "useEffect":{
             "conditionsSource":[
                 {
