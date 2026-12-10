@@ -6399,7 +6399,7 @@
     },
     {
         "id":"poisonland_ysolde4",
-        "message":"Oh. In Brightport, we have a tradition of exchanging pastries with those we wish to become closer with. For me, it's my friend Dinan. He gave me a slice of cake he baked yesterday, but he must have forgotten that today we have astronomy and the baking room is closed.",
+        "message":"Oh. In Brightport, we have a tradition of exchanging pastries with those we wish to become closer to. For me, it's my friend Dinan. He gave me a slice of cake he baked yesterday, but he must have forgotten that today we have astronomy and the baking room is closed.",
         "replies":[
             {
                 "text":"N",
@@ -9739,7 +9739,7 @@
     },
     {
         "id":"poisonland_charredpie",
-        "message":"You open the compartment and smoke bursts out. After you cough for a moment, the smoke clears to reveal the pie has been charred.",
+        "message":"You open the compartment and smoke bursts out. After you cough for a moment, the smoke clears to reveal that the pie has been charred.",
         "rewards":[
             {
                 "rewardType":"giveItem",
@@ -11712,7 +11712,7 @@
     },
     {
         "id":"poisonland_ysolde_tutorial4",
-        "message":"You did well, $playername. The oven is ready. Just a bit and... Done! The tarts are cooking in the oven. It's time to work on your own pastry, $playername. Go to the table with the cutting board. I'll teach you how to make the dough.",
+        "message":"You did well, $playername. The oven is ready. Just a bit and... Done! The tarts are baking in the oven. It's time to work on your own pastry, $playername. Go to the table with the cutting board. I'll teach you how to make the dough.",
         "switchToNPC":"brightportstudent2",
         "replies":[
             {
@@ -11814,7 +11814,7 @@
     },
     {
         "id":"poisonland_hay2",
-        "message":"A cartload of hay I can sell, yes. But I assume you, kid, don't need more than a handful. I'll give you some.",
+        "message":"A cartload of hay I can sell, yes. But I assume you don't need more than a handful, kid. I'll give you some.",
         "replies":[
             {
                 "text":"N",
@@ -11855,7 +11855,7 @@
     },
     {
         "id":"poisonland_ysolde_tutorial5alt",
-        "message":"At some point, Ysolde noticed you hadn't added firewood and she refueled the oven herself.",
+        "message":"At some point, Ysolde noticed you hadn't added firewood, and she refueled the oven herself.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -12460,7 +12460,7 @@
     },
     {
         "id":"poisonland_dough8",
-        "message":"You've seen that? Please don't tell anyone, $playername. I meant something else, not what I used!",
+        "message":"You saw that? Please don't tell anyone, $playername. I meant something else, not what I used!",
         "replies":[
             {
                 "text":"N",
@@ -15130,7 +15130,7 @@
     },
     {
         "id":"poisonland_ysolde_tutorial10",
-        "message":"That looks great, $playername. Let's give them a taste! - Ah, the taste leaves a lot to be desired, but it's very good for a beginner.",
+        "message":"Those look great, $playername. Let's give them a taste! [Ysolde takes a bite.] Ah, the taste leaves a lot to be desired, but it's very good for a beginner.",
         "switchToNPC":"brightportstudent2",
         "replies":[
             {
@@ -15148,11 +15148,11 @@
     },
     {
         "id":"poisonland_ysolde_tutorial11",
-        "message":"That looks great, $playername. The rolls are perfectly baked. - The heat brought out the flavor perfectly!",
+        "message":"Those look great, $playername. The rolls are perfectly baked. [Ysolde takes a bite.] The heat really brought out the flavor!",
         "switchToNPC":"brightportstudent2",
         "replies":[
             {
-                "text":"Indeed. It tastes sweet.",
+                "text":"Indeed. They taste sweet.",
                 "nextPhraseID":"poisonland_ysolde_tutorial12"
             }
         ],
@@ -15281,7 +15281,7 @@
     },
     {
         "id":"poisonland_hortensia5",
-        "message":"Just one? [Hortensia looks around.] The classroom seems no different from after I cleaned it. You two didn't make a mess, at the very least.",
+        "message":"Just one? [Hortensia looks around.] The classroom seems no different from how I left it. You two didn't make a mess, at the very least.",
         "switchToNPC":"poisonland_hortensia",
         "replies":[
             {
@@ -15346,7 +15346,7 @@
     },
     {
         "id":"poisonland_hortensia11",
-        "message":"My break is over, so I'll be working on a project of mine now. As long as you two maintain the cleanliness of the room, I don't mind if you use the oven.",
+        "message":"My break is over, so I'll be working on a project of mine now. As long as you two keep the room clean, I don't mind if you use the oven.",
         "switchToNPC":"brightportbakery",
         "replies":[
             {
@@ -15438,7 +15438,7 @@
     },
     {
         "id":"poisonland_hortensia12",
-        "message":"As long as you maintain the cleanliness, you can bake here today.",
+        "message":"As long as you keep the room clean, you can bake here today.",
         "replies":[
             {
                 "text":"I don't have time to bake. I must find my brother Andor.",
@@ -15898,7 +15898,7 @@
     },
     {
         "id":"poisonland_oven_achievement",
-        "message":"You stand before the oven and a strange sense of realization hits: you've baked enough times to understand what this feeling is. - You've used every possible combination of ingredients, recipes, and heat. There are no new discoveries to make.",
+        "message":"You stand before the oven and a strange sense of realization hits: you've baked enough times to understand what this feeling is.\n\nYou've used every possible combination of ingredients, recipes, and heat. There are no new discoveries to make.",
         "replies":[
             {
                 "text":"Yet the baking shall persist.",
@@ -17755,7 +17755,7 @@
     },
     {
         "id":"poisonland_fungus_dingus2",
-        "message":"You take a small sprout and chew it. A dam of emotions bursts. - You feel as if you're back in Crossglen, at the mouth of the hearth, with your father and mother nearby.",
+        "message":"You take a small sprout and chew it. A dam of emotions bursts.\n\nYou feel as if you're back in Crossglen, at the mouth of the hearth, with your father and mother nearby.",
         "switchToNPC":"none",
         "replies":[
             {
