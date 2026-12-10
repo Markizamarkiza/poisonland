@@ -2085,7 +2085,7 @@
     },
     {
         "id":"poisonland_altar_gemofwarmth",
-        "message":"The gem burns. The flame great enough to envelop the whole altar... Once it subsides, the gem remains intact.",
+        "message":"The gem burns. The flame is great enough to envelop the whole altar... Once it subsides, the gem remains intact.",
         "replies":[
             {
                 "text":"N",
@@ -2990,7 +2990,7 @@
     },
     {
         "id":"poisonland_hellmut6",
-        "message":"As I was heading west with a group of Feygard soldiers, the main force was preparing to march east to take Brightport from the Eastern Coalition, my brother among them. I had faith the Shadow would watch over him, as it had over me in those years.",
+        "message":"As I was heading west with a group of Feygard soldiers, the main force, my brother among them, was preparing to march east to take Brightport from the Eastern Coalition. I had faith the Shadow would watch over him, as it had over me in those years.",
         "replies":[
             {
                 "text":"N",
@@ -3922,7 +3922,7 @@
     },
     {
         "id":"poisonland_lecture8",
-        "message":"Though their request was little more than a demand that Feygard hasten its advance and abandon its caution, it proved fortuitous. Once the tired and war-weary people of Brimhaven learned of this news, it inspired a fervor that only a wounded prey animal fighting for survival could muster. Rather than the fight they expected, a portion of the Nor City soldiers themselves renounced their allegiance to their commander. A man known to us only as Vergas. He fell in the Battle of the Duleian and, as he was adopted rather than a trueborn Houdart, no knowledge of his life remains other than the accounts of the battle.",
+        "message":"Though their request was little more than a demand that Feygard hasten its advance and abandon its caution, it proved fortuitous. Once the tired and war-weary people of Brimhaven learned of this news, it inspired a fervor that only a wounded prey animal fighting for survival could muster. Rather than put up the fight they expected, a portion of the Nor City soldiers themselves renounced their allegiance to their commander, a man known to us only as Vergas. He fell in the Battle of the Duleian and, as he was adopted rather than a trueborn Houdart, no knowledge of his life remains other than the accounts of the battle.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -5452,7 +5452,7 @@
         "message":"Haha, you kick the ball like one of those Brimhaven kids!",
         "replies":[
             {
-                "text":"How does one learn, if not through failure.",
+                "text":"How does one learn, if not through failure?",
                 "nextPhraseID":"poisonland_thaddeus6"
             },
             {
@@ -15470,7 +15470,7 @@
                 ]
             },
             {
-                "text":"Thanks miss. With Andor found I have a lot of time to bake.",
+                "text":"Thanks, miss. With Andor found, I have a lot of time to bake.",
                 "nextPhraseID":"X",
                 "requires":[
                     {
@@ -16185,7 +16185,7 @@
     },
     {
         "id":"poisonland_altar_oegyth1",
-        "message":"The crystal burns. The flame great enough to envelop the whole altar... Once it subsides, the crystal is gone.",
+        "message":"The crystal burns. The flame is great enough to envelop the whole altar... Once it subsides, the crystal is gone.",
         "replies":[
             {
                 "text":"N",
@@ -19285,7 +19285,7 @@
     },
     {
         "id":"poisonland_dak19",
-        "message":"Thukuzun the Great! You fools shall feel its wrath! Bow down before the might of the Thukuzun!",
+        "message":"Thukuzun the Great! You fools shall feel its wrath! Bow down before the might of Thukuzun!",
         "switchToNPC":"poisonland_retep",
         "replies":[
             {
@@ -19296,7 +19296,7 @@
     },
     {
         "id":"poisonland_dak20",
-        "message":"Dark and the rest of the tribe grin. They drop what they're doing and line up in front of the goblin. One by one, they each give him a slap.",
+        "message":"Dark and the rest of the tribe grin. They drop what they're doing and line up in front of Retep. One by one, they each give him a slap.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -23403,7 +23403,7 @@
     },
     {
         "id":"poisonland_brimhavenguard6alt",
-        "message":" Feygard wanted a bigger slice of the pie too, and the family began relentlessly exploiting the miners to dig deeper. A few years ago, the miners finally had enough and kicked them out of Charwood. Cutting themselves off from Brimhaven, that's when the passage fell out of use.",
+        "message":"Feygard wanted a bigger slice of the pie too, and the family began relentlessly exploiting the miners to dig deeper. A few years ago, the miners finally had enough and kicked them out of Charwood. With that, they cut themselves off from Brimhaven, and the passage fell out of use.",
         "replies":[
             {
                 "text":"N",

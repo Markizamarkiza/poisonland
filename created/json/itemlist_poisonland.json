@@ -1393,7 +1393,7 @@
         "hasManualPrice":1,
         "baseMarketCost":67,
         "category":"weapon_blocking",
-        "description":"A pair of shackles and chains enchanted to burden anyone who touches them. If spun around an opponent, they will hardly be able to avoid attacks or remove them.",
+        "description":"A pair of shackles and chains enchanted to burden anyone who touches them. An opponent caught in them will hardly be able to avoid attacks or break free.",
         "equipEffect":{
             "increaseAttackDamage":{
                 "min":0,

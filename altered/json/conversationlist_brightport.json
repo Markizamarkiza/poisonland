@@ -2178,7 +2178,7 @@
     },
     {
         "id":"brightport_priest",
-        "message":"Unless you could travel to Feygard and speak with Lord Emerion, the Lord of Brightport. I'm afraid not, my child.",
+        "message":"I'm afraid not, my child. Unless you could travel to Feygard and speak with Lord Emerion, the Lord of Brightport.",
         "replies":[
             {
                 "text":"Thanks for telling me this story. I'll go now.",
