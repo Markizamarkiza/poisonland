@@ -1317,7 +1317,7 @@
         "name":"Milk",
         "displaytype":"quest",
         "category":"other",
-        "description":"Milk from Ysolde, for preparing the dough."
+        "description":"Milk, given to me by Ysolde to prepare the dough."
     },
     {
         "id":"poisonland_apple",
@@ -1325,7 +1325,7 @@
         "name":"Green apple",
         "displaytype":"quest",
         "category":"other",
-        "description":"An apple from Ysolde, for your pastry."
+        "description":"Apple, given to me by Ysolde as an ingredient for my own pastry."
     },
     {
         "id":"poisonland_cloak",
@@ -1353,7 +1353,7 @@
         "name":"Unbaked rolls",
         "displaytype":"quest",
         "category":"other",
-        "description":"A raw pastry filled with simple ingredients."
+        "description":"A raw pastry, filled with simple ingredients."
     },
     {
         "id":"poisonland_dingus",
@@ -1393,7 +1393,7 @@
         "hasManualPrice":1,
         "baseMarketCost":67,
         "category":"weapon_blocking",
-        "description":"A pair of shackles and chains enchanted to burden anyone who touches them. An opponent caught in them will hardly be able to avoid attacks or break free.",
+        "description":"A pair of shackles and chains enchanted to burden anyone who touches them. If spun around an opponent, they will hardly be able to avoid attacks or remove them.",
         "equipEffect":{
             "increaseAttackDamage":{
                 "min":0,
