@@ -9950,7 +9950,7 @@
     },
     {
         "id":"poisonland_wellbakedrolls2",
-        "message":"You open the compartment and a pleasant smell flows out. The flawless baking brought out the most from the ingredients.",
+        "message":"You open the compartment and a pleasant smell flows out. The flawless baking brought out the best in the ingredients.",
         "replies":[
             {
                 "text":"I'll bake something else first.",
@@ -10381,7 +10381,7 @@
     },
     {
         "id":"poisonland_wellbakedtart2",
-        "message":"You open the compartment and a pleasant smell flows out. The flawless baking brought out the most from the ingredients.",
+        "message":"You open the compartment and a pleasant smell flows out. The flawless baking brought out the best in the ingredients.",
         "replies":[
             {
                 "text":"I'll bake something else first.",
@@ -10793,7 +10793,7 @@
     },
     {
         "id":"poisonland_wellbakedpie2",
-        "message":"You open the compartment and a pleasant smell flows out. The flawless baking brought out the most from the ingredients.",
+        "message":"You open the compartment and a pleasant smell flows out. The flawless baking brought out the best in the ingredients.",
         "replies":[
             {
                 "text":"I'll bake something else first.",
@@ -19021,7 +19021,7 @@
     },
     {
         "id":"poisonland_swordwipe1",
-        "message":"You swing to the side to wipe the blood off. The monster proved to be no challenge. There are certainly more inside.",
+        "message":"You swing your weapon to the side to wipe the blood off. The monster proved to be no challenge. There are certainly more inside.",
         "rewards":[
             {
                 "rewardType":"questProgress",
@@ -22988,7 +22988,7 @@
     },
     {
         "id":"poisonland_evelina6",
-        "message":"Evelina opens her eyes again, half asleep, and takes the bottle from your hands. She begins drinking the soup, but after a moment, she suddenly stops, and liquid pours out of her mouth like a wide waterfall.",
+        "message":"Evelina opens her eyes again, half asleep, and takes the bottle from your hands. She begins gulping down the soup, but about halfway through, she suddenly stops, and liquid pours out of her mouth like a wide waterfall.",
         "switchToNPC":"none",
         "replies":[
             {
