@@ -3933,7 +3933,7 @@
     },
     {
         "id":"poisonland_lecture9",
-        "message":"The Feygard troops arrived in a friendly town. Though the locals foolishly spoke of the Shadow, the good sense they displayed is why the town stands unharmed to this day, unlike the foolish Stoutforders, who dwell among ruins.",
+        "message":"The Feygard troops arrived in a friendly town. Though the locals foolishly spoke of the Shadow, the good sense they displayed is why the town stands unharmed to this day, unlike the stubborn Stoutforders, who dwell among ruins.",
         "replies":[
             {
                 "text":"N",
@@ -3963,7 +3963,7 @@
     },
     {
         "id":"poisonland_lecture_aurelia1",
-        "message":"The Feygard troops arrived in a friendly town. Though the locals foolishly spoke of the Shadow, the good sense they displayed is why the town stands unharmed to this day, unlike the foolish Stoutforders, who dwell among ruins.",
+        "message":"The Feygard troops arrived in a friendly town. Though the locals foolishly spoke of the Shadow, the good sense they displayed is why the town stands unharmed to this day, unlike the stubborn Stoutforders, who dwell among ruins.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4477,7 +4477,7 @@
     },
     {
         "id":"poisonland_lecture_regnal5",
-        "message":"[Regnal does a good stretch.] Yawn. Over already?",
+        "message":"[Regnal does a good stretch.] [Yawn] Over already?",
         "switchToNPC":"brightportstudent4",
         "replies":[
             {
@@ -5016,7 +5016,7 @@
         "message":"After a bit of examination, you notice symbols engraved on the statue. Straight lines form indecipherable markings unlike any you have seen before.",
         "replies":[
             {
-                "text":"Those symbols are far too complicated to remember. I'll ignore it for now.",
+                "text":"Those symbols are far too complicated to remember. I'll ignore them for now.",
                 "nextPhraseID":"X",
                 "requires":[
                     {
@@ -6154,7 +6154,7 @@
     },
     {
         "id":"poisonland_book",
-        "message":"You scan through most of the book and draw a few conclusions: \"We lack much evidence beyond hypotheses.\" and \"They died out millennia ago.\"",
+        "message":"You scan through most of the book and draw a few conclusions: \"We lack much evidence beyond hypotheses\" and \"They died out millennia ago.\"",
         "replies":[
             {
                 "text":"Three thousand years is a long time.",
@@ -6358,7 +6358,7 @@
     },
     {
         "id":"poisonland_ysolde1",
-        "message":"Sigh... Wish I could bake right now.",
+        "message":"[Sigh] Wish I could bake right now.",
         "replies":[
             {
                 "text":"You seem troubled. Is something wrong?",
@@ -6573,7 +6573,7 @@
     },
     {
         "id":"poisonland_ysolde9",
-        "message":"Sigh, I had a feeling that would be the case. I almost didn't need to ask...",
+        "message":"[Sigh] I had a feeling that would be the case. I almost didn't need to ask...",
         "replies":[
             {
                 "text":"N",
@@ -6644,7 +6644,7 @@
     },
     {
         "id":"poisonland_ysolde15",
-        "message":"Sigh... I already told you to wait a day, but I'd rather not see what you two come up with on your own. I know just the right person.",
+        "message":"[Sigh] I already told you to wait a day, but I'd rather not see what you two come up with on your own. I know just the right person.",
         "switchToNPC":"brightportstudent",
         "replies":[
             {
@@ -6844,7 +6844,7 @@
     },
     {
         "id":"poisonland_milena4",
-        "message":"Oh my, that is quite troubling. Now I understand why you asked if she could use my oven earlier. I thought she was simply bored.",
+        "message":"Oh my, that is quite troubling. Now I understand why you asked earlier if she could use my oven. I thought she was simply bored.",
         "replies":[
             {
                 "text":"N",
@@ -11749,7 +11749,7 @@
     },
     {
         "id":"poisonland_ysolde_tutorial5",
-        "message":"Sigh, I told you to put wood on the fire. Where was your head? I put my tarts in the oven. It's time to work on your own pastry, $playername. Go to the table with the cutting board. I'll teach you how to make the dough.",
+        "message":"[Sigh] I told you to put wood on the fire. Where was your head? I put my tarts in the oven. It's time to work on your own pastry, $playername. Go to the table with the cutting board. I'll teach you how to make the dough.",
         "switchToNPC":"brightportstudent2",
         "replies":[
             {
@@ -16262,7 +16262,7 @@
     },
     {
         "id":"poisonland_dinan4",
-        "message":"She shuts herself in her room too often. I gave her a piece of cake to cheer up the other day, and she hasn't talked to me since.",
+        "message":"She shuts herself in her room too often. I gave her a piece of cake to cheer her up the other day, and she hasn't talked to me since.",
         "replies":[
             {
                 "text":"N",
@@ -20953,7 +20953,7 @@
     },
     {
         "id":"poisonland_barrel2",
-        "message":"You scoop some water with a ladle and throw it onto the wood inside the oven. Tidily, you put the ladle back next to the barrel.",
+        "message":"You scoop some water with a ladle and throw it onto the wood inside the oven. You neatly put the ladle back next to the barrel.",
         "replies":[
             {
                 "text":"The fire will die out in no time.",
@@ -21891,7 +21891,7 @@
                 ]
             },
             {
-                "text":"Here's fifty gold upfront. Show me what you have to trade.",
+                "text":"Here's fifty gold up front. Show me what you have to trade.",
                 "nextPhraseID":"S",
                 "requires":[
                     {
@@ -22999,7 +22999,7 @@
     },
     {
         "id":"poisonland_evelina7",
-        "message":"Suddenly, she collapses face-first onto the table, barely catching herself with her arms. Seems like she's unconscious.",
+        "message":"She collapses face-first onto the table, barely catching herself with her arms. Seems like she's unconscious.",
         "replies":[
             {
                 "text":"I'm scared of what Frederich will say now.",

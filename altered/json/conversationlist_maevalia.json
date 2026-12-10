@@ -62,7 +62,7 @@
     },
     {
         "id":"maevalia_q1",
-        "message":"Thank you for your help, $playername. Sigh... What will we do now?",
+        "message":"Thank you for your help, $playername. [Sigh] What will we do now?",
         "replies":[
             {
                 "text":"Can I rest here?",
