@@ -231,7 +231,7 @@
     },
     {
         "id":"poisonland_eckhart3",
-        "message":"I was about to ask you, $playername, how come you managed to enter this accursed cave in the first place...",
+        "message":"I was about to ask you, $playername, how you managed to enter this accursed cave in the first place...",
         "replies":[
             {
                 "text":"N",
@@ -241,7 +241,7 @@
     },
     {
         "id":"poisonland_eckhart4",
-        "message":"You and Eckhart look at each other dumbfounded. A moment later, you begin to hear a loud rumble from the direction through which you entered the cave, along with vibrations throughout the entire cave.",
+        "message":"You and Eckhart look at each other dumbfounded. A moment later, you begin to hear a loud rumble from the direction you came from, along with vibrations throughout the entire cave.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -892,7 +892,7 @@
     },
     {
         "id":"poisonland_eckhart19",
-        "message":"Glass gems and rubies are near worthless; you would need too many of them for the spirits to consider of any value. Polished sapphires are only slightly better. Sharp amethyst and sparkling jade would make suitable offerings. The most perfect of all would be an Oegyth crystal, but those are the stuff of legend. Perhaps it was with one of those that the spirits were bound for hundreds of years.",
+        "message":"Glass gems and rubies are near worthless; you would need too many of them for the spirits to consider them of any value. Polished sapphires are only slightly better. Sharp amethyst and sparkling jade would make suitable offerings. The most perfect of all would be an Oegyth crystal, but those are the stuff of legend. Perhaps it was with one of those that the spirits were bound for hundreds of years.",
         "replies":[
             {
                 "text":"That's informative. I'll go try.",
@@ -968,7 +968,7 @@
     },
     {
         "id":"poisonland_eckhart23",
-        "message":"Eckhart adjusts his gear to fit snugly, then turns to you and puts his hand on your shoulder. He gives you a pat then walks off to the other side of the cave until he passes the corner. His already quiet footsteps fade away into silence.",
+        "message":"Eckhart adjusts his gear to fit snugly, then turns to you and puts his hand on your shoulder. He gives you a pat, then walks off to the other side of the cave until he rounds the corner. His already quiet footsteps fade away into silence.",
         "switchToNPC":"none"
     },
     {
@@ -2423,7 +2423,7 @@
     },
     {
         "id":"poisonland_isolatedman_10",
-        "message":"If you are who you claim to be, bringing me the Charwood sap should prove no difficult task.",
+        "message":"If you are who you claim to be, bringing me some Charwood sap should prove no difficult task.",
         "replies":[
             {
                 "text":"Here is a bottle of Charwood sap.",
@@ -2831,7 +2831,7 @@
     },
     {
         "id":"poisonland_hellmut2",
-        "message":"The eldest of us went to Nor City, but me and my older brother Heinkel stayed. Once I came of age, I moved to neighboring Brimhaven and began work as a forest ranger, but Heinkel stayed in Charwood, working for the Oakburn family, who were the wealthiest in Charwood.",
+        "message":"The eldest of us went to Nor City, but my older brother Heinkel and I stayed. Once I came of age, I moved to neighboring Brimhaven and began work as a forest ranger, but Heinkel stayed in Charwood, working for the Oakburn family, who were the wealthiest in Charwood.",
         "replies":[
             {
                 "text":"N",
@@ -2890,7 +2890,7 @@
     },
     {
         "id":"poisonland_brimhavenguard6",
-        "message":"The family of that individual opened the mines and became extremely wealthy. Once they had Feygard's backing, they wanted more and reached the bottom of the mine but... [Leans in and whispers]",
+        "message":"The family of that individual opened the mines and became extremely wealthy. Once they had Feygard's backing, they wanted more and reached the bottom of the mine, but... [Leans in and whispers]",
         "replies":[
             {
                 "text":"N",
@@ -2980,7 +2980,7 @@
     },
     {
         "id":"poisonland_hellmut5",
-        "message":"They feared that Feygard would punish them once the war was over, so they conceded to every demand in the hope it would bring them into Feygard's good graces. Food, even as we hungered, labor, and our meager troops as auxiliaries. Charwood had little to spare save for iron from its mine, which was beginning to be depleted. So the Oakburns sent men from their household's employ, among them my brother. I myself then had to work as a scout for the Feygardians.",
+        "message":"They feared that Feygard would punish them once the war was over, so they conceded to every demand in the hope it would bring them into Feygard's good graces: labor, our meager troops as auxiliaries, and food, even as we ourselves hungered. Charwood had little to spare save for iron from its mine, which was beginning to be depleted. So the Oakburns sent men from their household's employ, among them my brother. I myself then had to work as a scout for the Feygardians.",
         "replies":[
             {
                 "text":"N",
@@ -3057,7 +3057,7 @@
     },
     {
         "id":"poisonland_hellmut11",
-        "message":"A fate as horrible as this for my brother. The Shadow had forsaken us in those needless wars. I've long wondered whether my brother died with any regrets... Since then, I've witnessed the land west of here be poisoned by this curse before my own eyes.",
+        "message":"For my brother to meet a fate as horrible as this... The Shadow had forsaken us in those needless wars. I've long wondered whether my brother died with any regrets... Since then, I've witnessed the land west of here be poisoned by this curse before my own eyes.",
         "replies":[
             {
                 "text":"N",
@@ -3067,7 +3067,7 @@
     },
     {
         "id":"poisonland_hellmut12",
-        "message":"Hellmut puts the bottle of Charwood sap back on the table. Before you noticed, he had already drunk the whole bottle.",
+        "message":"Hellmut puts the bottle of Charwood sap back on the table. Before you notice, he has already drunk the whole bottle.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -5016,7 +5016,7 @@
         "message":"After a bit of examination, you notice symbols engraved on the statue. Straight lines form indecipherable markings unlike any you have seen before.",
         "replies":[
             {
-                "text":"Those symbols are far too contrived to remember. I'll ignore it for now.",
+                "text":"Those symbols are far too complicated to remember. I'll ignore it for now.",
                 "nextPhraseID":"X",
                 "requires":[
                     {
@@ -11841,7 +11841,7 @@
     },
     {
         "id":"poisonland_rubiano11",
-        "message":"We suffered many losses among the people of Brightport. After the war ended, not only was he executed, but it took time for the garrison of Feygard to settle in. While we were weakened, the accursed lizardmen emerged from the caverns and claimed the lake as their home. Our grand Water Temple on Lake Bright was ransacked. Perhaps the Shadow cursed us for that reason.",
+        "message":"We suffered many losses among the people of Brightport. After the war ended, he was executed, and it took time for the Feygard garrison to settle in. While we were weakened, the accursed lizardmen emerged from the caverns and claimed the lake as their home. Our grand Water Temple on Lake Bright was ransacked. Perhaps the Shadow cursed us for that reason.",
         "replies":[
             {
                 "text":"Why would the Shadow curse you?",
@@ -11851,7 +11851,7 @@
     },
     {
         "id":"poisonland_rubiano12",
-        "message":"The Shadow is our guide. It was the one who assisted my ancestors in settling this swampy place. The temple was built for that reason. The Shadow gives, and the Shadow takes away. The land to the north might be the price we have to pay, and until the Water Temple is purified of the scaled filth, I believe we can only prevent the decay, not cure it."
+        "message":"The Shadow is our guide. It was the Shadow that assisted my ancestors in settling this swampy place. The temple was built for that reason. The Shadow gives, and the Shadow takes away. The land to the north might be the price we have to pay, and until the Water Temple is purified of the scaled filth, I believe we can only prevent the decay, not cure it."
     },
     {
         "id":"poisonland_ysolde_tutorial5alt",
@@ -23312,7 +23312,7 @@
     },
     {
         "id":"poisonland_rubiano5alt",
-        "message":"I requested that a veteran party of adventurers be sent over, especially one with an experienced alchemist, and after some time I received a positive response. But only a novice named Eckhart was sent.",
+        "message":"I requested that a veteran party of adventurers be sent over, preferably one with an experienced alchemist, and after some time I received a positive response. But only a novice named Eckhart was sent.",
         "replies":[
             {
                 "text":"N",
