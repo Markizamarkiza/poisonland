@@ -220,7 +220,7 @@
     },
     {
         "id":"crossglen_valentina_andor_10",
-        "message":"I should be able to help you, but first you have to tell me where have you been?",
+        "message":"I should be able to help you, but first you have to tell me: where have you been?",
         "replies":[
             {
                 "text":"I've traveled great distances from home and have seen my fair share of Dhayavar during my search for Andor.",
@@ -299,7 +299,7 @@
                 ]
             },
             {
-                "text":"I've been to Remgard looking for Andor",
+                "text":"I've been to Remgard looking for Andor.",
                 "nextPhraseID":"poisonland_valentina_selector0",
                 "requires":[
                     {
@@ -393,17 +393,17 @@
         "message":"[You walk into the house just in time to hear the argument between Mikhail and Valentina]",
         "replies":[
             {
-                "text":"[You think to yourself: 'Stay brave my father']",
+                "text":"[You think to yourself: 'Stay brave, my father']",
                 "nextPhraseID":"parents_argue_20"
             }
         ]
     },
     {
         "id":"sullengard_mariora_20",
-        "message":"What can I do for you, cutie.",
+        "message":"What can I do for you, cutie?",
         "replies":[
             {
-                "text":"Umm...I forget now..umm....oh, yeah, I am wondering if you know about or seen anything related to the armory break-in and robbery?",
+                "text":"Umm... I forget now... umm... oh, yeah, I am wondering if you know about or have seen anything related to the armory break-in and robbery?",
                 "nextPhraseID":"sull_recover_items_generic_response",
                 "requires":[
                     {
