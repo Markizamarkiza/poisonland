@@ -95,7 +95,7 @@
         "name":"Argentscale diadem",
         "displaytype":"extraordinary",
         "category":"hd_mtl_li",
-        "description":"An artifact of the greenscale tribe of lizardmen. Its origin is from the time of their forefathers.",
+        "description":"An artifact of the green-tail tribe of lizardmen. Its origin is from the time of their forefathers.",
         "equipEffect":{
             "increaseAttackDamage":{
                 "min":2,
