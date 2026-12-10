@@ -992,7 +992,7 @@
         "name":"Especially sweet crystal berries",
         "displaytype":"ordinary",
         "category":"food",
-        "description":"A well-ripened crystal berries.",
+        "description":"Well-ripened crystal berries.",
         "useEffect":{
             "conditionsSource":[
                 {
