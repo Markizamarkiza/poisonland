@@ -45,7 +45,7 @@
             },
             {
                 "progress":80,
-                "logText":"Tough luck: I must have fallen for every trap in the Arulir mountain. Ouch ...",
+                "logText":"Tough luck: I must have fallen for every trap in the Arulir mountain. Ouch...",
                 "rewardExperience":1000
             },
             {
@@ -60,7 +60,7 @@
             },
             {
                 "progress":120,
-                "logText":"Thrown out of my first tavern: I was told to leave the Sullengard tavern and at such a young age too. Am I starting down the wrong path?",
+                "logText":"Thrown out of my first tavern: I was told to leave the Sullengard tavern, and at such a young age, too. Am I starting down the wrong path?",
                 "rewardExperience":200
             },
             {
@@ -70,7 +70,7 @@
             },
             {
                 "progress":130,
-                "logText":"Nightmare Survived: I survived the most intense nightmares ever",
+                "logText":"Nightmare survived: I survived the most intense nightmares ever.",
                 "rewardExperience":1000
             },
             {

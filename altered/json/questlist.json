@@ -59,22 +59,22 @@
             },
             {
                 "progress":70,
-                "logText":"I have found the potion-maker Lodar, and heard his story about Andor. Andor went to visit Lodar in his hideaway to get a sample of something called Narwood extract. Lodar happened to notice that there was someone travelling together with Andor, that hid among the trees and did not seem to want Lodar to spot him.",
+                "logText":"I have found the potion-maker Lodar, and heard his story about Andor. Andor went to visit Lodar in his hideaway to get a sample of something called Narwood extract. Lodar happened to notice that there was someone traveling together with Andor who hid among the trees and did not seem to want Lodar to spot him.",
                 "finishesQuest":0
             },
             {
                 "progress":71,
-                "logText":"Shortly after Andor and the person he was travelling with had left, strange things started to happen in the woods around Lodar's hideaway, and Lodar himself seemed to be affected by it somehow. Lodar believes that something disturbed the tomb below his cabin, and awoke the Hira'zinn.",
+                "logText":"Shortly after Andor and the person he was traveling with had left, strange things started to happen in the woods around Lodar's hideaway, and Lodar himself seemed to be affected by them somehow. Lodar believes that something disturbed the tomb below his cabin, and awoke the Hira'zinn.",
                 "finishesQuest":0
             },
             {
                 "progress":72,
-                "logText":"Since I helped Lodar defeat the Hira'zinn, he promised to help me in return. He gave me a piece of paper that should allow me to enter the Valanyr temple of the Shadow in Nor City. He told me to seek out lady Lydalon in the temple for further assistance.",
+                "logText":"Since I helped Lodar defeat the Hira'zinn, he promised to help me in return. He gave me a piece of paper that should allow me to enter the Valanyr temple of the Shadow in Nor City. He told me to seek out Lady Lydalon in the temple for further assistance.",
                 "finishesQuest":0
             },
             {
                 "progress":80,
-                "logText":"All clues so far as to where Andor went point to Nor City. I should travel to Nor City by following the Duleian road to the southeast and look for more clues there.",
+                "logText":"All clues so far as to where Andor went point to Nor City. I should travel to Nor City by following the Duleian Road to the southeast and look for more clues there.",
                 "finishesQuest":0
             },
             {
@@ -101,12 +101,12 @@
             },
             {
                 "progress":110,
-                "logText":"After talking with mother back at home, she and I tried to brainstorm about where Andor could be. She reminded me about Andor's friend Stanwick who lives in Brightport. We agreed that going to talk to him might be the next logical thing to do.",
+                "logText":"Back at home, Mother and I talked and tried to brainstorm about where Andor could be. She reminded me about Andor's friend Stanwick who lives in Brightport. We agreed that going to talk to him might be the next logical thing to do.",
                 "rewardExperience":2000
             },
             {
                 "progress":120,
-                "logText":"In the dungeons of Laeroth manor, Kotheses, the torturer, mentioned that he had taught Andor the basics of torturing."
+                "logText":"In the dungeons of Laeroth Manor, Kotheses, the torturer, mentioned that he had taught Andor the basics of torturing."
             },
             {
                 "progress":125,
@@ -118,7 +118,7 @@
             },
             {
                 "progress":127,
-                "logText":"Regaining his peace of mind after I helped him, Stanwick said he would tell me more about Andor, once he gathers his thoughts."
+                "logText":"Regaining his peace of mind after I helped him, Stanwick said he would tell me more about Andor once he gathered his thoughts."
             },
             {
                 "progress":128,
@@ -151,7 +151,7 @@
             },
             {
                 "progress":148,
-                "logText":"After helping Stanwick, Mother told me I should go to Nor City next and search for Andor there."
+                "logText":"After I helped Stanwick, Mother told me I should go to Nor City next and search for Andor there."
             },
             {
                 "progress":150,

@@ -169,7 +169,7 @@
     },
     {
         "id":"guynmart_nuik_20",
-        "message":"Hello $playername! It's a lovely day, isn't it?",
+        "message":"Hello, $playername! It's a lovely day, isn't it?",
         "replies":[
             {
                 "text":"Indeed it is. I have this recipe here, which requires such and such spices. Is there a chance you have some herbs to replace them?",

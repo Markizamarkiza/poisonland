@@ -62,7 +62,7 @@
     },
     {
         "id":"maevalia_q1",
-        "message":"Thank you for your help, $playername. Sigh... What will we do now?",
+        "message":"Thank you for your help, $playername. [Sigh] What will we do now?",
         "replies":[
             {
                 "text":"Can I rest here?",
@@ -257,7 +257,7 @@
     },
     {
         "id":"maevalia_h7",
-        "message":"You manage to find our missing people and freed us from the creature that caused all this trouble.",
+        "message":"You managed to find our missing people and freed us from the creature that caused all this trouble.",
         "replies":[
             {
                 "text":"N",

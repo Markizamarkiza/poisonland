@@ -61,7 +61,7 @@
         "name":"Eckhart's notebook",
         "displaytype":"quest",
         "category":"other",
-        "description":"Various theories, descriptions, and observations made by Eckhart regarding the poisoned land. \"It seems to me that the most likely theory is a curse from the battle. I've seen land cursed and roamed by undead before, but never to such an extent. However, no undead have risen in the aftermath of the battle, nor have I seen any during my exploration...\" \"...After this rumble, I had no choice but to delve deeper in to find a way out. I thought the monsters from the Doughe's story could not possibly be true, but one stood there guarding what seemed like an exit to me. That's not something a summoner, or even a dozen of them, could create. Not such a horribly deformed creature at that. It must be the result of some other magic.\" Further texts involve meaningless scribbles and counting down the time until rations ran out."
+        "description":"Various theories, descriptions, and observations made by Eckhart regarding the poisoned land. \"It seems to me that the most likely theory is a curse from the battle. I've seen land cursed and roamed by undead before, but never to such an extent. However, no undead have risen in the aftermath of the battle, nor have I seen any during my exploration...\" \"...After this rumble, I had no choice but to delve deeper to find a way out. I thought the monsters from the Doughe's story could not possibly be true, but one stood there guarding what seemed like an exit to me. That's not something a summoner, or even a dozen of them, could create. Not such a horribly deformed creature at that. It must be the result of some other magic.\" The rest is meaningless scribbles and a countdown of the days until his rations ran out."
     },
     {
         "id":"poisonland_key",
@@ -989,10 +989,10 @@
     {
         "id":"poisonland_crystalberry2",
         "iconID":"items_newb:817",
-        "name":"Especially sweet crystal berry",
+        "name":"Especially sweet crystal berries",
         "displaytype":"ordinary",
         "category":"food",
-        "description":"A well-ripened crystal berry.",
+        "description":"Well-ripened crystal berries.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -1009,7 +1009,7 @@
         "iconID":"items_johny_baking:0",
         "name":"Unbaked rolls",
         "category":"food",
-        "description":"A raw pastry, filled with simple ingredients.",
+        "description":"A raw pastry filled with simple ingredients.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -1032,7 +1032,7 @@
         "iconID":"items_johny_baking:3",
         "name":"Unbaked rolls",
         "category":"food",
-        "description":"A raw pastry, filled with quality ingredients.",
+        "description":"A raw pastry filled with quality ingredients.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -1055,7 +1055,7 @@
         "iconID":"items_johny_baking:6",
         "name":"Unbaked rolls",
         "category":"food",
-        "description":"A raw pastry, filled with the finest ingredients.",
+        "description":"A raw pastry filled with the finest ingredients.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -1078,7 +1078,7 @@
         "iconID":"items_johny_baking:13",
         "name":"Unbaked tart",
         "category":"food",
-        "description":"A raw pastry, filled with simple ingredients.",
+        "description":"A raw pastry filled with simple ingredients.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -1101,7 +1101,7 @@
         "iconID":"items_johny_baking:16",
         "name":"Unbaked tart",
         "category":"food",
-        "description":"A raw pastry, filled with quality ingredients.",
+        "description":"A raw pastry filled with quality ingredients.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -1125,7 +1125,7 @@
         "name":"Unbaked tart",
         "displaytype":"ordinary",
         "category":"food",
-        "description":"A raw pastry, filled with the finest ingredients.",
+        "description":"A raw pastry filled with the finest ingredients.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -1148,7 +1148,7 @@
         "iconID":"items_johny_baking:26",
         "name":"Unbaked pie",
         "category":"food",
-        "description":"A raw pastry, filled with simple ingredients.",
+        "description":"A raw pastry filled with simple ingredients.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -1171,7 +1171,7 @@
         "iconID":"items_johny_baking:29",
         "name":"Unbaked pie",
         "category":"food",
-        "description":"A raw pastry, filled with quality ingredients.",
+        "description":"A raw pastry filled with quality ingredients.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -1194,7 +1194,7 @@
         "iconID":"items_johny_baking:32",
         "name":"Unbaked pie",
         "category":"food",
-        "description":"A raw pastry, filled with the finest ingredients.",
+        "description":"A raw pastry filled with the finest ingredients.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -1218,7 +1218,7 @@
         "name":"Unbaked chocolate rolls",
         "displaytype":"ordinary",
         "category":"food",
-        "description":"A raw pastry, filled with exotic chocolate.",
+        "description":"A raw pastry filled with exotic chocolate.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -1242,7 +1242,7 @@
         "name":"Unbaked chocolate tart",
         "displaytype":"ordinary",
         "category":"food",
-        "description":"A raw pastry, filled with exotic chocolate.",
+        "description":"A raw pastry filled with exotic chocolate.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -1265,7 +1265,7 @@
         "iconID":"items_johny_baking:35",
         "name":"Unbaked chocolate pie",
         "category":"food",
-        "description":"A raw pastry, filled with exotic chocolate.",
+        "description":"A raw pastry filled with exotic chocolate.",
         "useEffect":{
             "conditionsSource":[
                 {
@@ -1291,7 +1291,7 @@
         "hasManualPrice":1,
         "baseMarketCost":16,
         "category":"other",
-        "description":"Wood meant for use as firewood."
+        "description":"Logs for heating an oven or hearth."
     },
     {
         "id":"poisonland_hay",
@@ -1309,7 +1309,7 @@
         "name":"Flour",
         "displaytype":"ordinary",
         "category":"other",
-        "description":"Flour for use in baking, or other recipes."
+        "description":"Flour for use in baking or other recipes."
     },
     {
         "id":"poisonland_milk",
@@ -1317,7 +1317,7 @@
         "name":"Milk",
         "displaytype":"quest",
         "category":"other",
-        "description":"Milk given to me by Ysolde to prepare the dough."
+        "description":"Milk from Ysolde, for preparing the dough."
     },
     {
         "id":"poisonland_apple",
@@ -1325,7 +1325,7 @@
         "name":"Green apple",
         "displaytype":"quest",
         "category":"other",
-        "description":"Apple given to me by Ysolde as an ingredient for my own pastry."
+        "description":"An apple from Ysolde, for your pastry."
     },
     {
         "id":"poisonland_cloak",
@@ -1353,7 +1353,7 @@
         "name":"Unbaked rolls",
         "displaytype":"quest",
         "category":"other",
-        "description":"A raw pastry, filled with simple ingredients."
+        "description":"A raw pastry filled with simple ingredients."
     },
     {
         "id":"poisonland_dingus",
@@ -1393,7 +1393,7 @@
         "hasManualPrice":1,
         "baseMarketCost":67,
         "category":"weapon_blocking",
-        "description":"A pair of shackles and chains enchanted to burden anyone who touches them. If spun around an opponent, they will hardly be able to avoid attacks or remove them.",
+        "description":"A pair of shackles and chains enchanted to burden anyone who touches them. An opponent caught in them will hardly be able to avoid attacks or break free.",
         "equipEffect":{
             "increaseAttackDamage":{
                 "min":0,

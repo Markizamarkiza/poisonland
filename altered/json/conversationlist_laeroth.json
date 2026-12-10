@@ -33,7 +33,7 @@
                 ]
             },
             {
-                "text":"I am looking for someone that could explain why that land nearby is strange.",
+                "text":"I am looking for someone who could explain why the land nearby is strange.",
                 "nextPhraseID":"waterway_forest_isolated_man_5",
                 "requires":[
                     {
@@ -95,7 +95,7 @@
         "message":"You can clearly see the neighboring group of islands and the old buildings on them.",
         "replies":[
             {
-                "text":"That ruin over there looks like a Manor. A manor on lake Laeroth... Laeroth manor?",
+                "text":"That ruin over there looks like a manor. A manor on Lake Laeroth... Laeroth Manor?",
                 "nextPhraseID":"Remgard_jetty_sign_3"
             }
         ]

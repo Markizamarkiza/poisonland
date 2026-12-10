@@ -34,7 +34,7 @@
                 ]
             },
             {
-                "text":"Please keep these {4850} gold coins for safekeeping. Rain asked for you until he gets over his hangover, he'll come collect them when he is ready.",
+                "text":"Please hold on to these {4850} gold coins. Rain asked that you keep them until he gets over his hangover. He'll come and collect them when he is ready.",
                 "nextPhraseID":"bela_rain",
                 "requires":[
                     {
