@@ -38,7 +38,7 @@
             },
             {
                 "progress":25,
-                "logText":"Eiden said he believes that is not the full story either, and he felt his uncle was hiding something when he was inquiring for an essay. According to Eiden he lives north of Brightport."
+                "logText":"Eiden said he believes that is not the full story either, and he felt his uncle was hiding something when Eiden asked him about it for an essay. According to Eiden, his uncle lives north of Brightport."
             },
             {
                 "progress":30,
@@ -66,11 +66,11 @@
             },
             {
                 "progress":50,
-                "logText":"The Doughe, Rubiano, seeing as it was Hellmut who directed me here, inferred the situation at hand. He had sent adventurers who reported that monsters similar to those from the battle many years ago have begun to appear in the depths of the decaying forest."
+                "logText":"Since it was Hellmut who sent me, the Doughe, Rubiano, understood why I had come. He had sent adventurers who reported that monsters similar to those from the battle many years ago had begun to appear in the depths of the decaying forest."
             },
             {
                 "progress":55,
-                "logText":"He requested the Lord of Brightport to send a group of veteran adventurers from Feygard to help investigate further, but only one novice named Eckhart was sent."
+                "logText":"He asked the Lord of Brightport to send a group of veteran adventurers from Feygard to help investigate further, but only one novice named Eckhart was sent."
             },
             {
                 "progress":60,
@@ -78,7 +78,7 @@
             },
             {
                 "progress":65,
-                "logText":"In a cave deep within the decayed forest, I found a structure filled not with the monsters I had heard of, but with vicious statues defending the ruins. Eckhart was further in, inside a relatively safer part of the caves."
+                "logText":"In a cave deep within the decayed forest, I found a structure filled not with the monsters I had heard of, but with vicious statues defending the ruins. Eckhart was further in, in a relatively safe part of the caves."
             },
             {
                 "progress":70,
@@ -114,7 +114,7 @@
             },
             {
                 "progress":100,
-                "logText":"After I had dealt with the fire spirits to stop the flow of lava, Eckhart handed me his notes to deliver to the Doughe, and said he would continue deeper in, to find the cause for the worsening condition of the forest."
+                "logText":"After I had dealt with the fire spirits to stop the flow of lava, Eckhart handed me his notes to deliver to the Doughe, and said he would continue deeper in to find the cause of the worsening condition of the forest."
             },
             {
                 "progress":110,
@@ -637,7 +637,7 @@
             },
             {
                 "progress":25,
-                "logText":"According to Agnese, Milena is quite close to the person named Jalmor. We might learn something useful if I ask him."
+                "logText":"According to Agnese, Milena is quite close to a person named Jalmor. We might learn something useful if I ask him."
             },
             {
                 "progress":30,
@@ -657,7 +657,7 @@
             },
             {
                 "progress":50,
-                "logText":"I brought the logs back to Ysolde. She was already making progress with the dough, and wants to explain to me how to heat the oven."
+                "logText":"I brought the logs back to Ysolde. She was already making progress with the dough and wanted to explain to me how to heat the oven."
             },
             {
                 "progress":55,
@@ -673,11 +673,11 @@
             },
             {
                 "progress":70,
-                "logText":"I heated the oven correctly according to Ysolde. She has put her tarts in the oven and now wants to teach me how to make my own dough."
+                "logText":"I heated the oven correctly, according to Ysolde. She has put her tarts in the oven and now wants to teach me how to make my own dough."
             },
             {
                 "progress":75,
-                "logText":"My oven management could use some improvement according to Ysolde. She has put her tarts in the oven, and now wants to teach me to make my own dough."
+                "logText":"My oven management could use some improvement, according to Ysolde. She has put her tarts in the oven and now wants to teach me to make my own dough."
             },
             {
                 "progress":80,
@@ -685,7 +685,7 @@
             },
             {
                 "progress":85,
-                "logText":"We don't have time to let the dough rise, so according to Ysolde my dough will end up worse. Tch, wish I had some of that white liquid she put in her dough."
+                "logText":"We don't have time to let the dough rise, so, according to Ysolde, my dough will end up worse. Tch, wish I had some of that white liquid she put in her dough."
             },
             {
                 "progress":86,
@@ -729,11 +729,11 @@
         "stages":[
             {
                 "progress":5,
-                "logText":"While exploring the Charwood Hills I discovered a cave. Further inside I encountered a goblin standing guard."
+                "logText":"While exploring the Charwood Hills, I discovered a cave. Further inside, I encountered a goblin standing guard."
             },
             {
                 "progress":10,
-                "logText":"Before the goblin could spew its vile words I moved to slay it."
+                "logText":"Before the goblin could spew its vile words, I moved to slay it."
             },
             {
                 "progress":15,
@@ -741,19 +741,19 @@
             },
             {
                 "progress":20,
-                "logText":"While further exploring the Charwood Hills I attempted to cross a shoddy bridge but fell into the stream below. When I regained consciousness I found myself beside the stream deep within a cave."
+                "logText":"While further exploring the Charwood Hills, I attempted to cross a shoddy bridge but fell into the stream below. When I regained consciousness, I found myself beside the stream deep within a cave."
             },
             {
                 "progress":25,
-                "logText":"Deeper within the cave I encountered a goblin."
+                "logText":"Deeper within the cave, I encountered a goblin."
             },
             {
                 "progress":30,
-                "logText":"Deeper within the cave I encountered Dark and his group. One of them had pulled me from the water while I was unconscious."
+                "logText":"Deeper within the cave, I encountered Dark and his group. One of them had pulled me from the water while I was unconscious."
             },
             {
                 "progress":32,
-                "logText":"A goblin named Dark ordered me to get something called a \"dingus\" from another goblin called Oublig. Quite rudely even."
+                "logText":"A goblin named Dark ordered me to get something called a \"dingus\" from another goblin called Oublig. Quite rudely, even."
             },
             {
                 "progress":31,
@@ -761,11 +761,11 @@
             },
             {
                 "progress":35,
-                "logText":"Speaking to Dark I learned that the goblins terrorizing the settlement of Charwood once lived peacefully in the caves before Thukuzun, a dragon, gave its powers to a group of shamans who used them to control the rest and force them to serve Thukuzun."
+                "logText":"Speaking to Dark, I learned that the goblins terrorizing the settlement of Charwood once lived peacefully in the caves before Thukuzun, a dragon, gave its powers to a group of shamans who used them to control the rest and force them to serve Thukuzun."
             },
             {
                 "progress":40,
-                "logText":"The goblin leader Dartax draws his power from those shamans. If I find and slay the shamans before confronting Dartax I should have a much easier battle against him."
+                "logText":"The goblin leader Dartax draws his power from those shamans. If I find and slay the shamans before confronting Dartax, I should have a much easier battle against him."
             },
             {
                 "progress":45,
@@ -777,11 +777,11 @@
             },
             {
                 "progress":50,
-                "logText":"I defeated the goblin leader and his shamans. Once I stepped outside a horn sounded and the goblins of Charwood hastily scattered in every direction. I should check what happened in Charwood."
+                "logText":"I defeated the goblin leader and his shamans. Once I stepped outside, a horn sounded, and the goblins of Charwood hastily scattered in every direction. I should check what happened in Charwood."
             },
             {
                 "progress":51,
-                "logText":"I defeated the goblin leader and his shamans. Once I stepped outside a horn sounded and the goblins hastily scattered in every direction."
+                "logText":"I defeated the goblin leader and his shamans. Once I stepped outside, a horn sounded, and the goblins hastily scattered in every direction."
             },
             {
                 "progress":53,
@@ -789,7 +789,7 @@
             },
             {
                 "progress":100,
-                "logText":"I ended the goblin terrorization of the Charwood Hills forever. Maevalia and the rest of the former inhabitants were overjoyed.",
+                "logText":"I ended the goblins' reign of terror in the Charwood Hills forever. Maevalia and the rest of the former inhabitants were overjoyed.",
                 "finishesQuest":1
             }
         ]
@@ -1271,7 +1271,7 @@
             },
             {
                 "progress":50,
-                "logText":"I tried the anklebiter stew and later while on the road, the contents of my stomach came back up. I think I might have food poisoning!"
+                "logText":"I tried the anklebiter stew, and later, while on the road, the contents of my stomach came back up. I think I might have food poisoning!"
             },
             {
                 "progress":55,
