@@ -3992,7 +3992,7 @@
     },
     {
         "id":"poisonland_lecture_aurelia3",
-        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Arensbach decided no respite would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. And, in turn, by securing the waterway infrastructure, Remgard would be able to support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
+        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Arensbach decided no respite would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. And, in turn, once the waterway infrastructure was secured, Remgard would be able to support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -11164,7 +11164,7 @@
     },
     {
         "id":"poisonland_lecture9alt",
-        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Arensbach decided that no rest would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. In turn, by securing the waterway infrastructure, Remgard would be able to support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
+        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Arensbach decided that no rest would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. In turn, once the waterway infrastructure was secured, Remgard would be able to support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
         "replies":[
             {
                 "text":"N",
