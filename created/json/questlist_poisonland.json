@@ -54,7 +54,7 @@
             },
             {
                 "progress":40,
-                "logText":"After I brought the sap, Hellmut finally told me his name. "
+                "logText":"After I brought the sap, Hellmut finally told me his name."
             },
             {
                 "progress":42,
@@ -82,7 +82,7 @@
             },
             {
                 "progress":70,
-                "logText":"He told me monster-repelling reagents had been applied at the entrances. Luckily, I arrived before his supply ran out. "
+                "logText":"He told me monster-repelling reagents had been applied at the entrances. Luckily, I arrived before his supply ran out."
             },
             {
                 "progress":75,
@@ -102,7 +102,7 @@
             },
             {
                 "progress":95,
-                "logText":"The spirits are fickle and capricious. They speak our tongue, then keep quiet. "
+                "logText":"The spirits are fickle and capricious. They speak our tongue, then keep quiet."
             },
             {
                 "progress":96,
@@ -709,7 +709,7 @@
             },
             {
                 "progress":105,
-                "logText":"Hortensia suddenly entered the room while we were checking my baked rolls. "
+                "logText":"Hortensia suddenly entered the room while we were checking my baked rolls."
             },
             {
                 "progress":106,
@@ -717,7 +717,7 @@
             },
             {
                 "progress":110,
-                "logText":"Ysolde thanked me and said I can come to her whenever I need help learning new recipes to bake. Sweet, I can bake now!?",
+                "logText":"Ysolde thanked me and said I can come to her whenever I need help learning new recipes to bake. Sweet, I can bake now?!",
                 "finishesQuest":1
             }
         ]

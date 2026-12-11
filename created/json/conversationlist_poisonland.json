@@ -15389,7 +15389,7 @@
                 "nextPhraseID":"X"
             },
             {
-                "text":"Sweet, I can bake now!?",
+                "text":"Sweet, I can bake now?!",
                 "nextPhraseID":"X"
             }
         ],
@@ -15919,7 +15919,7 @@
     },
     {
         "id":"poisonland_rubiano13",
-        "message":"It's called 'chocolate,' an exotic ingredient procured by a merchant in Nor City from some distant islands. It used to be quite popular in Brightport before trade across the sea stopped and the merchant went out of business. It'll fetch a high price if you sell it.",
+        "message":"It's called 'chocolate', an exotic ingredient procured by a merchant in Nor City from some distant islands. It used to be quite popular in Brightport before trade across the sea stopped and the merchant went out of business. It'll fetch a high price if you sell it.",
         "replies":[
             {
                 "text":"Hmm, I could bake something with this...",
@@ -18978,7 +18978,7 @@
     },
     {
         "id":"poisonland_dak3",
-        "message":"What brings you before the great Dark, he who grasped the chains and broke the shackles!?",
+        "message":"What brings you before the great Dark, he who grasped the chains and broke the shackles?!",
         "replies":[
             {
                 "text":"I just stumbled upon this place and decided not to slaughter you like I did those pests in Charwood.",

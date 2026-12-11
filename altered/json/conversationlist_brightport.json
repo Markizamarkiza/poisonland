@@ -1332,7 +1332,7 @@
     },
     {
         "id":"brightport_lecture_warning1",
-        "message":"This is the second time you have disturbed the start of my lecture. One more time and I will be sending you to the headmaster!",
+        "message":"This is the second time you have disturbed the start of my lecture. One more time and I will be sending you to the Headmaster!",
         "switchToNPC":"brightportnpc5",
         "rewards":[
             {
