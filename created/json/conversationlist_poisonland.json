@@ -231,7 +231,7 @@
     },
     {
         "id":"poisonland_eckhart3",
-        "message":"I was about to ask you, $playername, how come you managed to enter this accursed cave in the first place...",
+        "message":"I was about to ask you, $playername, how did you manage to enter this accursed cave in the first place?",
         "replies":[
             {
                 "text":"N",
@@ -2085,7 +2085,7 @@
     },
     {
         "id":"poisonland_altar_gemofwarmth",
-        "message":"The gem burns. The flame great enough to envelop the whole altar... Once it subsides, the gem remains intact.",
+        "message":"The gem burns. The flame is great enough to envelop the whole altar... Once it subsides, the gem remains intact.",
         "replies":[
             {
                 "text":"N",
@@ -2499,7 +2499,7 @@
     },
     {
         "id":"poisonland_bagame_ball_fell1",
-        "message":"*Sigh* It fell in the river. We're about to head home.",
+        "message":"[Sigh] It fell in the river. We're about to head home.",
         "replies":[
             {
                 "text":"Here's 5 gold. Get a new one.",
@@ -3922,7 +3922,7 @@
     },
     {
         "id":"poisonland_lecture8",
-        "message":"Though their request was little more than a demand that Feygard hasten its advance and abandon its caution, it proved fortuitous. Once the tired and war-weary people of Brimhaven learned of this news, it inspired a fervor that only a wounded prey animal fighting for survival could muster. Rather than the fight Feygard expected, a portion of the Nor City soldiers themselves renounced their allegiance to their commander. A man known to us only as Vergas. He fell in the Battle of the Duleian and, as he was adopted rather than a trueborn Houdart, no knowledge of his life remains other than the accounts of the battle.",
+        "message":"Though their request was little more than a demand that Feygard hasten its advance and abandon its caution, it proved fortuitous. Once the tired and war-weary people of Brimhaven learned of this news, it inspired a fervor that only a wounded prey animal fighting for survival could muster. Rather than put up the fight Feygard expected, a portion of the Nor City soldiers renounced their allegiance to their commander, a man known to us only as Vergas. He fell in the Battle of the Duleian and, as he was adopted rather than a trueborn Houdart, no knowledge of his life remains other than the accounts of the battle.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -3974,7 +3974,7 @@
     },
     {
         "id":"poisonland_lecture_aurelia2",
-        "message":"*Sheds a tear* The light shines over the Shadow. What a beautiful parallel!",
+        "message":"[Sheds a tear] The light shines over the Shadow. What a beautiful parallel!",
         "switchToNPC":"brightportstudent8",
         "replies":[
             {
@@ -15086,7 +15086,7 @@
     },
     {
         "id":"poisonland_ysolde_tutorial8",
-        "message":"*Cough* How could you mess up this badly... *Cough* $playername.",
+        "message":"[Cough] How could you mess up this badly... [Cough] ...$playername?",
         "switchToNPC":"brightportstudent2",
         "replies":[
             {
@@ -16136,7 +16136,7 @@
     },
     {
         "id":"poisonland_agnese8",
-        "message":"I appreciate you helping Ysolde. Though you could use some help with baking yourself. *Giggle*",
+        "message":"I appreciate you helping Ysolde. Though you could use some help with baking yourself. [Giggle]",
         "replies":[
             {
                 "text":"I can always try again.",
@@ -17191,7 +17191,7 @@
         "message":"Everything after the fall is a hazy memory. But you are safe for now.",
         "replies":[
             {
-                "text":"*Cough* That was close, I can't swim!",
+                "text":"[Cough] That was close, I can't swim!",
                 "nextPhraseID":"X"
             }
         ],
@@ -22326,7 +22326,7 @@
     },
     {
         "id":"poisonland_lowyna3",
-        "message":"It's not done yet. *Burp* Could you catch that rat in the corner for me? I might need the tail."
+        "message":"It's not done yet. [Burp] Could you catch that rat in the corner for me? I might need the tail."
     },
     {
         "id":"poisonland_foaming",
