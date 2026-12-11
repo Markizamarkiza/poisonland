@@ -241,7 +241,7 @@
     },
     {
         "id":"poisonland_eckhart4",
-        "message":"You and Eckhart look at each other dumbfounded. A moment later, you begin to hear a loud rumble from the direction through which you entered the cave, along with vibrations throughout the entire cave.",
+        "message":"You and Eckhart look at each other dumbfounded. A moment later, you begin to hear a loud rumble from the direction you came from, and the entire cave starts to vibrate.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -451,7 +451,7 @@
     },
     {
         "id":"poisonland_eckhart8",
-        "message":"Have you checked if the rumble locked us in, or is the passage still open?",
+        "message":"Have you checked whether the rumble locked us in or the passage is still open?",
         "replies":[
             {
                 "text":"No luck, the path is blocked by lava.",
@@ -931,7 +931,7 @@
     },
     {
         "id":"poisonland_eckhart21",
-        "message":"After being stuck here for days, thinking my end was near, when I saw you it felt like you were a savior sent to me by Elythara herself! I know in my heart that I have a purpose to fulfill, which is why no one but me volunteered for this job. Now with a clear path forward, I'm convinced of it.",
+        "message":"After being stuck here for days, thinking my end was near, when I saw you, it felt like you were a savior sent to me by Elythara herself! I know in my heart that I have a purpose to fulfill, which is why no one but me volunteered for this job. Now, with a clear path forward, I'm convinced of it.",
         "replies":[
             {
                 "text":"You can't possibly mean to continue. The Doughe sent me to bring you back!",
@@ -3067,7 +3067,7 @@
     },
     {
         "id":"poisonland_hellmut12",
-        "message":"Hellmut puts the bottle of Charwood sap back on the table. Before you notice, he has already drunk the whole bottle.",
+        "message":"Hellmut puts the bottle of Charwood sap back on the table. Before you know it, he has drunk the whole bottle.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -3849,7 +3849,7 @@
     },
     {
         "id":"poisonland_lecture5",
-        "message":"As the forces of Feygard approached the crucial crossroads, a second army was dispatched south from Thalgard to secure the flank of the main force. The town of Brimhaven stood at this important position. The Nor City garrison had not been greatly diminished by the years of skirmishing, so the fighting was expected to be fierce. As these heavy thoughts loomed over the marching soldiers, a missive from the wealthy families of Brimhaven arrived. The letter reads as follows:",
+        "message":"As the forces of Feygard approached the crucial crossroads, a second army was dispatched south from Thalgard to secure the flank of the main force. The town of Brimhaven stood at this important position. The Nor City garrison had not been greatly diminished by the years of skirmishing, so the fighting was expected to be fierce. As these heavy thoughts loomed over the marching soldiers, a missive from the wealthy families of Brimhaven arrived. The letter read as follows:",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4241,7 +4241,7 @@
     },
     {
         "id":"poisonland_lecture16",
-        "message":"The Feygard legion stopped somewhere south of the bridge. General Arensbach would not have risked crossing the bridge to Brightport nor marching through the dense forest. Instead he intended to circle the ravine and take Brightport from the south, which, lacking natural fortifications, was harder to defend than Brimhaven. His plans were cut short, however, by the Eastern Coalition. They had maneuvered in such a way that the Feygardian heavy infantry faced south while the attack came from the north. In summary, a diversion, and an ambush from the forest. Though the legions of Feygard were not so weak as to fall to such tricks.",
+        "message":"The Feygard legion stopped somewhere south of the bridge. General Arensbach would not have risked crossing the bridge to Brightport or marching through the dense forest. Instead, he intended to circle the ravine and take Brightport from the south, which, lacking natural fortifications, was harder to defend than Brimhaven. His plans were cut short, however, by the Eastern Coalition. They had maneuvered in such a way that the Feygardian heavy infantry faced south while the attack came from the north. In summary: a diversion and an ambush from the forest. But the legions of Feygard were not so weak as to fall to such tricks.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4252,7 +4252,7 @@
     },
     {
         "id":"poisonland_lecture17",
-        "message":"The two sides clashed, and the front lines quickly stabilized before the Easterners could inflict too many casualties. But their plan had not been fully realized. It is in the following words that I explain it, and I truly warn you all of the things you are about to hear.",
+        "message":"The two sides clashed, and the front lines quickly stabilized before the Easterners could inflict too many casualties. But their plan had not been fully realized. It is in the following words that I explain it, and I must warn you all about what you are about to hear.",
         "replies":[
             {
                 "text":"N",
@@ -14258,7 +14258,7 @@
     },
     {
         "id":"poisonland_dough_reward1",
-        "message":"You finish preparing the pastry, ready to put it in the oven.",
+        "message":"You finish preparing the pastry. It's ready to be put in the oven.",
         "replies":[
             {
                 "text":"[Prepare another one.]",
@@ -17090,7 +17090,7 @@
         "message":"I see. I will have to recover and see for myself. It was nice to speak with another person.",
         "replies":[
             {
-                "text":"What happened with your leg?",
+                "text":"What happened to your leg?",
                 "nextPhraseID":"poisonland_beltran4"
             },
             {
@@ -17104,7 +17104,7 @@
         "message":"I see. The cabin is where I wanted to go when I ran away, but this injury didn't allow me to.",
         "replies":[
             {
-                "text":"What happened with your leg?",
+                "text":"What happened to your leg?",
                 "nextPhraseID":"poisonland_beltran4"
             }
         ]
@@ -19169,7 +19169,7 @@
     },
     {
         "id":"poisonland_dak10",
-        "message":"Going back to time immemorial, we goblins rose from spirits inhabiting the bodies of mushrooms.",
+        "message":"In time immemorial, we goblins rose from spirits inhabiting the bodies of mushrooms.",
         "replies":[
             {
                 "text":"N",
@@ -19487,7 +19487,7 @@
     },
     {
         "id":"poisonland_dartaxdefeat1",
-        "message":"As you step outside, a horn suddenly rings, and a great clamor rises. You spot some hobgoblins convulsing, while another goblin in the distance falls off a cliff. Many others flee in every direction.",
+        "message":"As you step outside, a horn suddenly sounds, and a great clamor rises. You spot some hobgoblins convulsing, while another goblin in the distance falls off a cliff. Many others flee in every direction.",
         "replies":[
             {
                 "text":"I should check what's happening in Charwood.",
@@ -21011,7 +21011,7 @@
     },
     {
         "id":"poisonland_dak27",
-        "message":"I'm glad you see their value. Quite resourceful! We actually wouldn't have had anything else to reward you with if you refused this trash.",
+        "message":"I'm glad you see their value. Quite resourceful! We actually wouldn't have had anything else to reward you with if you had refused this trash.",
         "replies":[
             {
                 "text":"Nice to know?",
@@ -21198,7 +21198,7 @@
     },
     {
         "id":"poisonland_bucket2",
-        "message":"You hold onto the rope with one hand using all your might while reaching into the bucket with the other. You grab the partially rusted key, with the light glimmering off its untarnished spots.",
+        "message":"You hold on to the rope with one hand using all your might while reaching into the bucket with the other. You grab the partially rusted key, with the light glimmering off its untarnished spots.",
         "replies":[
             {
                 "text":"Time to climb back out.",
@@ -21946,7 +21946,7 @@
     },
     {
         "id":"poisonland_brimhaven_waitress4",
-        "message":"OK, I count a hundred. [She slips you a paper.] Although, would you be able to cook this yourself? Buy a few duck eggs, and better get a cook on this.",
+        "message":"OK, I count a hundred. [She slips you a paper.] But would you be able to cook this yourself? Buy a few duck eggs, and you'd better get a cook on this.",
         "replies":[
             {
                 "text":"A cook? I've got some people in mind.",
@@ -22717,7 +22717,7 @@
         "message":"I see Evelina liked the soup. Thanks for your assistance, $playername. You are a very diligent student. You will surely go far on your path.",
         "replies":[
             {
-                "text":"On my path of walking down Andor's trail...",
+                "text":"On my path, following Andor's trail...",
                 "nextPhraseID":"X"
             }
         ],
@@ -22933,7 +22933,7 @@
     },
     {
         "id":"poisonland_evelina3",
-        "message":"Wow, that tasted amazing! I feel light even! Thank you, Andor.",
+        "message":"Wow, that tasted amazing! I even feel light! Thank you, Andor.",
         "switchToNPC":"brightportstudent9",
         "replies":[
             {

@@ -347,7 +347,7 @@
     },
     {
         "id":"brightport_frederich_afterlecture",
-        "message":"The one student that didn't bolt out of the door. What is it?",
+        "message":"The one student who didn't bolt out of the door. What is it?",
         "replies":[
             {
                 "text":"What's up with that girl sleeping at the back of the lecture room?",
@@ -825,7 +825,7 @@
     },
     {
         "id":"brightport_lockedclass",
-        "message":"This class seems to be locked and not currently in use.",
+        "message":"This classroom seems to be locked and not currently in use.",
         "replies":[
             {
                 "text":"I shouldn't poke around on my own. I should give the key to Ysolde first.",
@@ -1232,7 +1232,7 @@
                 ]
             },
             {
-                "text":"Apparently, the merchant picked them up.",
+                "text":"Apparently, the merchant picked it up.",
                 "nextPhraseID":"brightport_storemaster12",
                 "requires":[
                     {

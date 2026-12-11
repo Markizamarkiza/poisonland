@@ -40,7 +40,7 @@
                 ]
             },
             {
-                "text":"Yes, I have. It was much closer along the way than Sullengard was.",
+                "text":"Yes, I have. It was much closer than Sullengard was.",
                 "nextPhraseID":"crossglen_valentina_andor_25",
                 "requires":[
                     {
@@ -125,7 +125,7 @@
                 ]
             },
             {
-                "text":"Yes, I have. It was much closer along the way than Sullengard was.",
+                "text":"Yes, I have. It was much closer than Sullengard was.",
                 "nextPhraseID":"crossglen_valentina_andor_25",
                 "requires":[
                     {
