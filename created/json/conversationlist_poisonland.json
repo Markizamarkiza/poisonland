@@ -17686,7 +17686,7 @@
     },
     {
         "id":"poisonland_fungus_dumdum2",
-        "message":"You take a small sprout and chew it. A little spicy but that's all.",
+        "message":"You take a small sprout and chew it. It's a little spicy, but that's all.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -17889,7 +17889,7 @@
     },
     {
         "id":"poisonland_fungus_shinypus2",
-        "message":"You take a small sprout and chew it. Makes you feel particularly giddy.",
+        "message":"You take a small sprout and chew it. It makes you feel particularly giddy.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -18009,7 +18009,7 @@
     },
     {
         "id":"poisonland_fungus_munchus2",
-        "message":"You rip off a leaf and chew it. Makes you feel funny and relaxed. And hungrier? Almost like a spice. You discover new sensations with every passing moment.",
+        "message":"You rip off a leaf and chew it. It makes you feel funny and relaxed. And hungrier? Almost like a spice. You discover new sensations with every passing moment.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -22999,7 +22999,7 @@
     },
     {
         "id":"poisonland_evelina7",
-        "message":"She collapses face-first onto the table, barely catching herself with her arms. Seems like she's unconscious.",
+        "message":"She collapses face-first onto the table, barely catching herself with her arms. She seems to be unconscious.",
         "replies":[
             {
                 "text":"I'm scared of what Frederich will say now.",
