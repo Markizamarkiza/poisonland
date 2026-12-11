@@ -3860,7 +3860,7 @@
     },
     {
         "id":"poisonland_lecture_aurelia",
-        "message":"I agree, it is quite uncomfortable having to share the textbook, as I'm used to having it all to myself. Good thing I always carry my own with me! I can share it with a fellow lover of history!",
+        "message":"I agree. It is quite uncomfortable having to share the textbook, as I'm used to having it all to myself. Good thing I always carry my own with me! I can share it with a fellow lover of history!",
         "switchToNPC":"brightportstudent8",
         "replies":[
             {
@@ -4134,7 +4134,7 @@
                 ]
             },
             {
-                "text":"Eh, who needs a textbook anyway.",
+                "text":"Eh, who needs a textbook anyway?",
                 "nextPhraseID":"poisonland_lecture13_selector",
                 "requires":[
                     {
@@ -17191,7 +17191,7 @@
         "message":"Everything after the fall is a hazy memory. But you are safe for now.",
         "replies":[
             {
-                "text":"[Cough] That was close, I can't swim!",
+                "text":"[Cough] That was close. I can't swim!",
                 "nextPhraseID":"X"
             }
         ],
@@ -18078,7 +18078,7 @@
     },
     {
         "id":"poisonland_fungus_momo2",
-        "message":"You take a small sprout and chew it. Immediately you find yourself in a strange room.",
+        "message":"You take a small sprout and chew it. Immediately, you find yourself in a strange room.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -18241,7 +18241,7 @@
     },
     {
         "id":"poisonland_fungus_mongus2",
-        "message":"You take a small sprout and chew it. Immediately your mouth shuts, turning your words into hums.",
+        "message":"You take a small sprout and chew it. Immediately, your mouth shuts, turning your words into hums.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -18380,7 +18380,7 @@
     },
     {
         "id":"poisonland_fungus_goofus3",
-        "message":"Ahahahaah [Oublig pats his belly.] That's it! That's the stuff, ahahahaha.",
+        "message":"Ahahahaha! [Oublig pats his belly.] That's it! That's the stuff, ahahahaha.",
         "switchToNPC":"poisonland_oublig",
         "replies":[
             {
@@ -22676,7 +22676,7 @@
                 ]
             },
             {
-                "text":"Andor's found, everything's great.",
+                "text":"Andor's found. Everything's great.",
                 "nextPhraseID":"X",
                 "requires":[
                     {
@@ -23545,7 +23545,7 @@
         "message":"What about her?",
         "replies":[
             {
-                "text":"Oh, nothing. (I guess that's how things are.)",
+                "text":"Oh, nothing. [I guess that's how things are.]",
                 "nextPhraseID":"X"
             }
         ]

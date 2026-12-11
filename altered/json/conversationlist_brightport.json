@@ -194,7 +194,7 @@
     },
     {
         "id":"brightport_class1",
-        "message":"Psst! The lecture is about to begin, hurry up and take a seat somewhere!",
+        "message":"Psst! The lecture is about to begin. Hurry up and take a seat somewhere!",
         "switchToNPC":"brightportstudent4",
         "rewards":[
             {
@@ -703,7 +703,7 @@
                 ]
             },
             {
-                "text":"I've already found the statues I needed, this one might be useless. Best ignore it.",
+                "text":"I've already found the statues I needed. This one might be useless. Best ignore it.",
                 "nextPhraseID":"X",
                 "requires":[
                     {
@@ -849,7 +849,7 @@
                 "nextPhraseID":"brightport_armor0"
             },
             {
-                "text":"Everything seems pretty worn out, don't you have anything better to offer?",
+                "text":"Everything seems pretty worn out. Don't you have anything better to offer?",
                 "nextPhraseID":"brightport_armor4",
                 "requires":[
                     {
@@ -1930,7 +1930,7 @@
         "switchToNPC":"brightportnpc4",
         "replies":[
             {
-                "text":"[Give written note]",
+                "text":"[Give the written note]",
                 "nextPhraseID":"brightport_franz2",
                 "requires":[
                     {
