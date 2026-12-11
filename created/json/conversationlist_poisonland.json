@@ -968,7 +968,7 @@
     },
     {
         "id":"poisonland_eckhart23",
-        "message":"Eckhart adjusts his gear to fit snugly, then turns to you and puts his hand on your shoulder. He gives you a pat then walks off to the other side of the cave until he passes the corner. His already quiet footsteps fade away into silence.",
+        "message":"Eckhart adjusts his gear to fit snugly, then turns to you and puts his hand on your shoulder. He gives you a pat, then walks off to the other side of the cave until he passes the corner. His already quiet footsteps fade away into silence.",
         "switchToNPC":"none"
     },
     {
@@ -4213,7 +4213,7 @@
     },
     {
         "id":"poisonland_lecture14",
-        "message":"\"We passed the river and assumed a fighting position. Though tiring to our nerves, we moved at the pace of a leisurely stroll, looking to our left and right so that no movement through the crags or the forest might be missed. We passed a bog or two before a keen-eyed young man hurried toward me and said he had spotted movement. We arranged ourselves in the preferred fighting position of the legions, with the heavy troops in front and the auxiliaries to our left. We watched carefully before we realized the deception we were caught in...\"",
+        "message":"\"We passed the river and assumed a fighting position. Though tiring to our nerves, we moved at the pace of a leisurely stroll, looking to our left and right so that no movement through the crags or the forest would be missed. We passed a bog or two before a keen-eyed young man hurried toward me and said he had spotted movement. We arranged ourselves in the preferred fighting position of the legions, with the heavy troops in front and the auxiliaries to our left. We watched carefully before we realized the deception we were caught in...\"",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4252,7 +4252,7 @@
     },
     {
         "id":"poisonland_lecture17",
-        "message":"The two sides clashed, and the frontlines quickly stabilized before the Easterners could inflict too many casualties. But their plan had not been fully realized. It is in the following words that I explain it, and I truly warn you all of the things you are about to hear.",
+        "message":"The two sides clashed, and the front lines quickly stabilized before the Easterners could inflict too many casualties. But their plan had not been fully realized. It is in the following words that I explain it, and I truly warn you all of the things you are about to hear.",
         "replies":[
             {
                 "text":"N",
@@ -4381,7 +4381,7 @@
     },
     {
         "id":"poisonland_lecture20_narration",
-        "message":"Before the teacher finishes speaking, a boy on the left side of the class springs up, seemingly to ask a question.",
+        "message":"Before the teacher can finish speaking, a boy on the left side of the class springs up, seemingly to ask a question.",
         "switchToNPC":"none",
         "replies":[
             {
