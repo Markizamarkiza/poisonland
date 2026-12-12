@@ -38,7 +38,7 @@
             },
             {
                 "progress":25,
-                "logText":"Eiden said he believes that is not the full story either, and he felt his uncle was hiding something when Eiden asked him about it for an essay. According to Eiden, his uncle lives north of Brightport."
+                "logText":"Eiden believes that was not the full story either, and he says he felt his uncle was hiding something when Eiden asked him about it for an essay. According to Eiden, his uncle lives north of Brightport."
             },
             {
                 "progress":30,
@@ -62,7 +62,7 @@
             },
             {
                 "progress":45,
-                "logText":"Hellmut lamented his brother's death and wondered whether he had died with any regrets. He told me to speak with the Doughe if I wish to learn what has been happening to the forest."
+                "logText":"Hellmut lamented his brother's death and wondered whether he had died with any regrets. He told me to speak with the Doughe if I wished to learn what had been happening to the forest."
             },
             {
                 "progress":50,
@@ -633,7 +633,7 @@
             },
             {
                 "progress":20,
-                "logText":"Ysolde's hope was crushed, but her determination only grew. She explained that Hortensia leaves the key with Milena when she leaves the academy grounds. We only need a convincing reason for her to hand it over."
+                "logText":"Ysolde's hopes were crushed, but her determination only grew. She explained that Hortensia leaves the key with Milena when she leaves the academy grounds. We only needed a convincing reason for her to hand it over."
             },
             {
                 "progress":25,
@@ -649,7 +649,7 @@
             },
             {
                 "progress":40,
-                "logText":"Ysolde was overjoyed to hear I got the key. She'll be going ahead to prepare the dough and asked me to buy some firewood from Jalmor."
+                "logText":"Ysolde was overjoyed to hear I got the key. She went ahead to prepare the dough and asked me to buy some firewood from Jalmor."
             },
             {
                 "progress":45,
@@ -661,7 +661,7 @@
             },
             {
                 "progress":55,
-                "logText":"First I must kindle the fire. This time, Ysolde brought her own kindling, but if I were to use the oven by myself, I would need to bring my own."
+                "logText":"First, I must kindle the fire. This time, Ysolde brought her own kindling, but if I were to use the oven by myself, I would need to bring my own."
             },
             {
                 "progress":60,
@@ -717,7 +717,7 @@
             },
             {
                 "progress":110,
-                "logText":"Ysolde thanked me and said I can come to her whenever I need help learning new recipes to bake. Sweet, I can bake now?!",
+                "logText":"Ysolde thanked me and said I could come to her whenever I needed help learning new recipes to bake. Sweet, I can bake now?!",
                 "finishesQuest":1
             }
         ]
@@ -1227,7 +1227,7 @@
             },
             {
                 "progress":30,
-                "logText":"Hofala, the cook from Guynmart, agreed to make a pot of egg soup as long as I get some herbs from Nuik outside."
+                "logText":"Hofala, the cook from Guynmart, agreed to make a pot of egg soup as long as I got some herbs from Nuik outside."
             },
             {
                 "progress":31,
@@ -1251,7 +1251,7 @@
             },
             {
                 "progress":36,
-                "logText":"Crescenzio said soups aren't part of Brightport's cuisine, so he won't cook one for me."
+                "logText":"Crescenzio said soups aren't part of Brightport's cuisine, so he wouldn't cook one for me."
             },
             {
                 "progress":37,
