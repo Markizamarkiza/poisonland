@@ -19021,7 +19021,7 @@
     },
     {
         "id":"poisonland_swordwipe1",
-        "message":"You swing your weapon to the side to wipe the blood off. The monster proved to be no challenge. There are certainly more inside.",
+        "message":"You swing your arm to the side to flick the blood off. The monster proved to be no challenge. There are certainly more inside.",
         "rewards":[
             {
                 "rewardType":"questProgress",
