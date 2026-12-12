@@ -3,7 +3,7 @@
         "id":"poisonland_happy",
         "iconID":"actorconditions_1:64",
         "name":"Happy",
-        "description":"You feel nice and in a good mood.",
+        "description":"You feel nice and are in a good mood.",
         "category":"mental",
         "isPositive":1,
         "isStacking":1,

@@ -194,7 +194,7 @@
     },
     {
         "id":"brightport_class1",
-        "message":"Psst! The lecture is about to begin, hurry up and take a seat somewhere!",
+        "message":"Psst! The lecture is about to begin. Hurry up and take a seat somewhere!",
         "switchToNPC":"brightportstudent4",
         "rewards":[
             {
@@ -347,7 +347,7 @@
     },
     {
         "id":"brightport_frederich_afterlecture",
-        "message":"The one student that didn't bolt out of the door. What is it?",
+        "message":"The one student who didn't bolt out of the door. What is it?",
         "replies":[
             {
                 "text":"What's up with that girl sleeping at the back of the lecture room?",
@@ -703,7 +703,7 @@
                 ]
             },
             {
-                "text":"I've already found the statues I needed, this one might be useless. Best ignore it.",
+                "text":"I've already found the statues I needed. This one might be useless. Best ignore it.",
                 "nextPhraseID":"X",
                 "requires":[
                     {
@@ -825,7 +825,7 @@
     },
     {
         "id":"brightport_lockedclass",
-        "message":"This class seems to be locked and not currently in use.",
+        "message":"This classroom seems to be locked and not currently in use.",
         "replies":[
             {
                 "text":"I shouldn't poke around on my own. I should give the key to Ysolde first.",
@@ -849,7 +849,7 @@
                 "nextPhraseID":"brightport_armor0"
             },
             {
-                "text":"Everything seems pretty worn out, don't you have anything better to offer?",
+                "text":"Everything seems pretty worn out. Don't you have anything better to offer?",
                 "nextPhraseID":"brightport_armor4",
                 "requires":[
                     {
@@ -1232,7 +1232,7 @@
                 ]
             },
             {
-                "text":"Apparently, the merchant picked them up.",
+                "text":"Apparently, the merchant picked it up.",
                 "nextPhraseID":"brightport_storemaster12",
                 "requires":[
                     {
@@ -1332,7 +1332,7 @@
     },
     {
         "id":"brightport_lecture_warning1",
-        "message":"This is the second time you have disturbed the start of my lecture. One more time and I will be sending you to the headmaster!",
+        "message":"This is the second time you have disturbed the start of my lecture. One more time and I will be sending you to the Headmaster!",
         "switchToNPC":"brightportnpc5",
         "rewards":[
             {
@@ -1930,7 +1930,7 @@
         "switchToNPC":"brightportnpc4",
         "replies":[
             {
-                "text":"[Give written note]",
+                "text":"[Give the written note]",
                 "nextPhraseID":"brightport_franz2",
                 "requires":[
                     {
