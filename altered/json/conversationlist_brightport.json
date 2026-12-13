@@ -496,7 +496,7 @@
                 ]
             },
             {
-                "text":"Hellmut told me to see you if I want to learn what happened with the forest.",
+                "text":"Hellmut told me to see you if I wanted to learn what happened with the forest.",
                 "nextPhraseID":"poisonland_rubiano1",
                 "requires":[
                     {
@@ -1176,7 +1176,7 @@
     },
     {
         "id":"brightport_storemaster",
-        "message":"Please keep off this path, you'll get under the feet of the workers.",
+        "message":"Please keep off this path. You'll get under the feet of the workers.",
         "replies":[
             {
                 "text":"What's up with all these crates outside?",
@@ -1266,7 +1266,7 @@
                 ]
             },
             {
-                "text":"I found the apples in a mountain cat nest. The poor merchant probably got eaten.",
+                "text":"I found the apples in a mountain cat's nest. The poor merchant probably got eaten.",
                 "nextPhraseID":"brightport_storemaster9",
                 "requires":[
                     {
@@ -1332,7 +1332,7 @@
     },
     {
         "id":"brightport_lecture_warning1",
-        "message":"This is the second time you have disturbed the start of my lecture. One more time and I will be sending you to the headmaster!",
+        "message":"This is the second time you have disturbed the start of my lecture. One more time and I will be sending you to the Headmaster!",
         "switchToNPC":"brightportnpc5",
         "rewards":[
             {
@@ -1410,7 +1410,7 @@
     },
     {
         "id":"brightport_goblintrap2_3",
-        "message":"You step over the trap. Your foot slips between the scattered sticks covering the hole and lands on something sharp.",
+        "message":"You try to step over the trap. Your foot slips between the scattered sticks covering the hole and lands on something sharp.",
         "replies":[
             {
                 "text":"Ouch! Fool me twice... That wasn't so bright of me.",
@@ -1449,7 +1449,7 @@
     },
     {
         "id":"brightport_goblintrap2",
-        "message":"You step over the trap. Your foot slips between the scattered sticks covering the hole and lands on something sharp.",
+        "message":"You try to step over the trap. Your foot slips between the scattered sticks covering the hole and lands on something sharp.",
         "replies":[
             {
                 "text":"Ouch! Fool me twice... That wasn't so bright of me.",
@@ -1614,7 +1614,7 @@
                 ]
             },
             {
-                "text":"Do you have butter and dough?",
+                "text":"Do you have butter or dough?",
                 "nextPhraseID":"brightport_crescnezio16",
                 "requires":[
                     {
@@ -1888,7 +1888,7 @@
     },
     {
         "id":"brightport_fiamma17",
-        "message":"I was hoping to keep the arulir skin for a pair of forging gloves, but I ended up making these smaller, heat-resistant gloves, to wield this magnificent two-handed sword I crafted from the materials you brought me.",
+        "message":"I was hoping to keep the arulir skin for a pair of forging gloves, but I ended up making these smaller, heat-resistant gloves to wield this magnificent two-handed sword I crafted from the materials you brought me.",
         "replies":[
             {
                 "text":"I didn't know you'd make me a two-handed sword...",
@@ -1930,7 +1930,7 @@
         "switchToNPC":"brightportnpc4",
         "replies":[
             {
-                "text":"[Give written note]",
+                "text":"[Give written note.]",
                 "nextPhraseID":"brightport_franz2",
                 "requires":[
                     {
@@ -2014,7 +2014,7 @@
     },
     {
         "id":"brightport_tyliad5",
-        "message":"Many, but what remains are three great tribes. Us green-tail, honorable brave warriors, the lineage of heroes.",
+        "message":"Many, but what remain are three great tribes. Us green-tail, honorable brave warriors, the lineage of heroes.",
         "replies":[
             {
                 "text":"N",
@@ -2178,7 +2178,7 @@
     },
     {
         "id":"brightport_priest",
-        "message":"I'm afraid not, my child. Unless you could travel to Feygard and speak with Lord Emerion, the Lord of Brightport.",
+        "message":"Unless you could travel to Feygard and speak with Lord Emerion, the Lord of Brightport, I'm afraid not, my child.",
         "replies":[
             {
                 "text":"Thanks for telling me this story. I'll go now.",

@@ -521,7 +521,7 @@
     },
     {
         "id":"poisonland_echkart10",
-        "message":"To our right is another cave. I couldn't just idle around for days while I was stuck, so I tried finding another way out. But deeper in there is a horrific creature. Its massive deformed body hunches to fit in the cave. Past it is some sort of staircase. I was too scared to investigate, but right now that seems to be our only hope of leaving this place alive.",
+        "message":"To our right is another cave. I couldn't just idle around for days while I was stuck, so I tried finding another way out. But deeper in, there is a horrific creature. Its massive deformed body hunches to fit in the cave. Past it is some sort of staircase. I was too scared to investigate, but right now that seems to be our only hope of leaving this place alive.",
         "replies":[
             {
                 "text":"I'll go investigate.",
@@ -653,7 +653,7 @@
         "message":"Have you had any success finding us an exit?",
         "replies":[
             {
-                "text":"I found some fire creatures, spirits or whatever. They were controlling the lava spill, but after I dealt with them, they stopped feeding the lava.",
+                "text":"I found some fire creatures, spirits or whatever. They were controlling the lava spill, and after I dealt with them, they stopped feeding the lava.",
                 "nextPhraseID":"poisonland_eckhart20",
                 "requires":[
                     {
@@ -841,7 +841,7 @@
                 ]
             },
             {
-                "text":"After I offered enough gems, one of the human-shaped fire spirits spoke to me. They found the offerings fitting and said their arrangement here is over, and they will stop the lava.",
+                "text":"After I offered enough gems, one of the human-shaped fire spirits spoke to me. They found the offerings fitting and said their arrangement here was over, and they would stop the lava.",
                 "nextPhraseID":"poisonland_eckhart20",
                 "requires":[
                     {
@@ -892,7 +892,7 @@
     },
     {
         "id":"poisonland_eckhart19",
-        "message":"Glass gems and rubies are near worthless; you would need too many of them for the spirits to consider them of any value. Polished sapphires are only slightly better. Sharp amethyst and sparkling jade would make suitable offerings. The most perfect of all would be an Oegyth crystal, but those are the stuff of legend. Perhaps it was with one of those that the spirits were bound for hundreds of years.",
+        "message":"Glass gems and rubies are near worthless; you would need too many of them for the spirits to consider them of any value. Polished sapphires are only slightly better. Sharp amethyst and sparkling jade would make suitable offerings. The most perfect of all would be an Oegyth crystal, but those are the stuff of legend. Perhaps it was with one of those that the spirits had been bound for hundreds of years.",
         "replies":[
             {
                 "text":"That's informative. I'll go try.",
@@ -931,7 +931,7 @@
     },
     {
         "id":"poisonland_eckhart21",
-        "message":"After being stuck here for days, thinking my end was near, when I saw you it felt like you were a savior sent to me by Elythara herself! I know in my heart that I have a purpose to fulfill, which is why no one but me volunteered for this job. Now with a clear path forward, I'm convinced of it.",
+        "message":"I'd been stuck here for days, thinking my end was near. When I saw you, it felt like you were a savior sent to me by Elythara herself! I know in my heart that I have a purpose to fulfill, which is why no one but me volunteered for this job. Now with a clear path forward, I'm convinced of it.",
         "replies":[
             {
                 "text":"You can't possibly mean to continue. The Doughe sent me to bring you back!",
@@ -941,7 +941,7 @@
     },
     {
         "id":"poisonland_eckhart22",
-        "message":"I can't stop and leave, $playername. With the spirits gone, the way in should be open too. If I flee, we can't discover the cause of the corruption, and the spread of disease won't stop. This whole ordeal would've been for naught. Please take my notes and deliver them to the Doughe. We both have our own missions to fulfill, after all.",
+        "message":"I can't stop and leave, $playername. With the spirits gone, the way in should be open too. If I flee, we won't be able to discover the cause of the corruption, and the spread of the disease won't stop. This whole ordeal would've been for naught. Please take my notes and deliver them to the Doughe. We both have our own missions to fulfill, after all.",
         "replies":[
             {
                 "text":"N",
@@ -2085,7 +2085,7 @@
     },
     {
         "id":"poisonland_altar_gemofwarmth",
-        "message":"The gem burns. The flame great enough to envelop the whole altar... Once it subsides, the gem remains intact.",
+        "message":"The gem burns, the flame great enough to envelop the whole altar... Once it subsides, the gem remains intact.",
         "replies":[
             {
                 "text":"N",
@@ -2280,7 +2280,7 @@
                 ]
             },
             {
-                "text":"That wasn't my motivation from the beginning. I traveled all over the world in search of my brother. After I had found him, I decided to continue my adventure.",
+                "text":"That wasn't my motivation from the beginning. I traveled all over the world in search of my brother. After I found him, I decided to continue my adventure.",
                 "nextPhraseID":"poisonland_isolatedman9_selector",
                 "requires":[
                     {
@@ -2728,7 +2728,7 @@
     },
     {
         "id":"poisonland_brimhavenguard0",
-        "message":"Hi, kid, I would still advise you to turn back. Beyond here lies only a dead end.",
+        "message":"Hi, kid. I would still advise you to turn back. Beyond here lies only a dead end.",
         "replies":[
             {
                 "text":"Can you tell me about Charwood again?",
@@ -2757,7 +2757,7 @@
     },
     {
         "id":"poisonland_brimhavenguard2",
-        "message":"I'd still advise you to turn back. Going this way leads out of Brimhaven, and further in is just a dead end.",
+        "message":"I'd still advise you to turn back. Going this way leads out of Brimhaven, and further on is just a dead end.",
         "replies":[
             {
                 "text":"Why are you guarding a dead end, then?",
@@ -2831,7 +2831,7 @@
     },
     {
         "id":"poisonland_hellmut2",
-        "message":"The eldest of us went to Nor City, but me and my older brother Heinkel stayed. Once I came of age, I moved to neighboring Brimhaven and began work as a forest ranger, but Heinkel stayed in Charwood, working for the Oakburn family, who were the wealthiest in Charwood.",
+        "message":"The eldest of us went to Nor City, but I stayed, as did my older brother Heinkel. Once I came of age, I moved to neighboring Brimhaven and began work as a forest ranger, but Heinkel stayed in Charwood, working for the Oakburn family, who were the wealthiest in Charwood.",
         "replies":[
             {
                 "text":"N",
@@ -2980,7 +2980,7 @@
     },
     {
         "id":"poisonland_hellmut5",
-        "message":"They feared that Feygard would punish them once the war was over, so they conceded to every demand in the hope it would bring them into Feygard's good graces. Food, even as we hungered, labor, and our meager troops as auxiliaries. Charwood had little to spare save for iron from its mine, which was beginning to be depleted. So the Oakburns sent men from their household's employ, among them my brother. I myself then had to work as a scout for the Feygardians.",
+        "message":"They feared that Feygard would punish them once the war was over, so they conceded to every demand in the hope it would bring them into Feygard's good graces. They handed over our food, even as we hungered, our labor, and our meager troops as auxiliaries. Charwood had little to spare save for iron from its mine, which was beginning to be depleted. So the Oakburns sent men from their household's employ, among them my brother. I myself then had to work as a scout for the Feygardians.",
         "replies":[
             {
                 "text":"N",
@@ -3000,7 +3000,7 @@
     },
     {
         "id":"poisonland_hellmut7",
-        "message":"When I returned, it was a horrific sight. Much of the main square had been turned into a makeshift hospital. Rows were filled with Feygard knights I had only ever seen as mighty and prideful men. Some were missing limbs, others were beyond healing. Not even bonemeal potions could save them. I searched frantically for my brother, but I couldn't find him anywhere.",
+        "message":"When I returned, it was a horrific sight. Much of the main square had been turned into a makeshift hospital. Rows were filled with Feygard knights I had only ever seen as mighty and prideful men. Some were missing limbs, and others were beyond healing. Not even bonemeal potions could save them. I searched frantically for my brother, but I couldn't find him anywhere.",
         "replies":[
             {
                 "text":"N",
@@ -3067,7 +3067,7 @@
     },
     {
         "id":"poisonland_hellmut12",
-        "message":"Hellmut puts the bottle of Charwood sap back on the table. Before you notice, he has already drunk the whole bottle.",
+        "message":"Hellmut puts the bottle of Charwood sap back on the table. Before you notice, he has drunk the whole bottle.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -3765,7 +3765,7 @@
     },
     {
         "id":"poisonland_lecture4",
-        "message":"Good answer, Aurelia. Indeed, last time we covered the entry of the Northern Coalition into the war, marking the beginning of the \"Third period of the Noble Wars.\" Today we will continue in much the same vein, picking up from where we left off. Everyone, turn to the textbooks on your tables and find the chapter titled \"The Taking of Brimhaven\" on page 258.",
+        "message":"Good answer, Aurelia. Indeed, last time we covered the entry of the Northern Coalition into the war, marking the beginning of the \"Third Period of the Noble Wars.\" Today we will continue in much the same vein, picking up from where we left off. Everyone, turn to the textbooks on your tables and find the chapter titled \"The Taking of Brimhaven\" on page 258.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -3922,7 +3922,7 @@
     },
     {
         "id":"poisonland_lecture8",
-        "message":"Though their request was little more than a demand that Feygard hasten its advance and abandon its caution, it proved fortuitous. Once the tired and war-weary people of Brimhaven learned of this news, it inspired a fervor that only a wounded prey animal fighting for survival could muster. Rather than the fight Feygard expected, a portion of the Nor City soldiers themselves renounced their allegiance to their commander. A man known to us only as Vergas. He fell in the Battle of the Duleian and, as he was adopted rather than a trueborn Houdart, no knowledge of his life remains other than the accounts of the battle.",
+        "message":"Though their request was little more than a demand that Feygard hasten its advance and abandon its caution, it proved fortuitous. Once the tired and war-weary people of Brimhaven learned of this news, it inspired a fervor that only a wounded prey animal fighting for survival could muster. Rather than the fight Feygard expected, a portion of the Nor City soldiers themselves renounced their allegiance to their commander, a man known to us only as Vergas. He fell in the Battle of the Duleian and, as he was adopted rather than a trueborn Houdart, no knowledge of his life remains other than the accounts of the battle.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -3933,7 +3933,7 @@
     },
     {
         "id":"poisonland_lecture9",
-        "message":"The Feygard troops arrived in a friendly town. Though the locals foolishly spoke of the Shadow, the light of reason they displayed was the reason the town stands unharmed to this day over the foolish Stoutforders, who dwell among ruins.",
+        "message":"The Feygard troops arrived in a friendly town. Though the locals foolishly spoke of the Shadow, the light of reason they displayed is why the town stands unharmed to this day, over the foolish Stoutforders, who dwell among ruins.",
         "replies":[
             {
                 "text":"N",
@@ -3963,7 +3963,7 @@
     },
     {
         "id":"poisonland_lecture_aurelia1",
-        "message":"The Feygard troops arrived in a friendly town. Though the locals foolishly spoke of the Shadow, the good sense they displayed is why the town stands unharmed to this day, unlike the stubborn Stoutforders, who dwell among ruins.",
+        "message":"The Feygard troops arrived in a friendly town. Though the locals foolishly spoke of the Shadow, the light of reason they displayed is why the town stands unharmed to this day, over the foolish Stoutforders, who dwell among ruins.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -3992,7 +3992,7 @@
     },
     {
         "id":"poisonland_lecture_aurelia3",
-        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Arensbach decided no respite would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. And, in turn, by securing the waterway infrastructure, Remgard would be able to support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
+        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Arensbach decided no respite would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. And, in turn, by securing the waterway infrastructure, Arensbach could have Remgard support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4241,7 +4241,7 @@
     },
     {
         "id":"poisonland_lecture16",
-        "message":"The Feygard legion stopped somewhere south of the bridge. General Arensbach would not have risked crossing the bridge to Brightport nor marching through the dense forest. Instead he intended to circle the ravine and take Brightport from the south, which, lacking natural fortifications, was harder to defend than Brimhaven. His plans were cut short, however, by the Eastern Coalition. They had maneuvered in such a way that the Feygardian heavy infantry faced south while the attack came from the north. In summary, a diversion, and an ambush from the forest. Though the legions of Feygard were not so weak as to fall to such tricks.",
+        "message":"The Feygard legion stopped somewhere south of the bridge. General Arensbach would not have risked crossing the bridge to Brightport nor marching through the dense forest. Instead he intended to circle the ravine and take Brightport from the south, which, lacking natural fortifications, was harder to defend than Brimhaven. His plans were cut short, however, by the Eastern Coalition. They had maneuvered in such a way that the Feygardian heavy infantry faced south while the attack came from the north. In summary, a diversion, and an ambush from the forest, though the legions of Feygard were not so weak as to fall to such tricks.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4938,7 +4938,7 @@
     },
     {
         "id":"poisonland_rubiano2",
-        "message":"I'll cut to the point: the situation is dire. A while ago, the outskirts of the area to the north began to twist and decay. I sent an adventuring party to investigate what was happening in the depths of the cursed land. They returned extremely ill. It took them weeks to recover since we had no bonemeal left on hand.",
+        "message":"I'll cut to the chase: the situation is dire. A while ago, the outskirts of the area to the north began to twist and decay. I sent an adventuring party to investigate what was happening in the depths of the cursed land. They returned extremely ill. It took them weeks to recover since we had no bonemeal left on hand.",
         "replies":[
             {
                 "text":"N",
@@ -5485,7 +5485,7 @@
     },
     {
         "id":"poisonland_dietrich1",
-        "message":"I thought Thaddeus was lying when he said we have a new kid at the academy. You living with some relatives here?",
+        "message":"I thought Thaddeus was lying when he said we had a new kid at the academy. You living with some relatives here?",
         "replies":[
             {
                 "text":"Relatives in Brightport? Hmm, I don't think so. Although...",
@@ -6085,7 +6085,7 @@
     },
     {
         "id":"poisonland_apology_success2",
-        "message":"Eh, has it been 100 already? Just get out of here, my head hurts from your whimpering.",
+        "message":"Eh, has it been 100 already? Just get out of here. My head hurts from your whimpering.",
         "replies":[
             {
                 "text":"The humble shall inherit Dhayavar.",
@@ -11164,7 +11164,7 @@
     },
     {
         "id":"poisonland_lecture9alt",
-        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Arensbach decided that no rest would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. In turn, by securing the waterway infrastructure, Remgard would be able to support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
+        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Arensbach decided that no rest would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. In turn, by securing the waterway infrastructure, Arensbach could have Remgard support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
         "replies":[
             {
                 "text":"N",
@@ -12144,7 +12144,7 @@
     },
     {
         "id":"poisonland_dough4",
-        "message":"You mix the flour with milk for a while until the dough looks consistent.",
+        "message":"You mix the flour with milk for a while until the dough reaches the right consistency.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -12348,7 +12348,7 @@
     },
     {
         "id":"poisonland_dough7",
-        "message":"Now we'll turn this dough into rolls. Unfortunately, we don't have time to let the dough rise. To bring out the full flavor, you would need to use a substance to make it rise quicker. But not for today.",
+        "message":"Now we'll turn this dough into rolls. Unfortunately, we don't have time to let the dough rise. To bring out the full flavor, you would need to use a substance to make it rise quicker. But not today.",
         "switchToNPC":"brightportstudent2",
         "replies":[
             {
@@ -15030,7 +15030,7 @@
     },
     {
         "id":"poisonland_ysolde29",
-        "message":"Let's finish the rolls, $playername. I'm afraid we're overstaying, so hurry up!",
+        "message":"Let's finish the rolls, $playername. I'm afraid we're overstaying our welcome, so hurry up!",
         "replies":[
             {
                 "text":"How do I know when to remove them from the oven?",
@@ -15230,7 +15230,7 @@
     },
     {
         "id":"poisonland_hortensia1",
-        "message":"Ysolde is too surprised to speak. It seems Hortensia returning was the worst possible outcome.",
+        "message":"Ysolde is too surprised to speak. It seems Hortensia's return was the worst possible outcome.",
         "switchToNPC":"none",
         "replies":[
             {
@@ -16153,7 +16153,7 @@
         "message":"I appreciate you helping Ysolde. She told me about your spectacular failure. I couldn't stop laughing.",
         "replies":[
             {
-                "text":"There is a first time for everyone. No shame in failing.",
+                "text":"There is a first time for everything. No shame in failing.",
                 "nextPhraseID":"X"
             },
             {
@@ -16525,7 +16525,7 @@
     },
     {
         "id":"poisonland_goblintrap1_2",
-        "message":"You step over the trap. Your foot slips between the scattered sticks covering the hole and lands on something sharp.",
+        "message":"You try to step over the trap. Your foot slips between the scattered sticks covering the hole and lands on something sharp.",
         "replies":[
             {
                 "text":"Ouch! Fool me twice... That wasn't so bright of me.",
@@ -16592,7 +16592,7 @@
     },
     {
         "id":"poisonland_goblintrap2_2",
-        "message":"You step over the trap. Your foot slips between the scattered sticks covering the hole and lands on something sharp.",
+        "message":"You try to step over the trap. Your foot slips between the scattered sticks covering the hole and lands on something sharp.",
         "replies":[
             {
                 "text":"Ouch! Fool me twice... That wasn't so bright of me.",
@@ -16659,7 +16659,7 @@
     },
     {
         "id":"poisonland_goblintrap3_2",
-        "message":"You step over the trap. Your foot slips between the scattered sticks covering the hole and lands on something sharp.",
+        "message":"You try to step over the trap. Your foot slips between the scattered sticks covering the hole and lands on something sharp.",
         "replies":[
             {
                 "text":"Ouch! Fool me twice... That wasn't so bright of me.",
@@ -17129,7 +17129,7 @@
     },
     {
         "id":"poisonland_beltran13",
-        "message":"They do look quite funny, but we've had our fair share of trouble in Charwood. I've learned that humans aren't always as kind as they seem. I know their actions speak for themselves."
+        "message":"They do look quite funny, but we've had our fair share of trouble in Charwood. I've learned that humans aren't always as kind as they seem. But I know their actions speak for themselves."
     },
     {
         "id":"poisonland_bridgebreak",
@@ -17912,7 +17912,7 @@
     },
     {
         "id":"poisonland_fungus_shinypus3",
-        "message":"I see where you reach but once is enough! That fungus is a shinypus, special one. My friends get on their knees and I climb them to reach it. Very good system.",
+        "message":"I see where you reach, but once is enough! That fungus is a shinypus, special one. My friends get on their knees and I climb them to reach it. Very good system.",
         "switchToNPC":"poisonland_oublig",
         "replies":[
             {
@@ -18380,7 +18380,7 @@
     },
     {
         "id":"poisonland_fungus_goofus3",
-        "message":"Ahahahaah [Oublig pats his belly.] That's it! That's the stuff, ahahahaha.",
+        "message":"Ahahahaah! [Oublig pats his belly.] That's it! That's the stuff, ahahahaha.",
         "switchToNPC":"poisonland_oublig",
         "replies":[
             {
@@ -19021,7 +19021,7 @@
     },
     {
         "id":"poisonland_swordwipe1",
-        "message":"You swing your weapon to the side to wipe the blood off. The monster proved to be no challenge. There are certainly more inside.",
+        "message":"You swing your arm to the side to flick the blood off. The monster proved to be no challenge. There are certainly more inside.",
         "rewards":[
             {
                 "rewardType":"questProgress",
@@ -19067,7 +19067,7 @@
     },
     {
         "id":"poisonland_dak6",
-        "message":"Our numbers around here increased. Many sought refuge after the shamans' spells were wiped.",
+        "message":"Our numbers around here have increased. Many sought refuge after the shamans' spells were wiped.",
         "replies":[
             {
                 "text":"Do you not have a reward for me?",
@@ -20860,7 +20860,7 @@
     },
     {
         "id":"poisonland_dartaxfight_narration5",
-        "message":"A fool to challenge Dartax, the clanboss appointed by Thukuzun. Bow down to his might!",
+        "message":"A fool to challenge Dartax, the clan boss appointed by Thukuzun. Bow down to his might!",
         "switchToNPC":"poisonland_goblinking_display",
         "replies":[
             {
@@ -21011,7 +21011,7 @@
     },
     {
         "id":"poisonland_dak27",
-        "message":"I'm glad you see their value. Quite resourceful! We actually wouldn't have had anything else to reward you with if you refused this trash.",
+        "message":"I'm glad you see their value. Quite resourceful! We actually wouldn't have had anything else to reward you with if you had refused this trash.",
         "replies":[
             {
                 "text":"Nice to know?",
@@ -23142,7 +23142,7 @@
                 ]
             },
             {
-                "text":"I checked with Gison and Nimael and they couldn't. I'll find someone else to do it, hopefully.",
+                "text":"I checked with Gison and Nimael, and they couldn't. I'll find someone else to do it, hopefully.",
                 "nextPhraseID":"X",
                 "requires":[
                     {
