@@ -849,7 +849,7 @@
                 "nextPhraseID":"brightport_armor0"
             },
             {
-                "text":"Everything seems pretty worn out, don't you have anything better to offer?",
+                "text":"Everything seems pretty worn out. Don't you have anything better to offer?",
                 "nextPhraseID":"brightport_armor4",
                 "requires":[
                     {
