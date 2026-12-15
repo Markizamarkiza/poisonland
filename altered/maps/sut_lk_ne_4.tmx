@@ -225,7 +225,7 @@
    eJzVlVEOwCAIQz2F97+SN9r8m0Zo0WIyEj4U19cwNlstpb3Zo9UxvUBn5zqjiVisl11OxAtiWWdU3pjeqxneet5TRWYPWb6KyX5TzBlFn1d9Xa2V84S8qGf3BsvjWXOreHeeVqT+3Ysk8sX6z47brNMeKj1k62eyMu8Vj6PQsxjZs4j+6VGtkzrLYO89JZPxtKsdffaP/0JGB/WCrfd8AK0SlOQ=
   </data>
  </layer>
- <objectgroup id="7" name="Mapevents">
+ <objectgroup id="7" name="Mapevents" visible="0">
   <object id="1" name="west" type="mapchange" x="0" y="32" width="32" height="128">
    <properties>
     <property name="map" value="sut_lk_ne_1"/>
@@ -275,7 +275,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="8" name="Spawn">
+ <objectgroup id="8" name="Spawn" visible="0">
   <object id="9" name="orange_lake_fish_spawn" type="spawn" x="0" y="256" width="96" height="192">
    <properties>
     <property name="spawngroup" value="orange_lake_fish"/>
@@ -343,6 +343,6 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="9" name="Keys"/>
- <objectgroup id="10" name="Replace"/>
+ <objectgroup id="9" name="Keys" visible="0"/>
+ <objectgroup id="10" name="Replace" visible="0"/>
 </map>

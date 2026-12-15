@@ -203,7 +203,7 @@
    eJy1k8ERACEIA63C/luyo3vdjA+VbABm+GEWMKw5xrpkNl4aXcxdm3D/etIH6ffFdeeONJU86XVyCaeaq2ioNUpvpPeohu7EDVWj+o9P7yk361933pvHOrkRK6Oh7ta5HXpDyh4JV53F9S5lOzyX6d5LB1PhVvNc/2XyA0kJMfU=
   </data>
  </layer>
- <objectgroup id="5" name="Mapevents">
+ <objectgroup id="5" name="Mapevents" visible="0">
   <object id="1" name="south" type="mapchange" x="128" y="608" width="160" height="32">
    <properties>
     <property name="map" value="waytolake8"/>
@@ -229,7 +229,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="6" name="Spawn">
+ <objectgroup id="6" name="Spawn" visible="0">
   <object id="5" name="plaguespider_2" type="spawn" x="736" y="192" width="160" height="256">
    <properties>
     <property name="quantity" value="5"/>
@@ -273,5 +273,5 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="7" name="Keys"/>
+ <objectgroup id="7" name="Keys" visible="0"/>
 </map>

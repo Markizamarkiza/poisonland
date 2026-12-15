@@ -61,7 +61,7 @@
         "name":"Eckhart's notebook",
         "displaytype":"quest",
         "category":"other",
-        "description":"Various theories, descriptions, and observations made by Eckhart regarding the poisoned land. \"It seems to me that the most likely theory is a curse from the battle. I've seen land cursed and roamed by undead before, but never to such an extent. However, no undead have risen in the aftermath of the battle, nor have I seen any during my exploration...\" \"...After this rumble, I had no choice but to delve deeper to find a way out. I thought the monsters from the Doughe's story could not possibly be true, but one stood there guarding what seemed like an exit to me. That's not something a summoner, or even a dozen of them, could create. Not such a horribly deformed creature at that. It must be the result of some other magic.\" The rest is meaningless scribbles and a countdown of the days until his rations ran out."
+        "description":"Various theories, descriptions, and observations made by Eckhart regarding the poisoned land. \"It seems to me that the most likely theory is a curse from the battle. I've seen land cursed and roamed by undead before, but never to such an extent. However, no undead have risen in the aftermath of the battle, nor have I seen any during my exploration...\" \"...After this rumble, I had no choice but to delve deeper to find a way out. I thought the existence of the monsters from the Doughe's story could not possibly be true, but one stood there guarding what seemed like an exit to me. That's not something a summoner, or even a dozen of them, could create. Not such a horribly deformed creature at that. It must be the result of some other magic.\" The rest is meaningless scribbles and a countdown of the days until his rations ran out."
     },
     {
         "id":"poisonland_key",
@@ -1325,7 +1325,7 @@
         "name":"Green apple",
         "displaytype":"quest",
         "category":"other",
-        "description":"An pple, given to me by Ysolde as an ingredient for my own pastry."
+        "description":"An apple, given to me by Ysolde as an ingredient for my own pastry."
     },
     {
         "id":"poisonland_cloak",
@@ -1353,7 +1353,7 @@
         "name":"Unbaked rolls",
         "displaytype":"quest",
         "category":"other",
-        "description":"A raw pastry, filled with simple ingredients."
+        "description":"A raw pastry filled with simple ingredients."
     },
     {
         "id":"poisonland_dingus",

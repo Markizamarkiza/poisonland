@@ -2980,7 +2980,7 @@
     },
     {
         "id":"poisonland_hellmut5",
-        "message":"They feared that Feygard would punish them once the war was over, so they conceded to every demand in the hope it would bring them into Feygard's good graces. They handed over our food, even as we hungered, our labor, and our meager troops as auxiliaries. Charwood had little to spare save for iron from its mine, which was beginning to be depleted. So the Oakburns sent men from their household's employ, among them my brother. I myself then had to work as a scout for the Feygardians.",
+        "message":"They feared that Feygard would punish them once the war was over, so they conceded to every demand in the hope it would bring them into Feygard's good graces. They handed over our food - even as we hungered - our labor, and our meager troops as auxiliaries. Charwood had little to spare save for iron from its mine, which was beginning to be depleted. So the Oakburns sent men from their household's employ, among them my brother. I myself then had to work as a scout for the Feygardians.",
         "replies":[
             {
                 "text":"N",
@@ -18978,7 +18978,7 @@
     },
     {
         "id":"poisonland_dak3",
-        "message":"What brings you before the great Dark, he who grasped the chains and broke the shackles!?",
+        "message":"What brings you before the great Dark, he who grasped the chains and broke the shackles?!",
         "replies":[
             {
                 "text":"I just stumbled upon this place and decided not to slaughter you like I did those pests in Charwood.",
@@ -20860,7 +20860,7 @@
     },
     {
         "id":"poisonland_dartaxfight_narration5",
-        "message":"A fool to challenge Dartax, the clan boss appointed by Thukuzun. Bow down to his might!",
+        "message":"A fool to challenge Dartax, the clanboss appointed by Thukuzun. Bow down to his might!",
         "switchToNPC":"poisonland_goblinking_display",
         "replies":[
             {
