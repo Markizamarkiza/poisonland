@@ -2502,7 +2502,7 @@
         "message":"*Sigh* It fell in the river. We're about to head home.",
         "replies":[
             {
-                "text":"Here's 5 gold. Get a new one.",
+                "text":"Here's five gold. Get a new one.",
                 "nextPhraseID":"poisonland_bagame_ball_fell2",
                 "requires":[
                     {
@@ -2831,7 +2831,7 @@
     },
     {
         "id":"poisonland_hellmut2",
-        "message":"The eldest of us went to Nor City, but I stayed, as did my older brother Heinkel. Once I came of age, I moved to neighboring Brimhaven and began work as a forest ranger, but Heinkel stayed in Charwood, working for the Oakburn family, who were the wealthiest in Charwood.",
+        "message":"The eldest of us went to Nor City, but I stayed, as did my older brother Heinkel. Once I came of age, I moved to neighboring Brimhaven and began work as a forest ranger. Heinkel remained in Charwood and worked for the Oakburns, the wealthiest family there.",
         "replies":[
             {
                 "text":"N",
@@ -2960,7 +2960,7 @@
     },
     {
         "id":"poisonland_hellmut3",
-        "message":"Soon the Noble Wars began. Brimhaven stood with Nor City, but the Oakburns refused to follow at first. Eventually they joined, but the other wealthy families held a grudge against them for it. When the troops of Nor City arrived, I worked for them as a scout, keeping note of enemy positions in the area and reporting any movements. I came close to being gravely hurt many times, but thanks to the Shadow I came out relatively unscathed through those years.",
+        "message":"Soon the Noble Wars began. Brimhaven stood with Nor City, but the Oakburns refused to follow at first. Eventually they joined, but the other wealthy families held a grudge against them for it. When the troops of Nor City arrived, I worked for them as a scout, keeping note of enemy positions in the area and reporting any movements. I came close to being gravely hurt many times, but thanks to the Shadow I came through those years relatively unscathed.",
         "replies":[
             {
                 "text":"N",
@@ -3933,7 +3933,7 @@
     },
     {
         "id":"poisonland_lecture9",
-        "message":"The Feygard troops arrived in a friendly town. Though the locals foolishly spoke of the Shadow, the light of reason they displayed is why the town stands unharmed to this day, over the foolish Stoutforders, who dwell among ruins.",
+        "message":"The Feygard troops arrived in a friendly town. Though the locals foolishly spoke of the Shadow, the light of reason they displayed is why the town stands unharmed to this day, triumphant over the foolish Stoutforders, who dwell among ruins.",
         "replies":[
             {
                 "text":"N",
@@ -3963,7 +3963,7 @@
     },
     {
         "id":"poisonland_lecture_aurelia1",
-        "message":"The Feygard troops arrived in a friendly town. Though the locals foolishly spoke of the Shadow, the light of reason they displayed is why the town stands unharmed to this day, over the foolish Stoutforders, who dwell among ruins.",
+        "message":"The Feygard troops arrived in a friendly town. Though the locals foolishly spoke of the Shadow, the light of reason they displayed is why the town stands unharmed to this day, triumphant over the foolish Stoutforders, who dwell among ruins.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -3992,7 +3992,7 @@
     },
     {
         "id":"poisonland_lecture_aurelia3",
-        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Arensbach decided no respite would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. And, in turn, by securing the waterway infrastructure, Arensbach could have Remgard support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
+        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Arensbach decided that no rest would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. And, in turn, by securing the waterway infrastructure, Arensbach could have Remgard support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4224,7 +4224,7 @@
     },
     {
         "id":"poisonland_lecture15",
-        "message":"The account of the battle goes into detail here, but I will cut my reading short and continue the lecture to better capture the historical nuance of the situation. The leader of the Eastern Coalition in this battle was Commander Vergas, but alongside him were a number of paladins of the Shadow, along with their organization's leader. I believe this might explain much of the context surrounding the battle that the firsthand accounts in the memoirs lack.",
+        "message":"The account of the battle goes into detail here, but I will cut my reading short and continue the lecture to better capture the historical nuance of the situation. The leader of the Eastern Coalition in this battle was Commander Vergas, but alongside him were a number of paladins of the Shadow and their order's leader. I believe this might explain much of the context surrounding the battle that the firsthand accounts in the memoirs lack.",
         "replies":[
             {
                 "text":"N",
@@ -4252,7 +4252,7 @@
     },
     {
         "id":"poisonland_lecture17",
-        "message":"The two sides clashed, and the front lines quickly stabilized before the Easterners could inflict too many casualties. But their plan had not been fully realized. It is in the following words that I explain it, and I truly warn you all of the things you are about to hear.",
+        "message":"The two sides clashed, and the front lines quickly stabilized before the Easterners could inflict too many casualties. But their plan had not been fully realized. It is in the following words that I explain it, and I truly warn you of all the things you are about to hear.",
         "replies":[
             {
                 "text":"N",
@@ -4876,7 +4876,7 @@
     },
     {
         "id":"poisonland_eiden9",
-        "message":"It was late at night, and he was drinking something I brought him when he told me about the battle. He didn't simply say there were monsters, or that they had been summoned or anything like that. They appeared and attacked everyone, Nor City and Feygard alike. And unlike Frederich, he described what they looked like. It was really scary.",
+        "message":"It was late at night, and he was drinking something I had brought him when he told me about the battle. He didn't simply say there were monsters, or that they had been summoned or anything like that. They appeared and attacked everyone, Nor City and Feygard alike. And unlike Frederich, he described what they looked like. It was really scary.",
         "replies":[
             {
                 "text":"N",
@@ -5541,7 +5541,7 @@
     },
     {
         "id":"poisonland_cedric1",
-        "message":"Hey, want to play the ba game with us? Someone to take my place in goal would be sweet.",
+        "message":"Hey, want to play the Ba game with us? Someone to take my place in goal would be sweet.",
         "replies":[
             {
                 "text":"Sure, I'll give this a shot.",
@@ -6085,7 +6085,7 @@
     },
     {
         "id":"poisonland_apology_success2",
-        "message":"Eh, has it been 100 already? Just get out of here. My head hurts from your whimpering.",
+        "message":"Eh, has it been a hundred already? Just get out of here. My head hurts from your whimpering.",
         "replies":[
             {
                 "text":"The humble shall inherit Dhayavar.",
@@ -6594,7 +6594,7 @@
     },
     {
         "id":"poisonland_ysolde11",
-        "message":"But that doesn't mean our efforts have to end here! Hortensia leaves her key with Milena when she leaves the academy. So all we have to do is stea-",
+        "message":"But that doesn't mean our efforts have to end here! Hortensia leaves her key with Milena whenever she is away from the academy. So all we have to do is stea-",
         "switchToNPC":"brightportstudent2",
         "replies":[
             {
@@ -6876,7 +6876,7 @@
     },
     {
         "id":"poisonland_milena7",
-        "message":"Ah... It's my classroom too. Since one of my students is in trouble, I feel obliged to make an exception.",
+        "message":"Ah... I was a student here once myself. Since Ysolde is in trouble, I feel obliged to make an exception.",
         "replies":[
             {
                 "text":"N",
@@ -11164,7 +11164,7 @@
     },
     {
         "id":"poisonland_lecture9alt",
-        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Arensbach decided that no rest would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. In turn, by securing the waterway infrastructure, Arensbach could have Remgard support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
+        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Arensbach decided that no rest would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. And, in turn, by securing the waterway infrastructure, Arensbach could have Remgard support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
         "replies":[
             {
                 "text":"N",
@@ -11647,7 +11647,7 @@
     },
     {
         "id":"Poisonland_oven9",
-        "message":"We students prepare the kindling ourselves, so if you ever want to use the oven, you'll need to gather sticks from the forest and find some hay. If you can't gather it yourself, you can buy some from a farmer.",
+        "message":"We students prepare the kindling ourselves, so if you ever want to use the oven, you'll need to gather sticks from the forest and find some hay. If you can't gather them yourself, you can buy some from a farmer.",
         "replies":[
             {
                 "text":"I'm not sure how that'll be helpful, but OK.",
@@ -11712,7 +11712,7 @@
     },
     {
         "id":"poisonland_ysolde_tutorial4",
-        "message":"You did well, $playername. The oven is ready. Just a bit and... Done! The tarts are baking in the oven. It's time to work on your own pastry, $playername. Go to the table with the cutting board. I'll teach you how to make the dough.",
+        "message":"You did well, $playername. The oven is ready. Just a bit and... Done! The tarts are baking in the oven. It's time to work on your own pastry. Go to the table with the cutting board. I'll teach you how to make the dough.",
         "switchToNPC":"brightportstudent2",
         "replies":[
             {
@@ -15152,7 +15152,7 @@
         "switchToNPC":"brightportstudent2",
         "replies":[
             {
-                "text":"Indeed. They taste sweet.",
+                "text":"Indeed. Not sour at all!",
                 "nextPhraseID":"poisonland_ysolde_tutorial12"
             }
         ],
@@ -17125,7 +17125,7 @@
     },
     {
         "id":"poisonland_beltran12",
-        "message":"Indeed. And with their help, I'll recover until I can walk again. The moment I can, I'll go to the cabin to help the others move forward."
+        "message":"Indeed. And with their help, I'll rest here until I can walk again. The moment I can, I'll go to the cabin to help the others move forward."
     },
     {
         "id":"poisonland_beltran13",
@@ -18672,10 +18672,10 @@
     },
     {
         "id":"poisonland_goblin3",
-        "message":"Nice visitor. You're pretty clean, unlike those big Markart stinkers.",
+        "message":"Nice visitor. You're pretty clean, unlike those big markart stinkers.",
         "replies":[
             {
-                "text":"What's a Markart?",
+                "text":"What's a markart?",
                 "nextPhraseID":"poisonland_goblin5"
             }
         ]
@@ -18823,7 +18823,7 @@
     },
     {
         "id":"poisonland_goblin5",
-        "message":"You know, a Margarth... Pff- a Markharth... AAA, a Mazarth!"
+        "message":"You know, a margarth... Pff- a markharth... AAA, a mazarth!"
     },
     {
         "id":"poisonland_oublig2",
@@ -19307,7 +19307,7 @@
     },
     {
         "id":"poisonland_dak21",
-        "message":"The goblin shamans use their powers to strengthen him. If you are to face Dartax, you have to take out the shamans, or else the fight will be unwinnable.",
+        "message":"The goblin shamans use their powers to strengthen Dartax. If you are to face him, you have to take out the shamans, or else the fight will be unwinnable.",
         "replies":[
             {
                 "text":"What if I faced Dartax after the shamans had strengthened him?",
@@ -22736,7 +22736,7 @@
     },
     {
         "id":"poisonland_frederich17",
-        "message":"That was horrifying, $playername! What is it that you gave Evelina to drink?!",
+        "message":"That was horrifying, $playername! What was it that you gave Evelina to drink?!",
         "replies":[
             {
                 "text":"[Oh, shoot! The cook at the Foaming Flask must have given me anklebiter stew by accident!]",

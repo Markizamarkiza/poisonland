@@ -866,7 +866,7 @@
                 ]
             },
             {
-                "text":"I got permission from the Doughe, show me the best you have.",
+                "text":"I got permission from the Doughe. Show me the best you have.",
                 "nextPhraseID":"poisonland_freyja",
                 "requires":[
                     {
@@ -979,7 +979,7 @@
     },
     {
         "id":"brightport_oswald24",
-        "message":"Serves you right, $playername, don't misbehave.",
+        "message":"Serves you right, $playername. Don't misbehave.",
         "replies":[
             {
                 "text":"What if I just say sorry, please?",

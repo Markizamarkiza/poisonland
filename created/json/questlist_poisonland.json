@@ -14,7 +14,7 @@
             },
             {
                 "progress":3,
-                "logText":"At the end of the lecture, all of the students dispersed. I should find that student if I want to find out what they had to say."
+                "logText":"At the end of the lecture, all of the students dispersed. I should track down that student if I want to know what they had to say."
             },
             {
                 "progress":5,
@@ -38,7 +38,7 @@
             },
             {
                 "progress":25,
-                "logText":"Eiden believes that was not the full story either, and he says he felt his uncle was hiding something from him when he was inquiring for an essay. According to Eiden, his uncle lives north of Brightport."
+                "logText":"Eiden felt that even this was not the full story. When he asked his uncle about it for an essay, his uncle seemed to be hiding something from him. According to Eiden, his uncle lives north of Brightport."
             },
             {
                 "progress":30,
@@ -82,7 +82,7 @@
             },
             {
                 "progress":70,
-                "logText":"He told me monster-repelling reagents had been applied at the entrances. Luckily, I arrived before his supply ran out. "
+                "logText":"He told me monster-repelling reagents had been applied at the entrance. Luckily, I arrived before his supply ran out. "
             },
             {
                 "progress":75,
@@ -94,7 +94,7 @@
             },
             {
                 "progress":85,
-                "logText":"Eckhart said there are stairs in the eastern cave leading out somewhere, but a monster stands before them, so massive it has to hunch down to fit inside the cave. If I can make it outside through them, we can find an alternative way to leave."
+                "logText":"Eckhart said there are stairs in the eastern cave leading out somewhere, but a monster stands before them, so massive it has to hunch down to fit inside the cave. If I can get outside that way, we might find another route out."
             },
             {
                 "progress":90,
@@ -110,7 +110,7 @@
             },
             {
                 "progress":97,
-                "logText":"After the right amount of offerings, the fire spirit in the form of a person spoke to me. It said they were bound here by a contract they accepted long ago, but the offering I had made paid off what remained of their contract."
+                "logText":"After the right amount of offerings, the fire spirit in the form of a person spoke to me. It said they were bound here by a contract they accepted long ago, and that my offerings had paid off what remained of their contract."
             },
             {
                 "progress":100,
