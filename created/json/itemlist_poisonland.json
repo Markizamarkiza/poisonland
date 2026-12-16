@@ -1076,7 +1076,7 @@
     {
         "id":"poisonland_rawtart1",
         "iconID":"items_johny_baking:13",
-        "name":"Unbaked tart",
+        "name":"Unbaked tarts",
         "category":"food",
         "description":"A raw pastry filled with simple ingredients.",
         "useEffect":{
@@ -1099,7 +1099,7 @@
     {
         "id":"Poisonland_rawtart2",
         "iconID":"items_johny_baking:16",
-        "name":"Unbaked tart",
+        "name":"Unbaked tarts",
         "category":"food",
         "description":"A raw pastry filled with quality ingredients.",
         "useEffect":{
@@ -1122,7 +1122,7 @@
     {
         "id":"poisonland_rawtart3",
         "iconID":"items_johny_baking:19",
-        "name":"Unbaked tart",
+        "name":"Unbaked tarts",
         "displaytype":"ordinary",
         "category":"food",
         "description":"A raw pastry filled with the finest ingredients.",
