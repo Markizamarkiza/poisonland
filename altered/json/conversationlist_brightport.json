@@ -2185,5 +2185,17 @@
                 "nextPhraseID":"X"
             }
         ]
+    },
+    {
+        "id":"brightport_othinus_1",
+        "message":"I'm in the middle of an important ritual. If you require something, please consult with my steward, Stiyll.",
+        "switchToNPC":"brightportpriest",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"brightport_nondisplay",
+                "value":5
+            }
+        ]
     }
 ]

@@ -237,5 +237,18 @@
         "iconID":"monsters_ld1:134",
         "spawnGroup":"",
         "phraseID":"brightport_student_2"
+    },
+    {
+        "id":"brightportpriest",
+        "name":"Odinius",
+        "iconID":"monsters_ld1:2",
+        "phraseID":"brightport_othinus_1"
+    },
+    {
+        "id":"brightportpriest1",
+        "name":"Stiyll",
+        "iconID":"monsters_men:4",
+        "phraseID":"brightport_priest_1",
+        "droplistID":"brightport_stiyl"
     }
 ]
