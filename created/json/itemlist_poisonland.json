@@ -235,7 +235,7 @@
             "conditionsSource":[
                 {
                     "condition":"food",
-                    "magnitude":10,
+                    "magnitude":8,
                     "duration":8,
                     "chance":"100"
                 },
@@ -306,7 +306,7 @@
             "conditionsSource":[
                 {
                     "condition":"food",
-                    "magnitude":10,
+                    "magnitude":8,
                     "duration":10,
                     "chance":"100"
                 },
