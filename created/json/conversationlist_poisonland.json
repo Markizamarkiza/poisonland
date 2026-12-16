@@ -10963,6 +10963,11 @@
                 "rewardType":"questProgress",
                 "rewardID":"poisonland_baking",
                 "value":94
+            },
+            {
+                "rewardType":"alignmentChange",
+                "rewardID":"poisonland_timescooked",
+                "value":1
             }
         ]
     },
@@ -10982,7 +10987,7 @@
         "rewards":[
             {
                 "rewardType":"giveItem",
-                "rewardID":"poisonland_chocolate6",
+                "rewardID":"poisonland_midbake9",
                 "value":1
             },
             {
@@ -14478,6 +14483,57 @@
                 "rewardType":"questProgress",
                 "rewardID":"poisonland_baking",
                 "value":46
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"poisonland_rawroll3",
+                "value":1,
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_baking",
+                        "value":3
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_baking",
+                        "value":4
+                    }
+                ]
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"poisonland_rawtart3",
+                "value":1,
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_baking",
+                        "value":3
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_baking",
+                        "value":5
+                    }
+                ]
+            },
+            {
+                "rewardType":"giveItem",
+                "rewardID":"poisonland_rawpie3",
+                "value":1,
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_baking",
+                        "value":3
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_baking",
+                        "value":6
+                    }
+                ]
             }
         ]
     },
