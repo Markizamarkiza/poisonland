@@ -3992,7 +3992,7 @@
     },
     {
         "id":"poisonland_lecture_aurelia3",
-        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Argenbach decided that no rest would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. And, in turn, by securing the waterway infrastructure, Argenbach could have Remgard support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
+        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Arzenbach decided that no rest would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. And, in turn, by securing the waterway infrastructure, Arzenbach could have Remgard support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4088,7 +4088,7 @@
     },
     {
         "id":"poisonland_lecture11",
-        "message":"General Argenbach dispatched a force west to catch the meager garrison of Loneford in a pincer attack, while he marched east with his legion, accompanied by Brimhaven auxiliaries. The advance proved effortless up until the waterway. Where they had expected the need for utmost caution, they found the bridges to have been left unguarded. Scouts reported no unusual movement to the north or south, and even as the legion crossed and left the river behind them, no attack came.",
+        "message":"General Arzenbach dispatched a force west to catch the meager garrison of Loneford in a pincer attack, while he marched east with his legion, accompanied by Brimhaven auxiliaries. The advance proved effortless up until the waterway. Where they had expected the need for utmost caution, they found the bridges to have been left unguarded. Scouts reported no unusual movement to the north or south, and even as the legion crossed and left the river behind them, no attack came.",
         "replies":[
             {
                 "text":"N",
@@ -4156,7 +4156,7 @@
     },
     {
         "id":"poisonland_lecture13",
-        "message":"Though Brightport lies some distance from the river, no missive such as the one from Brimhaven arrived. And, as history proved, they were content in their fate. I quote from the memoirs of General Argenbach: \"It is my memory of that day, and the devils of the south, that I recall...\"",
+        "message":"Though Brightport lies some distance from the river, no missive such as the one from Brimhaven arrived. And, as history proved, they were content in their fate. I quote from the memoirs of General Arzenbach: \"It is my memory of that day, and the devils of the south, that I recall...\"",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4241,7 +4241,7 @@
     },
     {
         "id":"poisonland_lecture16",
-        "message":"The Feygard legion stopped somewhere south of the bridge. General Argenbach would not have risked crossing the bridge to Brightport nor marching through the dense forest. Instead he intended to circle the ravine and take Brightport from the south, which, lacking natural fortifications, was harder to defend than Brimhaven. His plans were cut short, however, by the Eastern Coalition. They had maneuvered in such a way that the Feygardian heavy infantry faced south while the attack came from the north. In summary, a diversion, and an ambush from the forest, though the legions of Feygard were not so weak as to fall to such tricks.",
+        "message":"The Feygard legion stopped somewhere south of the bridge. General Arzenbach would not have risked crossing the bridge to Brightport nor marching through the dense forest. Instead he intended to circle the ravine and take Brightport from the south, which, lacking natural fortifications, was harder to defend than Brimhaven. His plans were cut short, however, by the Eastern Coalition. They had maneuvered in such a way that the Feygardian heavy infantry faced south while the attack came from the north. In summary, a diversion, and an ambush from the forest, though the legions of Feygard were not so weak as to fall to such tricks.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -11169,7 +11169,7 @@
     },
     {
         "id":"poisonland_lecture9alt",
-        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Argenbach decided that no rest would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. And, in turn, by securing the waterway infrastructure, Argenbach could have Remgard support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
+        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Arzenbach decided that no rest would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. And, in turn, by securing the waterway infrastructure, Arzenbach could have Remgard support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
         "replies":[
             {
                 "text":"N",
