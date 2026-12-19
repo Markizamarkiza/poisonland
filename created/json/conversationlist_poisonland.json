@@ -2980,7 +2980,7 @@
     },
     {
         "id":"poisonland_hellmut5",
-        "message":"They feared that Feygard would punish them once the war was over, so they conceded to every demand in the hope it would bring them into Feygard's good graces. They handed over our food - even as we hungered - our labor, and our meager troops as auxiliaries. Charwood had little to spare save for iron from its mine, which was beginning to be depleted. So the Oakburns sent men from their household's employ, among them my brother. I myself then had to work as a scout for the Feygardians.",
+        "message":"They feared that Feygard would punish them once the war was over, so they conceded to every demand in the hope it would bring them into Feygard's good graces. They handed over our food - even as we hungered - our labor, and the few troops we had to serve as auxiliaries. Charwood had little to spare save for iron from its mine, which was beginning to be depleted. So the Oakburns sent men in their family's employ, among them my brother. I myself then had to work as a scout for the Feygardians.",
         "replies":[
             {
                 "text":"N",
@@ -3067,7 +3067,7 @@
     },
     {
         "id":"poisonland_hellmut12",
-        "message":"Hellmut puts the bottle of Charwood sap back on the table. Before you notice, he has drunk the whole bottle.",
+        "message":"Hellmut puts the bottle of Charwood sap back on the table. Only now do you notice that he has drunk it all.",
         "switchToNPC":"none",
         "replies":[
             {
