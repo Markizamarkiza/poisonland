@@ -241,7 +241,7 @@
     },
     {
         "id":"poisonland_erhart4",
-        "message":"You and Erhart look at each other dumbfounded. A moment later, you begin to hear a loud rumble from the direction through which you entered the cave, along with vibrations throughout the entire cave.",
+        "message":"You and Erhart look at each other, dumbfounded. A moment later, you begin to hear a loud rumble from the direction through which you entered the cave, along with vibrations throughout the entire cave.",
         "switchToNPC":"none",
         "replies":[
             {
