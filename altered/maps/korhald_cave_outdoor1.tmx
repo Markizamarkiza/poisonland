@@ -323,13 +323,13 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn" visible="0">
+ <objectgroup name="Spawn">
   <object name="poisonland_tree2_2" type="spawn" x="544" y="96" width="160" height="32">
    <properties>
     <property name="spawngroup" value="poisonland_tree2"/>
    </properties>
   </object>
-  <object name="poisonland_tree2" type="spawn" x="288" y="32" width="224" height="96">
+  <object name="poisonland_tree2" type="spawn" x="288" y="64" width="256" height="96">
    <properties>
     <property name="quantity" value="2"/>
     <property name="spawngroup" value="poisonland_tree2"/>

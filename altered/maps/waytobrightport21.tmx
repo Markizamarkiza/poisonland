@@ -274,7 +274,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn" visible="0">
+ <objectgroup name="Spawn">
   <properties>
    <property name="active" value="false"/>
   </properties>
@@ -299,7 +299,7 @@
     <property name="spawngroup" value="brightport_sickfawn"/>
    </properties>
   </object>
-  <object name="squirmer" type="spawn" x="736" y="32" width="256" height="128">
+  <object name="squirmer" type="spawn" x="736" y="32" width="192" height="128">
    <properties>
     <property name="spawngroup" value="brightport_squirrel"/>
    </properties>
