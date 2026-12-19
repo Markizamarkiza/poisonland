@@ -61,7 +61,7 @@
         "message":"You should go see him and ask if he's finished it. He can probably help you.",
         "replies":[
             {
-                "text":"Thanks, I'll go see him.",
+                "text":"Thanks. I'll go see him.",
                 "nextPhraseID":"X"
             }
         ],

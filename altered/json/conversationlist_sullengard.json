@@ -74,7 +74,7 @@
                 ]
             },
             {
-                "text":"I have found Stanwick and spoken to him about Andor. He speculates that he's gone to Nor City, and he's given me his father's insignia ring to help navigate the city.",
+                "text":"I have found Stanwick and spoken to him about Andor. He speculates that he's gone to Nor City, and he's given me his father's signet ring to help navigate the city.",
                 "nextPhraseID":"poisonland_valentina_stanwick",
                 "requires":[
                     {
@@ -159,7 +159,7 @@
                 ]
             },
             {
-                "text":"I have found Stanwick and spoken to him about Andor. He speculates that he's gone to Nor City, and he's given me this insignia of his father's to help me navigate the city.",
+                "text":"I have found Stanwick and spoken to him about Andor. He speculates that he's gone to Nor City, and he's given me this signet ring of his father's to help me navigate the city.",
                 "nextPhraseID":"poisonland_valentina_stanwick",
                 "requires":[
                     {
