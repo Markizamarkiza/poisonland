@@ -480,7 +480,7 @@
                 "nextPhraseID":"brightport_mayor5"
             },
             {
-                "text":"I found Eckhart. He told me to bring his notebook to you.",
+                "text":"I found Erhart. He told me to bring his notebook to you.",
                 "nextPhraseID":"poisonland_rubiano6",
                 "requires":[
                     {
@@ -490,7 +490,7 @@
                     },
                     {
                         "requireType":"inventoryRemove",
-                        "requireID":"poisonland_eckhartjournal",
+                        "requireID":"poisonland_erhartjournal",
                         "value":1
                     }
                 ]

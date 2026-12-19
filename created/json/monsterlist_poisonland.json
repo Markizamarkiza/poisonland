@@ -53,9 +53,9 @@
     },
     {
         "id":"poisonland_scientist",
-        "name":"Eckhart",
+        "name":"Erhart",
         "iconID":"monsters_johny:19",
-        "phraseID":"poisonland_eckhart"
+        "phraseID":"poisonland_erhart"
     },
     {
         "id":"poisonland_crackedgargoyle",

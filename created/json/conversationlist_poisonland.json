@@ -140,11 +140,11 @@
         ]
     },
     {
-        "id":"poisonland_eckhart",
+        "id":"poisonland_erhart",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_eckhart8alt",
+                "nextPhraseID":"poisonland_erhart8alt",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -155,7 +155,7 @@
             },
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_eckhart5",
+                "nextPhraseID":"poisonland_erhart5",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -166,7 +166,7 @@
             },
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_eckhart2",
+                "nextPhraseID":"poisonland_erhart2",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -183,7 +183,7 @@
             },
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_eckhart1",
+                "nextPhraseID":"poisonland_erhart1",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -196,12 +196,12 @@
         ]
     },
     {
-        "id":"poisonland_eckhart1",
+        "id":"poisonland_erhart1",
         "message":"Ah! You gave me a fright. I thought I was hallucinating. I didn't think I'd see another soul again.",
         "replies":[
             {
-                "text":"Eckhart, right? The Doughe was worried you had already perished and sent me to look for you. My name is $playername.",
-                "nextPhraseID":"poisonland_eckhart2"
+                "text":"Erhart, right? The Doughe was worried you had already perished and sent me to look for you. My name is $playername.",
+                "nextPhraseID":"poisonland_erhart2"
             }
         ],
         "rewards":[
@@ -213,12 +213,12 @@
         ]
     },
     {
-        "id":"poisonland_eckhart2",
+        "id":"poisonland_erhart2",
         "message":"I took refuge in this cave and applied a special reagent at the entrance to keep the monsters away. I've used it all up, and I was about to run out of supplies too. I'm glad the Doughe sent you!",
         "replies":[
             {
                 "text":"How come you didn't just leave instead of staying stuck here for so long?",
-                "nextPhraseID":"poisonland_eckhart3"
+                "nextPhraseID":"poisonland_erhart3"
             }
         ],
         "rewards":[
@@ -230,23 +230,23 @@
         ]
     },
     {
-        "id":"poisonland_eckhart3",
+        "id":"poisonland_erhart3",
         "message":"I was about to ask you, $playername, how come you managed to enter this accursed cave in the first place...",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_eckhart4"
+                "nextPhraseID":"poisonland_erhart4"
             }
         ]
     },
     {
-        "id":"poisonland_eckhart4",
-        "message":"You and Eckhart look at each other dumbfounded. A moment later, you begin to hear a loud rumble from the direction through which you entered the cave, along with vibrations throughout the entire cave.",
+        "id":"poisonland_erhart4",
+        "message":"You and Erhart look at each other dumbfounded. A moment later, you begin to hear a loud rumble from the direction through which you entered the cave, along with vibrations throughout the entire cave.",
         "switchToNPC":"none",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_eckhart5"
+                "nextPhraseID":"poisonland_erhart5"
             }
         ],
         "rewards":[
@@ -258,13 +258,13 @@
         ]
     },
     {
-        "id":"poisonland_eckhart5",
+        "id":"poisonland_erhart5",
         "message":"This is what I was referring to. The same thing happened to me. When I tried leaving, the passage to the exit was blocked by a spill of lava I thought was impassable.",
         "switchToNPC":"poisonland_scientist",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_eckhart6"
+                "nextPhraseID":"poisonland_erhart6"
             }
         ],
         "rewards":[
@@ -276,17 +276,17 @@
         ]
     },
     {
-        "id":"poisonland_eckhart6",
+        "id":"poisonland_erhart6",
         "message":"I assumed you had just found a different way, but it seems like we're both stuck here now.",
         "replies":[
             {
                 "text":"And what next?",
-                "nextPhraseID":"poisonland_eckhart7"
+                "nextPhraseID":"poisonland_erhart7"
             }
         ]
     },
     {
-        "id":"poisonland_eckhart7",
+        "id":"poisonland_erhart7",
         "message":"I don't know. Go and check what happened. Maybe I'm wrong, and this time it's different.",
         "rewards":[
             {
@@ -433,7 +433,7 @@
         "switchToNPC":"none",
         "replies":[
             {
-                "text":"It seems that Eckhart's worries came true.",
+                "text":"It seems that Erhart's worries came true.",
                 "nextPhraseID":"X"
             }
         ],
@@ -446,16 +446,16 @@
         ]
     },
     {
-        "id":"poisonland_speaktoeckhart",
-        "message":"I came here to find Eckhart. I can't just ignore him and explore."
+        "id":"poisonland_speaktoerhart",
+        "message":"I came here to find Erhart. I can't just ignore him and explore."
     },
     {
-        "id":"poisonland_eckhart8",
+        "id":"poisonland_erhart8",
         "message":"Have you checked if the rumble locked us in, or is the passage still open?",
         "replies":[
             {
                 "text":"No luck, the path is blocked by lava.",
-                "nextPhraseID":"poisonland_eckhart9",
+                "nextPhraseID":"poisonland_erhart9",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -491,7 +491,7 @@
         ]
     },
     {
-        "id":"poisonland_eckhart9",
+        "id":"poisonland_erhart9",
         "message":"I had hoped we wouldn't have to resort to messing with the thing in the eastern cavern...",
         "replies":[
             {
@@ -508,7 +508,7 @@
             },
             {
                 "text":"Actually, I killed it.",
-                "nextPhraseID":"poisonland_eckhart11",
+                "nextPhraseID":"poisonland_erhart11",
                 "requires":[
                     {
                         "requireType":"killedMonster",
@@ -537,12 +537,12 @@
         ]
     },
     {
-        "id":"poisonland_eckhart11",
+        "id":"poisonland_erhart11",
         "message":"You did...? I'm impressed. Where do those stairs lead?",
         "replies":[
             {
                 "text":"I found some fire creatures, spirits or whatever. Judging by how sudden and unnatural the rumble was, it's quite obviously their doing.",
-                "nextPhraseID":"poisonland_eckhart15",
+                "nextPhraseID":"poisonland_erhart15",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -559,7 +559,7 @@
             },
             {
                 "text":"They lead up into a cave and outside. But it's up on the mountain, and I didn't see a way down.",
-                "nextPhraseID":"poisonland_eckhart14",
+                "nextPhraseID":"poisonland_erhart14",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -599,11 +599,11 @@
         ]
     },
     {
-        "id":"poisonland_eckhart8alt",
+        "id":"poisonland_erhart8alt",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_eckhart20",
+                "nextPhraseID":"poisonland_erhart20",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -614,7 +614,7 @@
             },
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_eckhart16",
+                "nextPhraseID":"poisonland_erhart16",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -625,7 +625,7 @@
             },
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_eckhart13",
+                "nextPhraseID":"poisonland_erhart13",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -636,7 +636,7 @@
             },
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_eckhart8",
+                "nextPhraseID":"poisonland_erhart8",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -649,12 +649,12 @@
         ]
     },
     {
-        "id":"poisonland_eckhart13",
+        "id":"poisonland_erhart13",
         "message":"Have you had any success finding us an exit?",
         "replies":[
             {
                 "text":"I found some fire creatures, spirits or whatever. They were controlling the lava spill, and after I dealt with them, they stopped feeding the lava.",
-                "nextPhraseID":"poisonland_eckhart20",
+                "nextPhraseID":"poisonland_erhart20",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -665,7 +665,7 @@
             },
             {
                 "text":"I found some fire creatures, spirits or whatever. Judging by how sudden and unnatural the rumble was, it's quite obviously their doing.",
-                "nextPhraseID":"poisonland_eckhart15",
+                "nextPhraseID":"poisonland_erhart15",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -682,7 +682,7 @@
             },
             {
                 "text":"I explored the mountain, but I couldn't find a way down.",
-                "nextPhraseID":"poisonland_eckhart14",
+                "nextPhraseID":"poisonland_erhart14",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -699,7 +699,7 @@
             },
             {
                 "text":"I slew the hunched monster.",
-                "nextPhraseID":"poisonland_eckhart11",
+                "nextPhraseID":"poisonland_erhart11",
                 "requires":[
                     {
                         "requireType":"killedMonster",
@@ -721,7 +721,7 @@
         ]
     },
     {
-        "id":"poisonland_eckhart14",
+        "id":"poisonland_erhart14",
         "message":"You have to find something, $playername. After all, neither of us can climb down a sheer mountain.",
         "replies":[
             {
@@ -731,12 +731,12 @@
         ]
     },
     {
-        "id":"poisonland_eckhart15",
+        "id":"poisonland_erhart15",
         "message":"And if you're telling me this, then you couldn't find a way to deal with them... Couldn't you simply destroy them the same way you killed the monster?",
         "replies":[
             {
                 "text":"I tried to, but they would just reappear and mock me in our tongue, saying things like \"gems\" and \"pay.\" I know I'm as precious as a gem, but they're the ones who need to pay...",
-                "nextPhraseID":"poisonland_eckhart17",
+                "nextPhraseID":"poisonland_erhart17",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -779,12 +779,12 @@
         ]
     },
     {
-        "id":"poisonland_eckhart16",
+        "id":"poisonland_erhart16",
         "message":"Did you manage to deal with the fire spirits?",
         "replies":[
             {
                 "text":"I tried to, but they would just reappear and mock me in our tongue, saying things like \"gems\" and \"pay.\" I know I'm as precious as a gem, but they're the ones who need to pay...",
-                "nextPhraseID":"poisonland_eckhart17",
+                "nextPhraseID":"poisonland_erhart17",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -801,7 +801,7 @@
             },
             {
                 "text":"You said I need gems, but I might not have any suitable ones.",
-                "nextPhraseID":"poisonland_eckhart12",
+                "nextPhraseID":"poisonland_erhart12",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -842,7 +842,7 @@
             },
             {
                 "text":"After I offered enough gems, one of the human-shaped fire spirits spoke to me. They found the offerings fitting and said their arrangement here was over, and they would stop the lava.",
-                "nextPhraseID":"poisonland_eckhart20",
+                "nextPhraseID":"poisonland_erhart20",
                 "requires":[
                     {
                         "requireType":"questProgress",
@@ -871,27 +871,27 @@
         ]
     },
     {
-        "id":"poisonland_eckhart17",
+        "id":"poisonland_erhart17",
         "message":"More like a glass gem, you mean. Still, I don't blame you, $playername. I think I understand what they meant.",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_eckhart18"
+                "nextPhraseID":"poisonland_erhart18"
             }
         ]
     },
     {
-        "id":"poisonland_eckhart18",
+        "id":"poisonland_erhart18",
         "message":"Spirits and the like, especially those who follow orders, require adequate payment. I don't know how long they've been here, but our only chance is to give them enough of what they're asking for to outdo the original payment, or what remains of it, considering they must have been here for ages.",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_eckhart19"
+                "nextPhraseID":"poisonland_erhart19"
             }
         ]
     },
     {
-        "id":"poisonland_eckhart19",
+        "id":"poisonland_erhart19",
         "message":"Glass gems and rubies are near worthless; you would need too many of them for the spirits to consider them of any value. Polished sapphires are only slightly better. Sharp amethyst and sparkling jade would make suitable offerings. The most perfect of all would be an Oegyth crystal, but those are the stuff of legend. Perhaps it was with one of those that the spirits had been bound for hundreds of years.",
         "replies":[
             {
@@ -913,12 +913,12 @@
         ]
     },
     {
-        "id":"poisonland_eckhart20",
+        "id":"poisonland_erhart20",
         "message":"We're free to go then. Good job, $playername.",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_eckhart21"
+                "nextPhraseID":"poisonland_erhart21"
             }
         ],
         "rewards":[
@@ -930,22 +930,22 @@
         ]
     },
     {
-        "id":"poisonland_eckhart21",
+        "id":"poisonland_erhart21",
         "message":"I'd been stuck here for days, thinking my end was near. When I saw you, it felt like you were a savior sent to me by Elythara herself! I know in my heart that I have a purpose to fulfill, which is why no one but me volunteered for this job. Now with a clear path forward, I'm convinced of it.",
         "replies":[
             {
                 "text":"You can't possibly mean to continue. The Doughe sent me to bring you back!",
-                "nextPhraseID":"poisonland_eckhart22"
+                "nextPhraseID":"poisonland_erhart22"
             }
         ]
     },
     {
-        "id":"poisonland_eckhart22",
+        "id":"poisonland_erhart22",
         "message":"I can't stop and leave, $playername. With the spirits gone, the way in should be open too. If I flee, we won't be able to discover the cause of the corruption, and the spread of the disease won't stop. This whole ordeal would've been for naught. Please take my notes and deliver them to the Doughe. We both have our own missions to fulfill, after all.",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_eckhart23"
+                "nextPhraseID":"poisonland_erhart23"
             }
         ],
         "rewards":[
@@ -961,14 +961,14 @@
             },
             {
                 "rewardType":"giveItem",
-                "rewardID":"poisonland_eckhartjournal",
+                "rewardID":"poisonland_erhartjournal",
                 "value":1
             }
         ]
     },
     {
-        "id":"poisonland_eckhart23",
-        "message":"Eckhart adjusts his gear to fit snugly, then turns to you and puts his hand on your shoulder. He gives you a pat, then walks off to the other side of the cave until he passes the corner. His already quiet footsteps fade away into silence.",
+        "id":"poisonland_erhart23",
+        "message":"Erhart adjusts his gear to fit snugly, then turns to you and puts his hand on your shoulder. He gives you a pat, then walks off to the other side of the cave until he passes the corner. His already quiet footsteps fade away into silence.",
         "switchToNPC":"none"
     },
     {
@@ -3992,7 +3992,7 @@
     },
     {
         "id":"poisonland_lecture_aurelia3",
-        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Arensbach decided that no rest would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. And, in turn, by securing the waterway infrastructure, Arensbach could have Remgard support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
+        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Argenbach decided that no rest would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. And, in turn, by securing the waterway infrastructure, Argenbach could have Remgard support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4088,7 +4088,7 @@
     },
     {
         "id":"poisonland_lecture11",
-        "message":"General Arensbach dispatched a force west to catch the meager garrison of Loneford in a pincer attack, while he marched east with his legion, accompanied by Brimhaven auxiliaries. The advance proved effortless up until the waterway. Where they had expected the need for utmost caution, they found the bridges to have been left unguarded. Scouts reported no unusual movement to the north or south, and even as the legion crossed and left the river behind them, no attack came.",
+        "message":"General Argenbach dispatched a force west to catch the meager garrison of Loneford in a pincer attack, while he marched east with his legion, accompanied by Brimhaven auxiliaries. The advance proved effortless up until the waterway. Where they had expected the need for utmost caution, they found the bridges to have been left unguarded. Scouts reported no unusual movement to the north or south, and even as the legion crossed and left the river behind them, no attack came.",
         "replies":[
             {
                 "text":"N",
@@ -4156,7 +4156,7 @@
     },
     {
         "id":"poisonland_lecture13",
-        "message":"Though Brightport lies some distance from the river, no missive such as the one from Brimhaven arrived. And, as history proved, they were content in their fate. I quote from the memoirs of General Arensbach: \"It is my memory of that day, and the devils of the south, that I recall...\"",
+        "message":"Though Brightport lies some distance from the river, no missive such as the one from Brimhaven arrived. And, as history proved, they were content in their fate. I quote from the memoirs of General Argenbach: \"It is my memory of that day, and the devils of the south, that I recall...\"",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4241,7 +4241,7 @@
     },
     {
         "id":"poisonland_lecture16",
-        "message":"The Feygard legion stopped somewhere south of the bridge. General Arensbach would not have risked crossing the bridge to Brightport nor marching through the dense forest. Instead he intended to circle the ravine and take Brightport from the south, which, lacking natural fortifications, was harder to defend than Brimhaven. His plans were cut short, however, by the Eastern Coalition. They had maneuvered in such a way that the Feygardian heavy infantry faced south while the attack came from the north. In summary, a diversion, and an ambush from the forest, though the legions of Feygard were not so weak as to fall to such tricks.",
+        "message":"The Feygard legion stopped somewhere south of the bridge. General Argenbach would not have risked crossing the bridge to Brightport nor marching through the dense forest. Instead he intended to circle the ravine and take Brightport from the south, which, lacking natural fortifications, was harder to defend than Brimhaven. His plans were cut short, however, by the Eastern Coalition. They had maneuvered in such a way that the Feygardian heavy infantry faced south while the attack came from the north. In summary, a diversion, and an ambush from the forest, though the legions of Feygard were not so weak as to fall to such tricks.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -5179,7 +5179,7 @@
         "message":"Why didn't he bring it to me himself? The two of you returned, didn't you?",
         "replies":[
             {
-                "text":"Eckhart stayed behind in the ruins where I found him stuck. No matter what I said, he wanted to continue the mission.",
+                "text":"Erhart stayed behind in the ruins where I found him stuck. No matter what I said, he wanted to continue the mission.",
                 "nextPhraseID":"poisonland_rubiano7"
             }
         ],
@@ -6658,7 +6658,7 @@
         "message":"Go speak with Jalmor here in Brightport. He's close to Milena. If anyone knows what might convince her, it's probably him.",
         "replies":[
             {
-                "text":"Alright, it'll be a quick trip.",
+                "text":"It'll be a quick trip.",
                 "nextPhraseID":"X"
             }
         ],
@@ -11169,7 +11169,7 @@
     },
     {
         "id":"poisonland_lecture9alt",
-        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Arensbach decided that no rest would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. And, in turn, by securing the waterway infrastructure, Arensbach could have Remgard support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
+        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Argenbach decided that no rest would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. And, in turn, by securing the waterway infrastructure, Argenbach could have Remgard support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
         "replies":[
             {
                 "text":"N",
@@ -16005,7 +16005,7 @@
         ]
     },
     {
-        "id":"poisonland_eckhart12",
+        "id":"poisonland_erhart12",
         "message":"Then we're in trouble indeed. I have a few, but if those aren't enough, you'll have to break apart some stone gargoyles and take the gems inside them.",
         "rewards":[
             {
@@ -22484,7 +22484,7 @@
         "switchToNPC":"foaming_flask_cook",
         "replies":[
             {
-                "text":"I mean, it's alright. Looking forward to the egg soup.",
+                "text":"I mean, it's okay. Looking forward to the egg soup.",
                 "nextPhraseID":"X"
             }
         ],
@@ -22516,7 +22516,7 @@
         "switchToNPC":"foaming_flask_cook",
         "replies":[
             {
-                "text":"I mean, it's alright. Looking forward to the egg soup.",
+                "text":"I mean, it's okay. Looking forward to the egg soup.",
                 "nextPhraseID":"X"
             }
         ],
@@ -23368,7 +23368,7 @@
     },
     {
         "id":"poisonland_rubiano5alt",
-        "message":"I requested that a veteran party of adventurers be sent over, especially one with an experienced alchemist, and after some time I received a positive response. But only a novice named Eckhart was sent.",
+        "message":"I requested that a veteran party of adventurers be sent over, especially one with an experienced alchemist, and after some time I received a positive response. But only a novice named Erhart was sent.",
         "replies":[
             {
                 "text":"N",
@@ -23378,7 +23378,7 @@
     },
     {
         "id":"poisonland_rubiano6alt",
-        "message":"I'm not telling you to risk your life for this town, but if you willingly came to me, I'll simply say this: find Eckhart and return. Both of you, hopefully.",
+        "message":"I'm not telling you to risk your life for this town, but if you willingly came to me, I'll simply say this: find Erhart and return. Both of you, hopefully.",
         "rewards":[
             {
                 "rewardType":"questProgress",
