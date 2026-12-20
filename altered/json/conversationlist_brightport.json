@@ -2197,5 +2197,15 @@
                 "value":5
             }
         ]
+    },
+    {
+        "id":"brightport_crescenzio6",
+        "message":"To prepare some for you, I'll need peppers and rice. And an appropriate fee of 20 gold. The peppers come in different colors, and each affects the flavor, so I prefer to cook them separately. ",
+        "replies":[
+            {
+                "text":"Sounds good.",
+                "nextPhraseID":"brightport_crescenzio7"
+            }
+        ]
     }
 ]

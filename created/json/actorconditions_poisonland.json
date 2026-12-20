@@ -59,8 +59,10 @@
         "isStacking":1,
         "abilityEffect":{
             "increaseAttackChance":-30,
-            "increaseAttackCost":1,
-            "increaseBlockChance":-15
+            "increaseMoveCost":0,
+            "increaseAttackCost":2,
+            "increaseBlockChance":-15,
+            "increaseDamageResistance":-3
         }
     },
     {
@@ -73,6 +75,23 @@
                 "min":-20,
                 "max":-40
             }
+        }
+    },
+    {
+        "id":"poisonland_fungus",
+        "iconID":"actorconditions_japozero:2",
+        "name":"Foot fungus",
+        "description":"The last thing you want in your \"brand-new\" fancy boots is someone's foot fungus.",
+        "category":"physical",
+        "roundEffect":{
+            "increaseCurrentHP":{
+                "min":0,
+                "max":-2
+            }
+        },
+        "abilityEffect":{
+            "increaseMoveCost":6,
+            "increaseCriticalSkill":-35
         }
     }
 ]

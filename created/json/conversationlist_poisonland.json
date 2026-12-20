@@ -935,13 +935,13 @@
         "replies":[
             {
                 "text":"You can't possibly mean to continue. The Doughe sent me to bring you back!",
-                "nextPhraseID":"poisonland_erhart22"
+                "nextPhraseID":"poisonland_erhart22alt"
             }
         ]
     },
     {
         "id":"poisonland_erhart22",
-        "message":"I can't stop and leave, $playername. With the spirits gone, the way in should be open too. If I flee, we won't be able to discover the cause of the corruption, and the spread of the disease won't stop. This whole ordeal would've been for naught. Please take my notes and deliver them to the Doughe. We both have our own missions to fulfill, after all.",
+        "message":"I've written down some theories about what could have caused it in my journal. Please take my notes and deliver them to the Doughe. We both have our own missions to fulfill, after all.",
         "replies":[
             {
                 "text":"N",
@@ -2970,7 +2970,7 @@
     },
     {
         "id":"poisonland_hellmut4",
-        "message":"As you might have heard at the academy, those rich folk who held all the influence in our town quickly switched sides when Feygard was at our doorstep. So did my patron, and so did Heinkel's.",
+        "message":"As you might have heard at the academy, those rich folk who held all the influence in our town quickly switched sides when Feygard was at our doorstep. So did my patron, and so did Heinkel's patron, Oakburn.",
         "replies":[
             {
                 "text":"N",
@@ -3974,12 +3974,12 @@
     },
     {
         "id":"poisonland_lecture_aurelia2",
-        "message":"*Sheds a tear* The light shines over the Shadow. What a beautiful parallel!",
+        "message":"The light shines over the Shadow. What a beautiful parallel!",
         "switchToNPC":"brightportstudent8",
         "replies":[
             {
                 "text":"N",
-                "nextPhraseID":"poisonland_lecture_aurelia3"
+                "nextPhraseID":"poisonland_lecture_aurelia2alt"
             }
         ],
         "rewards":[
@@ -3992,7 +3992,7 @@
     },
     {
         "id":"poisonland_lecture_aurelia3",
-        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Argensbach decided that no rest would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. And, in turn, by securing the waterway infrastructure, Argensbach could have Remgard support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
+        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Argenbach decided that no rest would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. And, in turn, by securing the waterway infrastructure, Argenbach could have Remgard support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4088,7 +4088,7 @@
     },
     {
         "id":"poisonland_lecture11",
-        "message":"General Argensbach dispatched a force west to catch the meager garrison of Loneford in a pincer attack, while he marched east with his legion, accompanied by Brimhaven auxiliaries. The advance proved effortless up until the waterway. Where they had expected the need for utmost caution, they found the bridges to have been left unguarded. Scouts reported no unusual movement to the north or south, and even as the legion crossed and left the river behind them, no attack came.",
+        "message":"General Argenbach dispatched a force west to catch the meager garrison of Loneford in a pincer attack, while he marched east with his legion, accompanied by Brimhaven auxiliaries. The advance proved effortless up until the waterway. Where they had expected the need for utmost caution, they found the bridges to have been left unguarded. Scouts reported no unusual movement to the north or south, and even as the legion crossed and left the river behind them, no attack came.",
         "replies":[
             {
                 "text":"N",
@@ -4156,7 +4156,7 @@
     },
     {
         "id":"poisonland_lecture13",
-        "message":"Though Brightport lies some distance from the river, no missive such as the one from Brimhaven arrived. And, as history proved, they were content in their fate. I quote from the memoirs of General Argensbach: \"It is my memory of that day, and the devils of the south, that I recall...\"",
+        "message":"Though Brightport lies some distance from the river, no missive such as the one from Brimhaven arrived. And, as history proved, they were content in their fate. I quote from the memoirs of General Argenbach: \"It is my memory of that day, and the devils of the south, that I recall...\"",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4241,7 +4241,7 @@
     },
     {
         "id":"poisonland_lecture16",
-        "message":"The Feygard legion stopped somewhere south of the bridge. General Argensbach would not have risked crossing the bridge to Brightport nor marching through the dense forest. Instead he intended to circle the ravine and take Brightport from the south, which, lacking natural fortifications, was harder to defend than Brimhaven. His plans were cut short, however, by the Eastern Coalition. They had maneuvered in such a way that the Feygardian heavy infantry faced south while the attack came from the north. In summary, a diversion, and an ambush from the forest, though the legions of Feygard were not so weak as to fall to such tricks.",
+        "message":"The Feygard legion stopped somewhere south of the bridge. General Argenbach would not have risked crossing the bridge to Brightport nor marching through the dense forest. Instead he intended to circle the ravine and take Brightport from the south, which, lacking natural fortifications, was harder to defend than Brimhaven. His plans were cut short, however, by the Eastern Coalition. They had maneuvered in such a way that the Feygardian heavy infantry faced south while the attack came from the north. In summary, a diversion, and an ambush from the forest, though the legions of Feygard were not so weak as to fall to such tricks.",
         "switchToNPC":"brightportnpc5",
         "replies":[
             {
@@ -4965,7 +4965,7 @@
     },
     {
         "id":"poisonland_rubiano4",
-        "message":"The most experienced adventurers we had on hand could not handle the problem, so I wrote to Lord Emerion. He is the nobleman I answer to and the Lord of Brightport.",
+        "message":"The mystery continued, and as even the most experienced adventurers we had on hand could not handle the problem, I wrote to Lord Emerion. He is the nobleman I answer to and the Lord of Brightport.",
         "replies":[
             {
                 "text":"N",
@@ -6375,7 +6375,7 @@
                 "nextPhraseID":"poisonland_ysolde3"
             },
             {
-                "text":"That's rough. [Leave.]",
+                "text":"That's rough.",
                 "nextPhraseID":"X"
             }
         ]
@@ -6622,6 +6622,10 @@
             {
                 "text":"Clearly, we only have good intentions.",
                 "nextPhraseID":"poisonland_ysolde14"
+            },
+            {
+                "text":"Just buy a pastry, sheesh. No need to go that far.",
+                "nextPhraseID":"poisonland_ysolde13alt"
             }
         ],
         "rewards":[
@@ -6702,7 +6706,7 @@
     },
     {
         "id":"poisonland_jalmor3",
-        "message":"Milena and I are good friends. Back in our academy days, I tasted her entire repertoire of pastries. If your friend needs to draw Milena's attention away from her cooking, simply mention the pastry exchange. That ought to get her attention.",
+        "message":"Milena and I are good friends. Back in our academy days, I tasted her entire repertoire of pastries. If your friend needs to draw Milena's focus away from her cooking, simply mention the pastry exchange. That ought to get her attention.",
         "replies":[
             {
                 "text":"That's helpful, thanks.",
@@ -7044,7 +7048,7 @@
         "switchToNPC":"none",
         "replies":[
             {
-                "text":"[Huh, I wonder what that is...]",
+                "text":"(Huh, I wonder what that is...)",
                 "nextPhraseID":"X"
             }
         ],
@@ -11169,7 +11173,7 @@
     },
     {
         "id":"poisonland_lecture9alt",
-        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Argensbach decided that no rest would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. And, in turn, by securing the waterway infrastructure, Argensbach could have Remgard support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
+        "message":"Having lost no lives, and with the burden on their supply lines lessened, General Argenbach decided that no rest would be needed. They would chase down the remaining Nor City troops who had fled to continue their resistance with the support of Brightport. And, in turn, by securing the waterway infrastructure, Argenbach could have Remgard support his army with supplies. It is worth noting here that Remgard's role was tertiary, and little to nothing happened to the town due to its isolation.",
         "replies":[
             {
                 "text":"N",
@@ -15113,7 +15117,7 @@
         "switchToNPC":"none",
         "replies":[
             {
-                "text":"[No good. I should explain things to Hortensia for her.]",
+                "text":"(No good. I should explain things to Hortensia for her.)",
                 "nextPhraseID":"X"
             }
         ]
@@ -15406,7 +15410,7 @@
         "switchToNPC":"brightportbakery",
         "replies":[
             {
-                "text":"[The matter seems settled. I should talk to Ysolde now.]",
+                "text":"(The matter seems settled. I should talk to Ysolde now.)",
                 "nextPhraseID":"X",
                 "requires":[
                     {
@@ -15438,7 +15442,7 @@
     },
     {
         "id":"poisonland_ysolde32",
-        "message":"Thank you so much, $playername! You really did ease my worries. I'll return to my room to decorate my tart for when Dinan returns. With Hortensia's approval, you can stay and keep baking.",
+        "message":"Thank you so much, $playername! You really did ease my worries. I'll return to my room to decorate my tart for when Dinan returns, and this is yours. With Hortensia's approval, you can stay and keep baking.",
         "replies":[
             {
                 "text":"I'm glad to have been of help.",
@@ -15450,6 +15454,11 @@
             }
         ],
         "rewards":[
+            {
+                "rewardType":"giveItem",
+                "rewardID":"poisonland_midbake5",
+                "value":1
+            },
             {
                 "rewardType":"questProgress",
                 "rewardID":"poisonland_bakeryquest",
@@ -15699,7 +15708,7 @@
     },
     {
         "id":"poisonland_ysolde39",
-        "message":"Good to see you, $playername. You're a student I can be proud to have taught, heh.",
+        "message":"Good to see you, $playername. You're a student I can be proud to have taught, truly.",
         "replies":[
             {
                 "text":"Can you teach me a new recipe?",
@@ -16333,6 +16342,13 @@
             {
                 "text":"I see. I'll search for him in that part of town, then.",
                 "nextPhraseID":"X"
+            }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland",
+                "value":7
             }
         ]
     },
@@ -20448,6 +20464,16 @@
                 "rewardType":"spawnAll",
                 "rewardID":"mazarth2",
                 "mapName":"waytobrightport0"
+            },
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"poisonland_goblinquest",
+                "value":101
+            },
+            {
+                "rewardType":"removeQuestProgress",
+                "rewardID":"poisonland_goblinquest",
+                "value":102
             }
         ]
     },
@@ -22795,7 +22821,7 @@
         "message":"That was horrifying, $playername! What was it that you gave Evelina to drink?!",
         "replies":[
             {
-                "text":"[Oh, shoot! The cook at the Foaming Flask must have given me anklebiter stew by accident!]",
+                "text":"(Oh, shoot! The cook at the Foaming Flask must have given me anklebiter stew by accident!)",
                 "nextPhraseID":"poisonland_frederich18",
                 "requires":[
                     {
@@ -22806,7 +22832,7 @@
                 ]
             },
             {
-                "text":"[Must have been something Lowyna put in that pot!]",
+                "text":"(Must have been something Lowyna put in that pot!)",
                 "nextPhraseID":"poisonland_frederich18",
                 "requires":[
                     {
@@ -22820,8 +22846,14 @@
     },
     {
         "id":"poisonland_frederich18",
-        "message":"Enough! I don't need your excuses. I've clearly seen what happened to my student. You're kicked out of this lecture room!",
+        "message":"Enough! I don't want to hear any excuses. I've clearly seen what happened to my student. You're kicked out of this lecture room!",
         "switchToNPC":"brightportnpc5",
+        "replies":[
+            {
+                "text":"Tch, what is he, a mind reader?",
+                "nextPhraseID":"X"
+            }
+        ],
         "rewards":[
             {
                 "rewardType":"questProgress",
@@ -23445,6 +23477,13 @@
                 "text":"I have no other choice, I guess.",
                 "nextPhraseID":"X"
             }
+        ],
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_goblinquest",
+                "value":101
+            }
         ]
     },
     {
@@ -23603,6 +23642,85 @@
             {
                 "text":"Oh, nothing. (I guess that's how things are.)",
                 "nextPhraseID":"X"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_erhart22alt",
+        "message":"I can't stop and leave, $playername. With the spirits gone, the way in should be open too. If I flee, we won't be able to discover the cause of the corruption, and the spread of the disease won't stop. This whole ordeal would've been for naught.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_erhart22"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_ysolde13alt",
+        "message":"[Ysolde blushes.] That's not how it's done in matters of love... $playername.",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_ysolde14"
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dartaxflee",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_dartaxflee1",
+                "requires":[
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":10
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_nondisplay",
+                        "value":92
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":50,
+                        "negate":true
+                    },
+                    {
+                        "requireType":"questProgress",
+                        "requireID":"poisonland_goblinquest",
+                        "value":51,
+                        "negate":true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id":"poisonland_dartaxflee1",
+        "message":"You ran down the mountain with your tail tucked between your legs. The goblin leader proved too strong to defeat. Lick your wounds and return later.",
+        "rewards":[
+            {
+                "rewardType":"questProgress",
+                "rewardID":"poisonland_goblinquest",
+                "value":102
+            }
+        ]
+    },
+    {
+        "id":"poisonland_forenza",
+        "message":"In memory of my loving father, Forenza, who is treading lands Shadow knows where."
+    },
+    {
+        "id":"poisonland_lecture_aurelia2alt",
+        "message":"Aurelia sheds a tear.",
+        "switchToNPC":"none",
+        "replies":[
+            {
+                "text":"N",
+                "nextPhraseID":"poisonland_lecture_aurelia3"
             }
         ]
     }

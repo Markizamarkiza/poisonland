@@ -206,7 +206,7 @@
    eJy7KMbAcBEHBgFcctTAyICW5tPa7aTaQ6pafACf2cTag66HFECuX2Hi2MwjxXxS0hc2MwGnuoEK
   </data>
  </layer>
- <objectgroup name="Mapevents" visible="0">
+ <objectgroup name="Mapevents">
   <object name="east" type="mapchange" x="736" y="128" width="32" height="96">
    <properties>
     <property name="map" value="waytobrightport10"/>
@@ -217,6 +217,11 @@
    <properties>
     <property name="map" value="charwood_east0"/>
     <property name="place" value="south"/>
+   </properties>
+  </object>
+  <object name="poisonland_dartaxflee" type="script" x="352" y="128" width="128" height="64">
+   <properties>
+    <property name="when" value="enter"/>
    </properties>
   </object>
  </objectgroup>

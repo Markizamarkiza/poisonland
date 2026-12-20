@@ -1387,7 +1387,7 @@
     },
     {
         "id":"poisonland_shackles",
-        "iconID":"items_newb:129",
+        "iconID":"items_misc:17",
         "name":"Slave's shackles",
         "displaytype":"ordinary",
         "hasManualPrice":1,
@@ -1403,7 +1403,7 @@
             "increaseUseItemCost":1,
             "increaseAttackCost":1,
             "increaseBlockChance":-10,
-            "increaseDamageResistance":1,
+            "increaseDamageResistance":-1,
             "setNonWeaponDamageModifier":98
         },
         "hitEffect":{
@@ -1456,5 +1456,25 @@
         "displaytype":"quest",
         "category":"other",
         "description":"Used as a substitute for certain spices."
+    },
+    {
+        "id":"poisonland_boots",
+        "iconID":"items_rijackson_1:9",
+        "name":"Mazarth stompers",
+        "displaytype":"rare",
+        "hasManualPrice":1,
+        "baseMarketCost":679,
+        "category":"feet_lthr",
+        "description":"Goblin craftsmanship... A boot unusual to boot. ",
+        "equipEffect":{
+            "increaseBlockChance":30,
+            "increaseDamageResistance":1,
+            "addedConditions":[
+                {
+                    "condition":"poisonland_fungus",
+                    "magnitude":1
+                }
+            ]
+        }
     }
 ]

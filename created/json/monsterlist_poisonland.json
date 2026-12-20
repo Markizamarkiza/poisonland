@@ -680,21 +680,21 @@
     },
     {
         "id":"poisonland_cat",
-        "name":"Kitty",
+        "name":"Leo",
         "iconID":"monsters_cats:0",
         "horizontalFlipChance":50,
         "phraseID":"poisonland_kitty"
     },
     {
         "id":"poisonland_cat1",
-        "name":"Kitty",
+        "name":"Mimi",
         "iconID":"monsters_cats:4",
         "horizontalFlipChance":50,
         "phraseID":"poisonland_kitty"
     },
     {
         "id":"poisonland_cat2",
-        "name":"Kitty",
+        "name":"Bruno",
         "iconID":"monsters_cats:5",
         "horizontalFlipChance":50,
         "phraseID":"poisonland_kitty"

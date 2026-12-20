@@ -25,6 +25,10 @@
                 "logText":"According to Frederich, I can find Eiden hanging out with other students from Nor City, often at the bakery."
             },
             {
+                "progress":7,
+                "logText":"Eiden's friend, Erina. Said Eiden parted ways with them outside the academy and went to the western part of town."
+            },
+            {
                 "progress":10,
                 "logText":"I asked Eiden what he had raised his hand to say, but he was hesitant to tell me."
             },
@@ -791,6 +795,16 @@
                 "progress":100,
                 "logText":"I ended the goblin terrorization of the Charwood Hills forever. Maevalia and the rest of the former inhabitants were overjoyed.",
                 "finishesQuest":1
+            },
+            {
+                "progress":101,
+                "logText":"The shamans had strengthened Dartax to such a degree that I couldn't lay a scratch on him. Dark advised me to grow stronger and return then.",
+                "finishesQuest":1
+            },
+            {
+                "progress":102,
+                "logText":"The goblin leader I encountered was too strong to defeat, so I had to flee. Merely for the time being, merely.",
+                "finishesQuest":1
             }
         ]
     },
@@ -1292,11 +1306,13 @@
             {
                 "progress":75,
                 "logText":"Frederich thanked me for helping his student and praised my diligence.",
+                "rewardExperience":15000,
                 "finishesQuest":1
             },
             {
                 "progress":80,
                 "logText":"Frederich kicked me out of the lecture room for what I gave Evelina to drink.",
+                "rewardExperience":500,
                 "finishesQuest":1
             },
             {
