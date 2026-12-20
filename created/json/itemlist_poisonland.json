@@ -1239,7 +1239,7 @@
     {
         "id":"poisonland_rawchocolate2",
         "iconID":"items_johny_baking:22",
-        "name":"Unbaked chocolate tart",
+        "name":"Unbaked chocolate tarts",
         "displaytype":"ordinary",
         "category":"food",
         "description":"A raw pastry filled with exotic chocolate.",

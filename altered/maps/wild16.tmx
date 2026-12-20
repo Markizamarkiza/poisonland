@@ -247,7 +247,7 @@
     <property name="spawngroup" value="forestboar2"/>
    </properties>
   </object>
-  <object name="forestbeetle" type="spawn" x="128" y="768" width="384" height="160">
+  <object name="forestbeetle" type="spawn" x="128" y="768" width="384" height="128">
    <properties>
     <property name="quantity" value="3"/>
     <property name="spawngroup" value="forestbeetle"/>
