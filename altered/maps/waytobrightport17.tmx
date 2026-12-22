@@ -228,7 +228,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="7" name="Spawn">
+ <objectgroup id="7" name="Spawn" visible="0">
   <object id="4" name="lizardcorsair" type="spawn" x="64" y="448" width="352" height="192">
    <properties>
     <property name="quantity" value="2"/>

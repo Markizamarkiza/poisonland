@@ -206,7 +206,7 @@
    eJy7KMbAcBEHBgFcctTAyICW5tPa7aTaQ6pafACf2cTag66HFECuX2Hi2MwjxXxS0hc2MwGnuoEK
   </data>
  </layer>
- <objectgroup name="Mapevents">
+ <objectgroup name="Mapevents" visible="0">
   <object name="east" type="mapchange" x="736" y="128" width="32" height="96">
    <properties>
     <property name="map" value="waytobrightport10"/>

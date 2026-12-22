@@ -241,7 +241,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="forestboar2" type="spawn" x="64" y="576" width="64" height="128">
    <properties>
     <property name="spawngroup" value="forestboar2"/>

@@ -250,7 +250,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup name="Spawn">
+ <objectgroup name="Spawn" visible="0">
   <object name="charwdg1" type="spawn" x="64" y="672" width="224" height="192">
    <properties>
     <property name="quantity" value="3"/>

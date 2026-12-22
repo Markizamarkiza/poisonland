@@ -23719,7 +23719,11 @@
         "switchToNPC":"none",
         "replies":[
             {
-                "text":"N",
+                "text":"[Waaah, what a creep!]",
+                "nextPhraseID":"poisonland_lecture_aurelia3"
+            },
+            {
+                "text":"[It's a beautiful passage but that's too dramatic...]",
                 "nextPhraseID":"poisonland_lecture_aurelia3"
             }
         ]

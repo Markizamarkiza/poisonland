@@ -206,7 +206,7 @@
    eJxjYKAeeCw2as6oOaPm0Mqc4QgABikLrQ==
   </data>
  </layer>
- <layer id="5" name="Walkable" width="18" height="16">
+ <layer id="5" name="Walkable" width="18" height="16" visible="0">
   <data encoding="base64" compression="zlib">
    eJy7KMbAcHGQYhCghhkwQA0zKHXTcDWHFvGFbB4+cUJmEAvw+QmbGnLMI9bf5JhBzXigFwYAGj7OpA==
   </data>
@@ -233,7 +233,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="8" name="Keys">
+ <objectgroup id="8" name="Keys" visible="0">
   <object id="6" name="bed" type="key" x="32" y="320" width="32" height="32">
    <properties>
     <property name="phrase" value="brightport_null"/>

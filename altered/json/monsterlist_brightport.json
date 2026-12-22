@@ -250,5 +250,46 @@
         "iconID":"monsters_men:4",
         "phraseID":"brightport_priest_1",
         "droplistID":"brightport_stiyl"
+    },
+    {
+        "id":"brightport_redlizard",
+        "name":"Redscale corsair",
+        "iconID":"monsters_johny:5",
+        "maxHP":230,
+        "moveCost":5,
+        "monsterClass":"reptile",
+        "movementAggressionType":"helpOthers",
+        "attackDamage":{
+            "min":20,
+            "max":25
+        },
+        "droplistID":"brightport_redlizard",
+        "attackCost":5,
+        "attackChance":213,
+        "criticalSkill":15,
+        "criticalMultiplier":2.0,
+        "blockChance":170,
+        "damageResistance":8
+    },
+    {
+        "id":"brightport_redlizard2",
+        "name":"Redscale fencer",
+        "iconID":"monsters_johny:6",
+        "maxHP":230,
+        "maxAP":12,
+        "moveCost":4,
+        "monsterClass":"reptile",
+        "movementAggressionType":"protectSpawn",
+        "attackDamage":{
+            "min":15,
+            "max":32
+        },
+        "droplistID":"brightport_redlizard",
+        "attackCost":4,
+        "attackChance":230,
+        "criticalSkill":15,
+        "criticalMultiplier":2.5,
+        "blockChance":180,
+        "damageResistance":12
     }
 ]
