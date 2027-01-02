@@ -350,7 +350,7 @@
    </properties>
   </object>
  </objectgroup>
- <objectgroup id="12" name="Keys">
+ <objectgroup id="12" name="Keys" visible="0">
   <object id="23" name="guynmart_sign_fog_10a_0" type="key" x="320" y="736" width="32" height="32">
    <properties>
     <property name="phrase" value="guynmart_sign_fog_10a_0"/>
